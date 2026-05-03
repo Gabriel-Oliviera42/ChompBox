@@ -1,0 +1,972 @@
+{
+  "aboleth": [
+    "Boss"
+  ],
+  "acolyte": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "adult-black-dragon": [
+    "Boss"
+  ],
+  "adult-blue-dragon": [
+    "Boss"
+  ],
+  "adult-brass-dragon": [
+    "Boss"
+  ],
+  "adult-bronze-dragon": [
+    "Boss"
+  ],
+  "adult-copper-dragon": [
+    "Boss"
+  ],
+  "adult-gold-dragon": [
+    "Boss"
+  ],
+  "adult-green-dragon": [
+    "Boss"
+  ],
+  "adult-red-dragon": [
+    "Boss"
+  ],
+  "adult-silver-dragon": [
+    "Boss"
+  ],
+  "adult-white-dragon": [
+    "Boss"
+  ],
+  "air-elemental": [],
+  "ancient-black-dragon": [
+    "Boss"
+  ],
+  "ancient-blue-dragon": [
+    "Boss"
+  ],
+  "ancient-brass-dragon": [
+    "Boss"
+  ],
+  "ancient-bronze-dragon": [
+    "Boss"
+  ],
+  "ancient-copper-dragon": [
+    "Boss"
+  ],
+  "ancient-gold-dragon": [
+    "Boss"
+  ],
+  "ancient-green-dragon": [
+    "Boss"
+  ],
+  "ancient-red-dragon": [
+    "Boss"
+  ],
+  "ancient-silver-dragon": [
+    "Boss"
+  ],
+  "ancient-white-dragon": [
+    "Boss"
+  ],
+  "androsphinx": [
+    "Boss",
+    "Brute"
+  ],
+  "animated-armor": [],
+  "ankheg": [
+    "Brute"
+  ],
+  "ape": [
+    "Minion",
+    "Brute"
+  ],
+  "archmage": [
+    "Boss",
+    "Skirmisher"
+  ],
+  "assassin": [
+    "Skirmisher"
+  ],
+  "awakened-shrub": [
+    "Minion"
+  ],
+  "awakened-tree": [],
+  "axe-beak": [
+    "Minion",
+    "Brute"
+  ],
+  "azer": [],
+  "baboon": [
+    "Minion",
+    "Brute"
+  ],
+  "badger": [
+    "Minion",
+    "Brute"
+  ],
+  "balor": [
+    "Boss",
+    "Scary"
+  ],
+  "bandit": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "bandit-captain": [
+    "Skirmisher"
+  ],
+  "barbed-devil": [
+    "Scary"
+  ],
+  "basilisk": [
+    "Brute"
+  ],
+  "bat": [
+    "Minion",
+    "Brute"
+  ],
+  "bearded-devil": [
+    "Scary"
+  ],
+  "behir": [
+    "Boss",
+    "Brute"
+  ],
+  "berserker": [
+    "Skirmisher"
+  ],
+  "black-bear": [
+    "Minion",
+    "Brute"
+  ],
+  "black-dragon-wyrmling": [],
+  "black-pudding": [],
+  "blink-dog": [
+    "Minion"
+  ],
+  "blood-hawk": [
+    "Minion",
+    "Brute"
+  ],
+  "blue-dragon-wyrmling": [],
+  "boar": [
+    "Minion",
+    "Brute"
+  ],
+  "bone-devil": [
+    "Scary"
+  ],
+  "brass-dragon-wyrmling": [],
+  "bronze-dragon-wyrmling": [],
+  "brown-bear": [
+    "Brute"
+  ],
+  "bugbear": [
+    "Skirmisher"
+  ],
+  "bulette": [
+    "Brute"
+  ],
+  "camel": [
+    "Minion",
+    "Brute"
+  ],
+  "cat": [
+    "Minion",
+    "Brute"
+  ],
+  "centaur": [
+    "Brute"
+  ],
+  "chain-devil": [
+    "Boss",
+    "Scary"
+  ],
+  "chimera": [
+    "Brute"
+  ],
+  "chuul": [],
+  "clay-golem": [],
+  "cloaker": [],
+  "cloud-giant": [],
+  "cockatrice": [
+    "Minion",
+    "Brute"
+  ],
+  "commoner": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "constrictor-snake": [
+    "Minion",
+    "Brute"
+  ],
+  "copper-dragon-wyrmling": [],
+  "couatl": [],
+  "crab": [
+    "Minion",
+    "Brute"
+  ],
+  "crocodile": [
+    "Minion",
+    "Brute"
+  ],
+  "cult-fanatic": [
+    "Skirmisher"
+  ],
+  "cultist": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "darkmantle": [
+    "Minion",
+    "Brute"
+  ],
+  "death-dog": [
+    "Brute"
+  ],
+  "deep-gnome-svirfneblin": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "deer": [
+    "Minion",
+    "Brute"
+  ],
+  "deva": [
+    "Boss"
+  ],
+  "dire-wolf": [
+    "Brute"
+  ],
+  "djinni": [
+    "Boss"
+  ],
+  "doppelganger": [
+    "Brute"
+  ],
+  "draft-horse": [
+    "Minion",
+    "Brute"
+  ],
+  "dragon-turtle": [
+    "Boss"
+  ],
+  "dretch": [
+    "Minion",
+    "Scary"
+  ],
+  "drider": [
+    "Brute"
+  ],
+  "drow": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "druid": [
+    "Skirmisher"
+  ],
+  "dryad": [],
+  "duergar": [
+    "Skirmisher"
+  ],
+  "dust-mephit": [
+    "Minion"
+  ],
+  "eagle": [
+    "Minion",
+    "Brute"
+  ],
+  "earth-elemental": [],
+  "efreeti": [
+    "Boss"
+  ],
+  "elephant": [
+    "Brute"
+  ],
+  "elk": [
+    "Minion",
+    "Brute"
+  ],
+  "erinyes": [
+    "Boss",
+    "Scary"
+  ],
+  "ettercap": [
+    "Brute"
+  ],
+  "ettin": [],
+  "fire-elemental": [],
+  "fire-giant": [],
+  "flesh-golem": [],
+  "flying-snake": [
+    "Minion",
+    "Brute"
+  ],
+  "flying-sword": [
+    "Minion"
+  ],
+  "frog": [
+    "Minion",
+    "Brute"
+  ],
+  "frost-giant": [],
+  "gargoyle": [],
+  "gelatinous-cube": [],
+  "ghast": [
+    "Scary"
+  ],
+  "ghost": [
+    "Scary"
+  ],
+  "ghoul": [
+    "Scary"
+  ],
+  "giant-ape": [
+    "Brute"
+  ],
+  "giant-badger": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-bat": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-boar": [
+    "Brute"
+  ],
+  "giant-centipede": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-constrictor-snake": [
+    "Brute"
+  ],
+  "giant-crab": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-crocodile": [
+    "Brute"
+  ],
+  "giant-eagle": [
+    "Brute"
+  ],
+  "giant-elk": [
+    "Brute"
+  ],
+  "giant-fire-beetle": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-frog": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-goat": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-hyena": [
+    "Brute"
+  ],
+  "giant-lizard": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-octopus": [
+    "Brute"
+  ],
+  "giant-owl": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-poisonous-snake": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-rat": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-rat-diseased": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-scorpion": [
+    "Brute"
+  ],
+  "giant-sea-horse": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-shark": [
+    "Brute"
+  ],
+  "giant-spider": [
+    "Brute"
+  ],
+  "giant-toad": [
+    "Brute"
+  ],
+  "giant-vulture": [
+    "Brute"
+  ],
+  "giant-wasp": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-weasel": [
+    "Minion",
+    "Brute"
+  ],
+  "giant-wolf-spider": [
+    "Minion",
+    "Brute"
+  ],
+  "gibbering-mouther": [],
+  "glabrezu": [
+    "Scary"
+  ],
+  "gladiator": [
+    "Skirmisher"
+  ],
+  "gnoll": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "goat": [
+    "Minion",
+    "Brute"
+  ],
+  "goblin": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "gold-dragon-wyrmling": [],
+  "gorgon": [
+    "Brute"
+  ],
+  "gray-ooze": [
+    "Minion"
+  ],
+  "green-dragon-wyrmling": [],
+  "green-hag": [],
+  "grick": [
+    "Brute"
+  ],
+  "griffon": [
+    "Brute"
+  ],
+  "grimlock": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "guard": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "guardian-naga": [
+    "Boss",
+    "Brute"
+  ],
+  "gynosphinx": [
+    "Boss",
+    "Brute"
+  ],
+  "half-red-dragon-veteran": [
+    "Skirmisher"
+  ],
+  "harpy": [
+    "Brute"
+  ],
+  "hawk": [
+    "Minion",
+    "Brute"
+  ],
+  "hell-hound": [
+    "Scary"
+  ],
+  "hezrou": [
+    "Scary"
+  ],
+  "hill-giant": [],
+  "hippogriff": [
+    "Brute"
+  ],
+  "hobgoblin": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "homunculus": [
+    "Minion"
+  ],
+  "horned-devil": [
+    "Boss",
+    "Scary"
+  ],
+  "hunter-shark": [
+    "Brute"
+  ],
+  "hydra": [
+    "Brute"
+  ],
+  "hyena": [
+    "Minion",
+    "Brute"
+  ],
+  "ice-devil": [
+    "Boss",
+    "Scary"
+  ],
+  "ice-mephit": [
+    "Minion"
+  ],
+  "imp": [
+    "Scary"
+  ],
+  "invisible-stalker": [],
+  "iron-golem": [
+    "Boss"
+  ],
+  "jackal": [
+    "Minion",
+    "Brute"
+  ],
+  "killer-whale": [
+    "Brute"
+  ],
+  "knight": [
+    "Skirmisher"
+  ],
+  "kobold": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "kraken": [
+    "Boss",
+    "Brute"
+  ],
+  "lamia": [
+    "Brute"
+  ],
+  "lemure": [
+    "Minion",
+    "Scary"
+  ],
+  "lich": [
+    "Boss",
+    "Scary"
+  ],
+  "lion": [
+    "Brute"
+  ],
+  "lizard": [
+    "Minion",
+    "Brute"
+  ],
+  "lizardfolk": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "mage": [
+    "Skirmisher"
+  ],
+  "magma-mephit": [
+    "Minion"
+  ],
+  "magmin": [
+    "Minion"
+  ],
+  "mammoth": [
+    "Brute"
+  ],
+  "manticore": [
+    "Brute"
+  ],
+  "marilith": [
+    "Boss",
+    "Scary"
+  ],
+  "mastiff": [
+    "Minion",
+    "Brute"
+  ],
+  "medusa": [
+    "Brute"
+  ],
+  "merfolk": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "merrow": [
+    "Brute"
+  ],
+  "mimic": [
+    "Brute"
+  ],
+  "minotaur": [
+    "Brute"
+  ],
+  "minotaur-skeleton": [
+    "Scary"
+  ],
+  "mule": [
+    "Minion",
+    "Brute"
+  ],
+  "mummy": [
+    "Scary"
+  ],
+  "mummy-lord": [
+    "Boss",
+    "Scary"
+  ],
+  "nalfeshnee": [
+    "Boss",
+    "Scary"
+  ],
+  "night-hag": [
+    "Scary"
+  ],
+  "nightmare": [
+    "Scary"
+  ],
+  "noble": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "ochre-jelly": [],
+  "octopus": [
+    "Minion",
+    "Brute"
+  ],
+  "ogre": [],
+  "ogre-zombie": [
+    "Scary"
+  ],
+  "oni": [],
+  "orc": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "otyugh": [],
+  "owl": [
+    "Minion",
+    "Brute"
+  ],
+  "owlbear": [
+    "Brute"
+  ],
+  "panther": [
+    "Minion",
+    "Brute"
+  ],
+  "pegasus": [],
+  "phase-spider": [
+    "Brute"
+  ],
+  "pit-fiend": [
+    "Boss",
+    "Scary"
+  ],
+  "planetar": [
+    "Boss"
+  ],
+  "plesiosaurus": [
+    "Brute"
+  ],
+  "poisonous-snake": [
+    "Minion",
+    "Brute"
+  ],
+  "polar-bear": [
+    "Brute"
+  ],
+  "pony": [
+    "Minion",
+    "Brute"
+  ],
+  "priest": [
+    "Skirmisher"
+  ],
+  "pseudodragon": [
+    "Minion"
+  ],
+  "purple-worm": [
+    "Boss",
+    "Brute"
+  ],
+  "quasit": [
+    "Scary"
+  ],
+  "quipper": [
+    "Minion",
+    "Brute"
+  ],
+  "rakshasa": [
+    "Boss",
+    "Scary"
+  ],
+  "rat": [
+    "Minion",
+    "Brute"
+  ],
+  "raven": [
+    "Minion",
+    "Brute"
+  ],
+  "red-dragon-wyrmling": [],
+  "reef-shark": [
+    "Minion",
+    "Brute"
+  ],
+  "remorhaz": [
+    "Boss",
+    "Brute"
+  ],
+  "rhinoceros": [
+    "Brute"
+  ],
+  "riding-horse": [
+    "Minion",
+    "Brute"
+  ],
+  "roc": [
+    "Boss",
+    "Brute"
+  ],
+  "roper": [
+    "Brute"
+  ],
+  "rug-of-smothering": [],
+  "rust-monster": [
+    "Minion",
+    "Brute"
+  ],
+  "saber-toothed-tiger": [
+    "Brute"
+  ],
+  "sahuagin": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "salamander": [],
+  "satyr": [
+    "Minion"
+  ],
+  "scorpion": [
+    "Minion",
+    "Brute"
+  ],
+  "scout": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "sea-hag": [],
+  "sea-horse": [
+    "Minion",
+    "Brute"
+  ],
+  "shadow": [
+    "Minion",
+    "Scary"
+  ],
+  "shambling-mound": [],
+  "shield-guardian": [],
+  "shrieker": [
+    "Minion"
+  ],
+  "silver-dragon-wyrmling": [],
+  "skeleton": [
+    "Minion",
+    "Scary"
+  ],
+  "solar": [
+    "Boss"
+  ],
+  "specter": [
+    "Scary"
+  ],
+  "spider": [
+    "Minion",
+    "Brute"
+  ],
+  "spirit-naga": [
+    "Brute"
+  ],
+  "sprite": [
+    "Minion"
+  ],
+  "spy": [
+    "Skirmisher"
+  ],
+  "steam-mephit": [
+    "Minion"
+  ],
+  "stirge": [
+    "Minion",
+    "Brute"
+  ],
+  "stone-giant": [],
+  "stone-golem": [
+    "Boss"
+  ],
+  "storm-giant": [
+    "Boss"
+  ],
+  "succubusincubus": [
+    "Scary"
+  ],
+  "swarm-of-bats": [
+    "Minion",
+    "Brute"
+  ],
+  "swarm-of-beetles": [
+    "Minion",
+    "Brute"
+  ],
+  "swarm-of-centipedes": [
+    "Minion",
+    "Brute"
+  ],
+  "swarm-of-insects": [
+    "Minion",
+    "Brute"
+  ],
+  "swarm-of-poisonous-snakes": [
+    "Brute"
+  ],
+  "swarm-of-quippers": [
+    "Brute"
+  ],
+  "swarm-of-rats": [
+    "Minion",
+    "Brute"
+  ],
+  "swarm-of-ravens": [
+    "Minion",
+    "Brute"
+  ],
+  "swarm-of-spiders": [
+    "Minion",
+    "Brute"
+  ],
+  "swarm-of-wasps": [
+    "Minion",
+    "Brute"
+  ],
+  "tarrasque": [
+    "Boss",
+    "Brute"
+  ],
+  "thug": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "tiger": [
+    "Brute"
+  ],
+  "treant": [],
+  "tribal-warrior": [
+    "Minion",
+    "Skirmisher"
+  ],
+  "triceratops": [
+    "Brute"
+  ],
+  "troll": [],
+  "tyrannosaurus-rex": [
+    "Brute"
+  ],
+  "unicorn": [],
+  "vampire": [
+    "Boss",
+    "Scary"
+  ],
+  "vampire-spawn": [
+    "Scary"
+  ],
+  "veteran": [
+    "Skirmisher"
+  ],
+  "violet-fungus": [
+    "Minion"
+  ],
+  "vrock": [
+    "Scary"
+  ],
+  "vulture": [
+    "Minion",
+    "Brute"
+  ],
+  "warhorse": [
+    "Minion",
+    "Brute"
+  ],
+  "warhorse-skeleton": [
+    "Minion",
+    "Scary"
+  ],
+  "water-elemental": [],
+  "weasel": [
+    "Minion",
+    "Brute"
+  ],
+  "werebear": [
+    "Skirmisher"
+  ],
+  "wereboar": [
+    "Skirmisher"
+  ],
+  "wererat": [
+    "Skirmisher"
+  ],
+  "weretiger": [
+    "Skirmisher"
+  ],
+  "werewolf": [
+    "Skirmisher"
+  ],
+  "white-dragon-wyrmling": [],
+  "wight": [
+    "Scary"
+  ],
+  "will-o-wisp": [
+    "Scary"
+  ],
+  "winter-wolf": [
+    "Brute"
+  ],
+  "wolf": [
+    "Minion",
+    "Brute"
+  ],
+  "worg": [
+    "Minion",
+    "Brute"
+  ],
+  "wraith": [
+    "Scary"
+  ],
+  "wyvern": [],
+  "xorn": [],
+  "young-black-dragon": [],
+  "young-blue-dragon": [],
+  "young-brass-dragon": [],
+  "young-bronze-dragon": [],
+  "young-copper-dragon": [],
+  "young-gold-dragon": [
+    "Boss"
+  ],
+  "young-green-dragon": [],
+  "young-red-dragon": [
+    "Boss"
+  ],
+  "young-silver-dragon": [],
+  "young-white-dragon": [],
+  "zombie": [
+    "Minion",
+    "Scary"
+  ]
+}
