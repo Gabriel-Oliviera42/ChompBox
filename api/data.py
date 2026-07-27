@@ -1,11 +1,13 @@
 """Carrega e filtra o banco de criaturas. Sem banco de dados: tudo em
 memória, recarregado uma vez por cold start da function."""
+from __future__ import annotations
 import json
 import os
 import re
 from functools import lru_cache
 
-_BANK_PATH = os.path.join(os.path.dirname(__file__), "..", "backend", "data", "monsters_bank.json")
+# cópia local (não backend/data/) -- a Vercel só empacota o que tá dentro de api/
+_BANK_PATH = os.path.join(os.path.dirname(__file__), "monsters_bank.json")
 
 CR_VALUE = {"0": 0, "1/8": 0.125, "1/4": 0.25, "1/2": 0.5}
 for _n in range(1, 31):

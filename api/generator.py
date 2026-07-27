@@ -5,6 +5,7 @@ CRs cabem.
 "Chefe com lacaios" escolhe um chefe e depois prioriza lacaios com relação
 de verdade via `relations` (ex.: Dragão Vermelho puxa Kobolds) -- sem
 relação documentada, cai pro sorteio normal."""
+from __future__ import annotations
 import random
 import re
 
