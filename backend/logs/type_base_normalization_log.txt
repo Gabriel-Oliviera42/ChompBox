@@ -1,0 +1,134 @@
+# Normalização de type_base
+
+## Unificações aplicadas (98)
+- Harvester Devil: 'Fiend' -> 'Corruptor'
+- Abyssal Chicken: 'Fiend' -> 'Corruptor'
+- Talon Beast: 'Monstrosidade' -> 'Monstruosidade'
+- Werevulture: 'Fiend' -> 'Corruptor'
+- Ayperobo Swarm: 'Fiend' -> 'Corruptor'
+- Baalzebul: 'Fiend' -> 'Corruptor'
+- Bel: 'Fiend' -> 'Corruptor'
+- Fiendish Formian: 'Fiend' -> 'Corruptor'
+- Fierna: 'Fiend' -> 'Corruptor'
+- Maelephant Nomad: 'Fiend' -> 'Corruptor'
+- Shredwing: 'Fiend' -> 'Corruptor'
+- Slayer: 'Fiend' -> 'Corruptor'
+- Dancing Flame: 'Fiend' -> 'Corruptor'
+- Merrow Shallowpriest: 'Monstrosidade' -> 'Monstruosidade'
+- Sea Fury: 'Fey' -> 'Fada'
+- Udaak: 'Fiend' -> 'Corruptor'
+- Mordakhesh: 'Fiend' -> 'Corruptor'
+- Cackler: 'Demônio' -> 'Corruptor'
+- Gloamwing: 'Mortos-vivos' -> 'Morto-vivo'
+- Harpy Matriarch: 'Monstrosidade' -> 'Monstruosidade'
+- Juvenile Kraken: 'Monstrosidade' -> 'Monstruosidade'
+- Auril (First Form): 'Monstrosidade' -> 'Monstruosidade'
+- Kelubar Consul: 'Fiend' -> 'Corruptor'
+- Sewer King: 'Fiend' -> 'Corruptor'
+- Assassin Bug: 'Monstrosidade' -> 'Monstruosidade'
+- Cambion: 'Fiend' -> 'Corruptor'
+- Drider: 'Monstrosidade' -> 'Monstruosidade'
+- Erinyes: 'Fiend' -> 'Corruptor'
+- Gelatinous Cube: 'Ooze' -> 'Lodo'
+- Hell Hound: 'Fiend' -> 'Corruptor'
+- Quasit: 'Fiend' -> 'Corruptor'
+- Rakshasa: 'Fiend' -> 'Corruptor'
+- Umber Hulk: 'Monstrosidade' -> 'Monstruosidade'
+- Winter Wolf: 'Monstrosidade' -> 'Monstruosidade'
+- Armanite: 'Fiend' -> 'Corruptor'
+- Black Abishai: 'Diabo' -> 'Corruptor'
+- Blue Abishai: 'Diabo' -> 'Corruptor'
+- Demogorgon: 'Fiend' -> 'Corruptor'
+- Dhergoloth: 'Fiend' -> 'Corruptor'
+- Draegloth: 'Fiend' -> 'Corruptor'
+- Howler: 'Fiend' -> 'Corruptor'
+- Korred: 'Fey' -> 'Fada'
+- Nupperibo: 'Diabo' -> 'Corruptor'
+- Rutterkin: 'Demônio' -> 'Corruptor'
+- Vargouille: 'Fiend' -> 'Corruptor'
+- Farastu Demodand: 'Fiend' -> 'Corruptor'
+- Kelubar Demodand: 'Fiend' -> 'Corruptor'
+- Shator Demodand: 'Fiend' -> 'Corruptor'
+- Vargouille Reflection: 'Fiend' -> 'Corruptor'
+- Eater of Hope: 'Fiend' -> 'Corruptor'
+- Nightmare Shepherd: 'Fiend' -> 'Corruptor'
+- Maurezhi: 'Demônio' -> 'Corruptor'
+- Merregon: 'Demônio' -> 'Corruptor'
+- Yeenoghu: 'Demônio' -> 'Corruptor'
+- Skaab: 'Mortos-vivos' -> 'Morto-vivo'
+- Horned Frog: 'Anfíbio' -> 'Besta'
+- Daemogoth: 'Fiend' -> 'Corruptor'
+- Daemogoth Titan: 'Fiend' -> 'Corruptor'
+- Mage Hunter: 'Monstrosidade' -> 'Monstruosidade'
+- Tooth-N-Claw: 'Fiend' -> 'Corruptor'
+- Giant Ice Toad: 'Monstrosidade' -> 'Monstruosidade'
+- Nahual: 'Fiend' -> 'Corruptor'
+- Ooze Master: 'Mortos-vivos' -> 'Morto-vivo'
+- Camlash: 'Fiend' -> 'Corruptor'
+- Devourer: 'Fiend' -> 'Corruptor'
+- Yeth Hound: 'Fey' -> 'Fada'
+- Loup Garou: 'Monstrosidade' -> 'Monstruosidade'
+- Relentless Juggernaut: 'Fiend' -> 'Corruptor'
+- Dardew: 'Fiend' -> 'Corruptor'
+- Imp Trickster: 'Fiend' -> 'Corruptor'
+- Axe Beak: 'Monstrosidade' -> 'Monstruosidade'
+- Bulette: 'Monstrosidade' -> 'Monstruosidade'
+- Bulette Pup: 'Monstrosidade' -> 'Monstruosidade'
+- Chasme: 'Demônio' -> 'Corruptor'
+- Ettercap: 'Monstrosidade' -> 'Monstruosidade'
+- Flying Snake: 'Monstrosidade' -> 'Monstruosidade'
+- Glabrezu: 'Demônio' -> 'Corruptor'
+- Jackalwere: 'Fiend' -> 'Corruptor'
+- Kenku: 'Monstrosidade' -> 'Monstruosidade'
+- Lamia: 'Fiend' -> 'Corruptor'
+- Larva: 'Fiend' -> 'Corruptor'
+- Lemure: 'Fiend' -> 'Corruptor'
+- Oni: 'Fiend' -> 'Corruptor'
+- Sahuagin Baron: 'Fiend' -> 'Corruptor'
+- Sahuagin Priest: 'Fiend' -> 'Corruptor'
+- Sahuagin Warrior: 'Fiend' -> 'Corruptor'
+- Succubus: 'Fiend' -> 'Corruptor'
+- Troglodyte: 'Monstrosidade' -> 'Monstruosidade'
+- Lobo do Inverno: 'Monstrosidade' -> 'Monstruosidade'
+- Category 3 Krasis: 'Monstrosidade' -> 'Monstruosidade'
+- Master of Cruelties: 'Fiend' -> 'Corruptor'
+- Yakfolk Priest: 'Monstrosidade' -> 'Monstruosidade'
+- Yakfolk Warrior: 'Monstrosidade' -> 'Monstruosidade'
+- Sea Lion: 'Monstrosidade' -> 'Monstruosidade'
+- Eblis: 'Monstrosidade' -> 'Monstruosidade'
+- Merrow: 'Monstrosidade' -> 'Monstruosidade'
+- Mezzoloth: 'Fiend' -> 'Corruptor'
+- Abhorrent Overlord: 'Fiend' -> 'Corruptor'
+
+## Tags redundantes removidas (3)
+- Atropal: removida tag redundante 'Titã' (lista: ['Morto-vivo', 'Titã'])
+- Bag of Nails: removida tag redundante 'Tabaxi' (lista: ['Humanoide', 'Tabaxi'])
+- Bosco Daggerhand: removida tag redundante 'Humano' (lista: ['Humanoide', 'Humano'])
+
+## Categorias mantidas por decisão própria (não são tipo D&D padrão, mas usadas de forma consistente)
+['Desconhecido', 'Entidade Abstrata']
+
+## PENDENTE DE REVISÃO MANUAL (não normatizado automaticamente)
+### Insetoide (12 criaturas)
+- Necrotic Centipede
+- Swarm of Piranhas
+- Trilobite
+- Trilobite (Giant)
+- Heartstabber Mosquito
+- Swarm of Gibberlings
+- Ice Spider
+- Ice Spider Queen
+- The Weevil
+- Vespa Gigante Desperta
+- Swarm of Wasps
+- Awakened Giant Wasp
+
+### Reptiliano (7 criaturas)
+- Elder Dinosaur (Ghalta, Primal Hunger)
+- Elder Dinosaur (Nezahal, Primal Tide)
+- Elder Dinosaur (Tetzimoc, Primal Death)
+- Elder Dinosaur (Zacama, Primal Calamity)
+- Elder Dinosaur (Zetalpa, Primal Dawn)
+- Hadrosaur
+- Shoal Serpent
+

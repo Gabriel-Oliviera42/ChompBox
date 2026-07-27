@@ -1,0 +1,10 @@
+# Revisão niche_and_community
+
+Fire Elemental: ['Elemental', 'Solitário'] -> ['Solitário']
+Vampire Spawn: ['Solitário', 'Servos++'] -> ['Solitário', 'Servos de Vampiros++']
+Vampire Spawn: ['Horda/Enxame+', 'Serviço para Vampiros'] -> ['Horda/Enxame+', 'Servos de Vampiros']
+Vampire Familiar: ['Solitário', 'Serviço para Vampiros'] -> ['Solitário', 'Servos de Vampiros']
+Kobold Inventor: ['Solitário-', 'Horda/Enxame+', 'Inventor'] -> ['Solitário-', 'Horda/Enxame+', 'Artífice']
+Aberrant Cultist: ['Solitário', 'Culto'] -> ['Solitário', 'Cultista']
+Drake Companion: ['Solitário', 'Companheiro'] -> ['Solitário', 'Acompanhante']
+Otherworldly Steed: ['Montaria', 'Solitário'] -> ['Montaria/Besta de Carga', 'Solitário']

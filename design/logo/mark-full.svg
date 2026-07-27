@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- cavidade escura da boca -->
+  <path d="M5 24 Q5 8 24 8 Q43 8 43 24 L43 26 Q43 40 24 40 Q5 40 5 26 Z" fill="#2a1a12"/>
+
+  <!-- mandíbula de baixo -->
+  <path d="M5 26 L7.8 21.5 L10.6 26 L13.4 21.5 L16.2 26 L19 21.5 L21.8 26 L24 21.5
+           L26.2 26 L29 21.5 L31.8 26 L34.6 21.5 L37.4 26 L40.2 21.5 L43 26
+           Q43 40 24 40 Q5 40 5 26 Z" fill="#7c3f16"/>
+
+  <!-- mandíbula de cima -->
+  <path d="M5 24 Q5 8 24 8 Q43 8 43 24
+           L40.2 28.5 L37.4 24 L34.6 28.5 L31.8 24 L29 28.5 L26.2 24 L24 28.5
+           L21.8 24 L19 28.5 L16.2 24 L13.4 28.5 L10.6 24 L7.8 28.5 Z" fill="#c2731d"/>
+
+  <!-- olhos -->
+  <circle cx="16" cy="25" r="3.1" fill="#fff7ed"/>
+  <circle cx="32" cy="25" r="3.1" fill="#fff7ed"/>
+  <circle cx="16" cy="25" r="1.5" fill="#1c1917"/>
+  <circle cx="32" cy="25" r="1.5" fill="#1c1917"/>
+</svg>

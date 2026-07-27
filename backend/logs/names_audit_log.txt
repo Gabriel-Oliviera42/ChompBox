@@ -1,0 +1,4441 @@
+# Auditoria de nomes — monsters_bank.json
+
+Total: 4405
+
+## ingles_outro_revisar — 3990 casos
+- Aarakocra
+- Aarakocra Aeromancer
+- Aarakocra Simulacrum
+- Aarakocra Skirmisher
+- Aarakocra Spelljammer
+- Aartuk Elder
+- Aartuk Starhorror
+- Aartuk Weedling
+- Aberrant Cultist
+- Aberrant Spirit
+- Aberrant Spirit
+- Aberrant Zealot
+- Aberrant Zealot (Tentacled)
+- Abhorrent Overlord
+- Abigor
+- Abjurer
+- Abjurer Wizard
+- Aboleth
+- Aboleth
+- Aboleth Spawn
+- Abominable Yeti
+- Abyssal Chicken
+- Abyssal Wretch
+- Acererak
+- Achaierai
+- Acidic Mist Apparition
+- Adult Amethyst Dragon
+- Adult Amonkhet Dragon
+- Adult Blue Dracolich
+- Adult Crystal Dragon
+- Adult Deep Dragon
+- Adult Deep Dragon
+- Adult Emerald Dragon
+- Adult Kruthik
+- Adult Kruthik
+- Adult Lunar Dragon
+- Adult Moonstone Dragon
+- Adult Oblex
+- Adult Oblex
+- Adult Red Dracolich
+- Adult Sapphire Dragon
+- Adult Sapphire Dragon
+- Adult Solar Dragon
+- Adult Spirit Dragon
+- Adult Time Dragon
+- Adult Topaz Dragon
+- Advanced Detention Drone
+- Aegisaur
+- Aeorian Absorber
+- Aeorian Reverser
+- Aerisi Kalinoth
+- Aerosaur
+- Aerosaur
+- Aerosaur (Large)
+- Aerosaur (Small)
+- Aeshma
+- Affliction Devil (Kocrachon)
+- Afsoun Ghorbani
+- Agathe Silverspoon
+- Agdon Longscarf
+- Agony
+- Ahmaergo
+- Air Elemental
+- Air Elemental
+- Air Elemental Myrmidon
+- Air Elemental Myrmidon
+- Air Totem Elemental
+- Akroan Hoplite
+- Al'chaia
+- Alagarthas
+- Alastrah
+- Alax Jadescales
+- Albino Dwarf Spirit Warrior
+- Albino Dwarf Warrior
+- Alce Desperto
+- Aldani (Lobsterfolk)
+- Alhoon
+- Alhoon
+- Aljanor Keenblade
+- Alkilith
+- Alkilith
+- Allip
+- Allip
+- Allosaurus
+- Allosaurus
+- Allowak Abominable Yeti
+- Allowak Yeti
+- Almiraj
+- Aloysia Telfan
+- Alseid
+- Altisaur
+- Altisaur
+- Alustriel Silverhand
+- Alyxian Aboleth
+- Amanisha Manivarshi
+- Amarith Coppervein
+- Amber Golem
+- Ambitious Assassin
+- Amble
+- Ambush Drake
+- Amelia Ghallen
+- Amethyst Dragon Wyrmling
+- Amethyst Greatwyrm
+- Ameyali
+- Ammalia Cassalanter
+- Ammit
+- Amnizu
+- Amnizu
+- Amonkhet Dragon Wyrmling
+- Amonkhet Hydra
+- Amonkhet Mummy
+- Amonkhet Mummy Lord
+- Amonkhet Sphinx
+- Amphisbaena
+- Amphisbaena
+- Amrik Vanthampur
+- Amun Sa
+- Anacreda
+- Anagwendol
+- Anarch
+- Anarquista
+- Anastrasya Karelova
+- Anchorite of Talos
+- Ancient Amethyst Dragon
+- Ancient Amonkhet Dragon
+- Ancient Crystal Dragon
+- Ancient Deep Crow
+- Ancient Deep Dragon
+- Ancient Dragon Turtle
+- Ancient Emerald Dragon
+- Ancient Lunar Dragon
+- Ancient Moonstone Dragon
+- Ancient Sapphire Dragon
+- Ancient Sea Serpent
+- Ancient Solar Dragon
+- Ancient Spirit Dragon
+- Ancient Time Dragon
+- Ancient Topaz Dragon
+- Andir Valmakos
+- Andras
+- Android
+- Androsphinx
+- Angel
+- Angel
+- Angel of Amonkhet
+- Angry Sorrowsworn
+- Anhkolox
+- Animal Lord
+- Animated Armor
+- Animated Armor Detention Drone
+- Animated Ballista
+- Animated Breath
+- Animated Broom
+- Animated Broom
+- Animated Chained Library
+- Animated Coffin
+- Animated Drow Statue
+- Animated Flying Sword
+- Animated Furniture
+- Animated Glass Statue
+- Animated Halberd
+- Animated Jade Serpent
+- Animated Knife
+- Animated Object
+- Animated Object (Huge)
+- Animated Object (Large)
+- Animated Object (Medium)
+- Animated Object (Small)
+- Animated Object (Tiny)
+- Animated Rug of Smothering
+- Animated Staff
+- Animated Statue of Lolth
+- Animated Stove
+- Animated Table
+- Animated Tile Chimera
+- Animated Tree
+- Animated Wand
+- Animatronic Allosaurus
+- Ankheg
+- Ankheg
+- Ankylosaurus
+- Ankylosaurus
+- Ankylosaurus Zombie
+- Annis Hag
+- Annis Hag
+- Anointed
+- Anvilwrought Raptor
+- Aphemia
+- Apprentice
+- Apprentice Wizard
+- Apprentice Wizard
+- Aquatic Ghoul
+- Aquatic Troll
+- Arabelle
+- Aranha
+- Arasta
+- Arcanaloth
+- Arcanaloth
+- Arch-hag
+- Archaic
+- Archdruid
+- Archdruid
+- Archduke Zariel of Avernus
+- Archelon
+- Archfiend of Ifnir
+- Archmage
+- Archmage
+- Archon of Boundaries
+- Archon of Falling Stars
+- Archon of Redemption
+- Archpriest
+- Arclight Phoenix
+- Arcturia
+- Argentia Skywright
+- Arlo Kettletoe (Levels 1-4)
+- Arlo Kettletoe (Levels 5-8)
+- Arlo Kettletoe (Levels 9-11)
+- Armadura Animada
+- Armanite
+- Armanite
+- Armasaur
+- Armored Saber-Toothed Tiger
+- Arrant Quill
+- Arrigal
+- Art Elemental Mascot
+- Artus Cimber
+- Aruk Thundercaller Thuunlakalaga
+- Arveiaturace
+- Ash Zombie
+- Ash Zombie
+- Asha Vandree
+- Ashann
+- Asharra
+- Ashdra
+- Ashen Animated Armor
+- Ashen Flying Sword
+- Ashen Heir Anarchist
+- Ashen Heir Assassin
+- Ashen Heir Mage
+- Ashen Heir Veteran
+- Ashen Knight
+- Ashen Rider
+- Ashen Shambling Mound
+- Ashen Veteran
+- Ashen Warhorse
+- Ashtyrranthor
+- Asmodeus
+- Aspect of Bahamut
+- Aspect of Tiamat
+- Assassin Bug
+- Assassin Vine
+- Asteria
+- Asteroid Spider
+- Astral Blight
+- Astral Dreadnought
+- Astral Dreadnought
+- Astral Elf Aristocrat
+- Astral Elf Commander
+- Astral Elf Honor Guard
+- Astral Elf Star Priest
+- Astral Elf Warrior
+- Atash
+- Athar Null
+- Atiba-Pa
+- Atropal
+- Augrek Brighthelm
+- Aunt Dellie
+- Aurak Draconian
+- Aurelia
+- Auril (First Form)
+- Auril (Second Form)
+- Auril (Third Form)
+- Aurinax
+- Aurnozci
+- Aurochs
+- Aurochs
+- Aurumach Rilmani
+- Aurumvorax
+- Aurumvorax Den Leader
+- Auspicia Dran
+- Autognome
+- Autumn Eladrin
+- Autumn Eladrin
+- Avacyn
+- Avarice
+- Avatar of Baalzebul
+- Avatar of Death
+- Avatar of Death
+- Avi
+- Avoral Guardinal
+- Awa
+- Awakened Brown Bear
+- Awakened Elk
+- Awakened Giant Wasp
+- Awakened Rat
+- Awakened Shrub
+- Awakened Shrub
+- Awakened Shrub Totem Elemental
+- Awakened Tree
+- Awakened Tree
+- Awakened White Moose
+- Awakened Zurkhwood
+- Awful Fisher
+- Axe Beak
+- Axe Beak
+- Axe of Mirabar Soldier
+- Ayik Ur
+- Ayo Jabe (Tier 1)
+- Ayo Jabe (Tier 2)
+- Ayo Jabe (Tier 3)
+- Ayperobo Swarm
+- Aza Dowling
+- Azaka Stormfang
+- Azal
+- Azbara Jos
+- Azer
+- Azer Pyromancer
+- Azer Sentinel
+- Azra Nir
+- B'rohg
+- Baalzebul
+- Baalzebul
+- Baaz Draconian
+- Baba Lysaga
+- Baba Lysaga's Creeping Hut
+- Babau
+- Babau
+- Baboon
+- Baboon
+- Badger
+- Badger
+- Bael
+- Bael
+- Baernaloth
+- Bag Jelly
+- Bag of Nails
+- Bak Mei
+- Bakaris Uth Estide
+- Bakunawa
+- Balhannoth
+- Balhannoth
+- Balor
+- Balor
+- Baloth
+- Bandagh
+- Banderhobb
+- Bandit Captain
+- Bandit Captain
+- Bandit Crime Lord
+- Bandit Deceiver
+- Banrion
+- Banshee
+- Banshee
+- Baphomet
+- Barachiel
+- Barbatos
+- Barbed Devil
+- Barbed Devil
+- Barbed Devil
+- Bard
+- Barghest
+- Bariaur Wanderer
+- Barkburr
+- Barlgura
+- Barlgura
+- Barnacle Bess
+- Barnibus Blastwind
+- Baron Vargas Vallakovich
+- Barovian Commoner
+- Barovian Scout
+- Barovian Witch
+- Barrowghast
+- Basilisk
+- Basilisk
+- Bastian Thermandar
+- Battleforce Angel
+- Battlehammer Dwarf
+- Bavlorna Blightstraw
+- Beanstalk Wurm
+- Bearded Devil
+- Bearded Devil
+- Bearded Devil
+- Beast of Malar
+- Bebilith
+- Becklin Uth Viharin
+- Behir
+- Behir
+- Beholder
+- Beholder
+- Beholder Zombie
+- Beholder Zombie
+- Bel
+- Bel
+- Belashyrra
+- Beldora
+- Beledros Witherbloom
+- Belephaion
+- Belial
+- Bepis Honeymaker
+- Berbalang
+- Berlain Shadowdusk
+- Berserker Commander
+- Bestial Spirit
+- Bestial Spirit
+- Beucephalus
+- Bhaal, Ravager
+- Bhaal, Slayer
+- Bheur Hag
+- Bheur Hag
+- Big Momma
+- Big Water Slurpent
+- Big Xorn
+- Biha Babir
+- Billy Beaver
+- Biomancer
+- Birdsquirrel
+- Bitter Breath
+- Bjornhild Solvigsdottir
+- Black Abishai
+- Black Abishai
+- Black Gauntlet of Bane
+- Black Greatwyrm
+- Black Pudding
+- Black Rose Bearer
+- Black Viper
+- Blackguard
+- Blackguard
+- Blacktongue Bullywug
+- Blade Lieutenant
+- Blade Scout
+- Blagothkus
+- Blaze
+- Blazebear
+- Bleak Cabal Void Soother
+- Blight Totem Elemental
+- Blind Artist
+- Blinded Troll
+- Blindheim
+- Blink Dog
+- Blistercoil Weird
+- Blob of Annihilation
+- Blood Drinker Vampire
+- Blood Hawk
+- Blood Hawk
+- Blood Hunter
+- Blood Witch
+- Blood-Toll Harpy
+- Bloodfray Giant
+- Blue Abishai
+- Blue Abishai
+- Blue Greatwyrm
+- Blue Slaad
+- Blue Slaad
+- Blurg
+- Bluto Krogarov
+- Bodak
+- Bodak
+- Bodhi Irenicus
+- Bodytaker Plant
+- Boggle
+- Boggle
+- Boi Gigante
+- Boi Gigante
+- Bol'bara
+- Bone Devil
+- Bone Devil
+- Bone Knight
+- Bone Naga
+- Bone Naga (Guardian)
+- Bone Naga (Spirit)
+- Bone Roc
+- Bone Whelk
+- Boneca Assustadora
+- Boneclaw
+- Boneclaw
+- Boneless
+- Bonnie
+- Boontu Monkey
+- Booyahg Booyahg Booyahg
+- Booyahg Caster
+- Booyahg Whip
+- Booyahg Wielder
+- Borborygmos
+- Bore Worm
+- Borivik Windheim
+- Boromar Smuggler
+- Boromar Underboss
+- Borthak
+- Bosco Daggerhand
+- Boss Augustus
+- Boss Delour
+- Boulderfoot Giant
+- Bozak Draconian
+- Brackish Trudge
+- Braelen Hatherhand
+- Brahma Lutier
+- Brain Breaker
+- Brain in Iron
+- Brain in a Jar
+- Brain in a Jar
+- Brass Greatwyrm
+- Braxat
+- Braxow
+- Bray Martikov
+- Brazen Gorgon
+- Breath Drinker
+- Bridesmaid of Zuggtmoy
+- Brigganock
+- Bristled Moorbounder
+- Broken King Antigonos
+- Brom Martikov
+- Brontodon
+- Brontosaurus
+- Brontosaurus
+- Bronze Greatwyrm
+- Bronze Sable
+- Bronzefume
+- Broom of Animated Attack
+- Brother Adramalech
+- Brother Broumane
+- Brother Morax
+- Brown Bear
+- Brown Bear
+- Brown Scavver
+- Bruna
+- Brusipha
+- Buer
+- Bugbear Chief
+- Bugbear Gardener
+- Bugbear Lieutenant
+- Bugbear Stalker
+- Bulette
+- Bulette
+- Bulette Pup
+- Bulezau
+- Bulezau
+- Bullywug
+- Bullywug Bog Sage
+- Bullywug Croaker
+- Bullywug Knight
+- Bullywug Royal
+- Bullywug Warrior
+- Buppido
+- Burnished Hart
+- Burrowshark
+- Cackler
+- Cadaver Collector
+- Cadaver Collector
+- Cairnwight
+- Calcryx
+- Caldron Magen
+- Cambion
+- Cambion
+- Camel
+- Camel
+- Camlash
+- Campestri
+- Cannith Artificer
+- Canoloth
+- Canopic Golem
+- Captain Hask
+- Captain N'ghathrod
+- Captain Othelstan
+- Captain Xendros
+- Caradoc
+- Caranguejo
+- Carneiro Gigante
+- Carneiro Gigante
+- Carnivorous Flower
+- Carrapato Gigante
+- Carrion Crawler
+- Carrion Crawler
+- Carrion Ogre
+- Carrion Stalker
+- Carrionette
+- Cassiok Shadowdusk
+- Cat
+- Cat Skeleton
+- Category 1 Krasis
+- Category 2 Krasis
+- Category 3 Krasis
+- Catoblepas
+- Caustic Crawler
+- Cavalo Zumbi
+- Cave Badger
+- Cave Bear
+- Cave Fisher
+- Cavil Zaltobar
+- Celeste
+- Celestial Spirit
+- Celestial Spirit
+- Centaur Mummy
+- Centaur Trooper
+- Centaur Warden
+- Centauro
+- Centauro
+- Ceratops
+- Ceratops
+- Cerodon
+- Chain Devil
+- Chamberlain of Zuggtmoy
+- Champion
+- Champion of Gorm
+- Champion of Madarua
+- Champion of Usamigaras
+- Changeling
+- Chaos Quadrapod
+- Chardalyn Berserker
+- Chardalyn Dragon
+- Charmayne Daymore
+- Chasme
+- Chasme
+- Chief Guh
+- Chief Kartha-Kaya
+- Chief Nosnra
+- Chimera
+- Chimera
+- Chimeric Baboon
+- Chimeric Cat
+- Chimeric Fox
+- Chimeric Fox
+- Chimeric Hare
+- Chimeric Rat
+- Chimeric Weasel
+- Chishinix
+- Chishinix' Head
+- Chitine
+- Choker
+- Choker
+- Choldrith
+- Chukka
+- Chupacabra
+- Chuul
+- Chuul
+- Chuul Spore Servant
+- Chwinga
+- Chwinga
+- Chwinga Astronaut
+- Cinder Hulk
+- Cinderhild
+- Cipolla
+- Citadel Spider
+- Claugiyliamatar
+- Clawfoot
+- Clay Gladiator
+- Clay Golem
+- Clay Golem
+- Cloaker
+- Cloaker
+- Cloaker Mutate
+- Clockwork Behir
+- Clockwork Bronze Scout
+- Clockwork Defender
+- Clockwork Dragon
+- Clockwork Horror
+- Clockwork Iron Cobra
+- Clockwork Kraken
+- Clockwork Mule
+- Clockwork Oaken Bolter
+- Clockwork Observer
+- Clockwork Stone Defender
+- Clonk
+- Cloud Giant
+- Cloud Giant
+- Cloud Giant Destiny Gambler
+- Cloud Giant Ghost
+- Cloud Giant Noble
+- Cloud Giant Smiling One
+- Cloud Giant of Evil Air
+- Clovin Belview
+- Clown
+- Clystran
+- Coatl
+- Cobra Gigante Venenosa
+- Cobra Gigante Venenosa
+- Cobra Venenosa Gigante
+- Cockatrice
+- Cockatrice Regent
+- Cog
+- Cogwork Archivist
+- Coldlight Walker
+- Colossus
+- Colossus of Akros
+- Combat Robot
+- Commodore Krux
+- Conclave Dryad
+- Conjurer
+- Conjurer Wizard
+- Conservatory Student
+- Constrictor Snake
+- Construct (Animated Armor)
+- Construct (Helmed Horror)
+- Construct (Modron)
+- Construct (Shield Guardian)
+- Construct Spirit
+- Construct Spirit
+- Constructed Commoner
+- Copper Greatwyrm
+- Copper Stormforge
+- Coral
+- Core Spawn Crawler
+- Core Spawn Emissary
+- Core Spawn Seer
+- Core Spawn Worm
+- Cornelius Watson
+- Corpse Flower
+- Corpse Flower
+- Corrin Delmaco
+- Corrupted Avatar of Lurue
+- Corrupted Giant Shark
+- Corrupted Rat
+- Corruption Devil (Paeliryon)
+- Coruja Gigante
+- Coruja Gigante
+- Coruja Gigante
+- Cosmic Horror
+- Cosmotronic Blastseeker
+- Couatl
+- Count Thullen
+- Counterflux Blastseeker
+- Countess Sansuri
+- Cow
+- Crab
+- Crab Folk
+- Crag Cat
+- Cranium Rat
+- Cranium Rat
+- Cranium Rat Squeaker
+- Cranium Rat Squeaker Swarm
+- Crawling Claw
+- Creeper
+- Creepy Doll
+- Cressaro
+- Crimson Helmed Horror
+- Criosphinx
+- Crocodilo
+- Crokek'toeck
+- Crow
+- Crunch
+- Crushing Wave Priest
+- Crushing Wave Reaver
+- Cryonax
+- Cryovain
+- Crystal Battleaxe
+- Crystal Cave Merfolk
+- Crystal Dragon Wyrmling
+- Crystal Golem
+- Crystal Greatwyrm
+- Crystal Helm Nothic
+- Cudgel Ironsmile
+- Cult Fanatic
+- Cultist Fanatic
+- Cultist Hierophant
+- Cultist of Bane
+- Cultist of Bhaal
+- Cultist of Demogorgon
+- Cultist of Myrkul
+- Cultista
+- Cuprilach Rilmani
+- Curate
+- Curran Corvalin
+- Cyclops
+- Cyclops Oracle
+- Cyclops Sentry
+- Cyrus Belview
+- Daask Bruiser
+- Daask Raider
+- Dabus
+- Daemogoth
+- Daemogoth Titan
+- Dagdra Deepforge
+- Dagryn
+- Dalamar
+- Damaged Flesh Golem
+- Dancing Flame
+- Dancing Item
+- Dandylion
+- Danika Dorakova
+- Dankwood Duergar
+- Dankwood Grung
+- Dankwood Hag
+- Dao
+- Darathra Shendrel
+- Darathra Shendrel
+- Dardew
+- Darien
+- Dark Tide Knight
+- Darkling
+- Darkling
+- Darkling Elder
+- Darkling Elder
+- Darkmantle
+- Darkweaver
+- Darrett Highwater
+- Darz Helgar
+- Davian Martikov
+- Davil Starsong
+- Dead Three Scion
+- Deadbark Dryad
+- Deadstone Cleft Stone Giant
+- Death Cultist
+- Death Dog
+- Death Embrace
+- Death Giant Reaper
+- Death Giant Shrouded One
+- Death Kiss
+- Death Kiss
+- Death Knight
+- Death Knight Aspirant
+- Death Slaad
+- Death Slaad
+- Death Tyrant
+- Death Tyrant
+- Death's Head
+- Death's Head of Bhaal
+- Deathless Rider
+- Deathlock
+- Deathlock
+- Deathlock Mastermind
+- Deathlock Mastermind
+- Deathlock Wight
+- Deathlock Wight
+- Deathpact Angel
+- Deathwolf
+- Decapus
+- Decaton Modron
+- Deck Defender
+- Deep Crow
+- Deep Dragon Wyrmling
+- Deep Dragon Wyrmling
+- Deep Gnome (Svirfneblin)
+- Deep Scion
+- Deep Scion
+- Deep Spider
+- Deepking Horgar Steelshadow V
+- Deer
+- Deer
+- Deformed Duergar
+- Degloth
+- Deinonychus
+- Deinonychus
+- Demelin
+- Demilich
+- Demilich
+- Demobat
+- Demodog
+- Demodragon
+- Demogorgon
+- Demogorgon (Stranger Things
+- Demogorgon Spawn
+- Demon
+- Demon
+- Demon Ichor
+- Demonlord of Ashmouth
+- Demos Magen
+- Dermot Wurder (Tier 1)
+- Dermot Wurder (Tier 2)
+- Dermot Wurder (Tier 3)
+- Derro
+- Derro
+- Derro
+- Derro Apprentice
+- Derro Raider
+- Derro Savant
+- Derro Savant
+- Derro Savant
+- Derwyth
+- Deseyna Majarra
+- Detached Shadow
+- Deva
+- Deva
+- Devil Dog
+- Devkarin Lich
+- Devorastus
+- Devourer
+- Devourer
+- Dezmyr Shadowdusk
+- Dhergoloth
+- Dhergoloth
+- Diabo Espinhento
+- Diatryma
+- Diderius
+- Dimetrodon
+- Dimetrodon
+- Dining Table Mimic
+- Dinosaur Skeleton
+- Dire Corby
+- Dire Troll
+- Dire Troll
+- Dire Wolf
+- Dire Worg
+- Dirt-Under-Nails
+- Disciple
+- Dispater
+- Displacer Beast
+- Displacer Beast Kitten
+- Displacer Fiend
+- Distended Corpse
+- Diva
+- Diva Luma
+- Diviner
+- Diviner Wizard
+- Djeneba
+- Djinni
+- Dohwar
+- Dolgaunt
+- Dolgrim
+- Dolphin
+- Dolphin
+- Dolphin Delighter
+- Domestic Wonder
+- Don-Jon Raskin
+- Donaar Blit'zen
+- Donavich
+- Doninha
+- Doninha Gigante
+- Doomguard Doom Lord
+- Doomguard Rot Blade
+- Doomwake Giant
+- Doppelganger
+- Doric
+- Doru
+- Dr. Cassee Dannell
+- Dracohydra
+- Dracolich
+- Dracolich Vermelho Adulto
+- Draconian Dreadnought
+- Draconian Foot Soldier
+- Draconian Infiltrator
+- Draconic Shard
+- Draconic Spirit
+- Dracophage Subject
+- Draegloth
+- Draegloth
+- Draft Horse
+- Draft Horse
+- Dragon Army Dragonnel
+- Dragon Army Officer
+- Dragon Army Soldier
+- Dragon Blessed
+- Dragon Chosen
+- Dragon Hunter
+- Dragon Speaker
+- Dragon Tortoise
+- Dragon Turtle
+- Dragon Turtle
+- Dragon Turtle Wyrmling
+- Dragonbait
+- Dragonblood Ooze
+- Dragonbone Golem
+- Dragonborn of Bahamut
+- Dragonborn of Sardior
+- Dragonborn of Tiamat
+- Dragonclaw
+- Dragonfang
+- Dragonflesh Abomination
+- Dragonflesh Grafter
+- Dragonnel
+- Dragonpriest
+- Dragonsoul
+- Dragonwing
+- Drake Companion
+- Dralmorrer Borngray
+- Drannin Splithelm
+- Dread Warrior
+- Dream Eater
+- Dreaming Dark Infiltrator
+- Dreaming Dark Mindkiller
+- Drelnza
+- Dretch
+- Dretch
+- Dretch
+- Drevin
+- Drider
+- Drider
+- Drivvin Freth
+- Droki
+- Drow
+- Drow Acolyte
+- Drow Arachnomancer
+- Drow Arachnomancer
+- Drow Assassin
+- Drow Bandit
+- Drow Commander
+- Drow Commoner
+- Drow Cultist
+- Drow Elite Warrior
+- Drow Elite Warrior of Lolth
+- Drow Favored Consort
+- Drow Favored Consort
+- Drow Guard
+- Drow Gunslinger
+- Drow House Captain
+- Drow House Captain
+- Drow Inquisitor
+- Drow Inquisitor
+- Drow Mage
+- Drow Mage of Lolth
+- Drow Matron Mother
+- Drow Matron Mother
+- Drow Noble
+- Drow Priestess of Lolth
+- Drow Priestess of Lolth
+- Drow Scout
+- Drow Shadowblade
+- Drow Shadowblade
+- Drow Spore Servant
+- Drow Spy
+- Drow of Lolth
+- Drowned Ascetic
+- Drowned Assassin
+- Drowned Blade
+- Drowned Master
+- Drufi
+- Druid
+- Druid
+- Dryad
+- Dryad
+- Dryad
+- Dryad Spirit
+- Duchess Brimskarda
+- Duergar
+- Duergar Alchemist
+- Duergar Darkhaft
+- Duergar Despot
+- Duergar Despot
+- Duergar Hammerer
+- Duergar Hammerer
+- Duergar Kavalrachni
+- Duergar Kavalrachni
+- Duergar Mind Master
+- Duergar Mind Master
+- Duergar Screamer
+- Duergar Screamer
+- Duergar Soulblade
+- Duergar Soulblade
+- Duergar Spore Servant
+- Duergar Spy
+- Duergar Stone Guard
+- Duergar Stone Guard
+- Duergar Warlord
+- Duergar Warlord
+- Duergar Xarrorn
+- Duergar Xarrorn
+- Duke Thalamra Vanthampur
+- Duke Zalto
+- Dukha Bhatiyali
+- Dullahan
+- Dum-Dum Goblin
+- Dunbarrow Witch
+- Duodrone
+- Durnan
+- Durnn
+- Durstan Rial
+- Dusk Hag
+- Duskwalker
+- Dust Hulk
+- Dust Mephit
+- Dust Mephit
+- Duvessa Shane
+- Dwarf
+- Dwarf Skeleton
+- Dwarven Worker
+- Dybbuk
+- Dybbuk
+- Dyrrn
+- Dzaan
+- Dzaan's Simulacrum
+- Earth Elemental Myrmidon
+- Earth Elemental Myrmidon
+- Earth Totem Elemental
+- East Wind
+- Eater of Hope
+- Eater of Knowledge
+- Eblis
+- Ebonclaw
+- Ebondeath
+- Echo of Demogorgon
+- Edgin Darvis
+- Edwin Odesseiron
+- Efreeti
+- Efreeti
+- Egg Hunter Adult
+- Egg Hunter Hatchling
+- Eidolon
+- Eidolon
+- Eigeron's Ghost
+- Eira
+- Ekene-Afa
+- Ekengarik
+- Eku
+- Elaina Sartell
+- Elder Black Pudding
+- Elder Brain
+- Elder Brain
+- Elder Brain Dragon
+- Elder Dinosaur
+- Elder Dinosaur (Etali, Primal Storm)
+- Elder Dinosaur (Ghalta, Primal Hunger)
+- Elder Dinosaur (Nezahal, Primal Tide)
+- Elder Dinosaur (Tetzimoc, Primal Death)
+- Elder Dinosaur (Zacama, Primal Calamity)
+- Elder Dinosaur (Zetalpa, Primal Dawn)
+- Elder Giant Lizard
+- Elder Oblex
+- Elder Oblex
+- Elder Tempest
+- Elder Tempest
+- Eldeth Feldrun
+- Eldon Keyward
+- Eldritch Eddy
+- Eldritch Horror Hatchling
+- Eldritch Lich
+- Elemental Cataclysm
+- Elemental Spirit
+- Elemental Spirit
+- Elephant
+- Elephant
+- Eliphas Adulare
+- Elise
+- Elister
+- Elizar Dryflagon
+- Elk
+- Elk
+- Elkhorn
+- Elliach
+- Elok Jaharwon
+- Elzerina Cassalanter
+- Ember
+- Emberhorn Minotaur
+- Emberosa
+- Embric
+- Emerald Claw Commander
+- Emerald Claw Knight
+- Emerald Dragon Wyrmling
+- Emerald Enclave Scout
+- Emerald Greatwyrm
+- Emil Toranescu
+- Emmek Frewn
+- Emo
+- Empyrean
+- Empyrean
+- Empyrean Iota
+- Emrakul
+- Encephalon Cluster
+- Encephalon Gemmule
+- Enchanter
+- Enchanter Wizard
+- Enchanting Infiltrator
+- Endelyn Moongrave
+- Ender Dragon
+- Enderman
+- Engineer
+- Enhanced Medusa
+- Enna Galakiir (Levels 1-4)
+- Enna Galakiir (Levels 5-8)
+- Enna Galakiir (Levels 9-11)
+- Enormous Tentacle
+- Envy
+- Eo Ashmajiir
+- Equinal Guardinal
+- Eriflamme
+- Erinyes
+- Erinyes
+- Erky Timbers
+- Ervan Soulfallen
+- Escher
+- Espectro
+- Espectro
+- Esqueleto
+- Esthetic
+- Estia
+- Eternal
+- Eternal Flame Guardian
+- Eternal Flame Priest
+- Ettercap
+- Ettercap
+- Ettin
+- Ettin
+- Ettin Ceremorph
+- Euryale
+- Evil Mage
+- Evoker
+- Evoker Wizard
+- Exethanter
+- Expeditious Messenger
+- Expert
+- Expert
+- Expert
+- Expert
+- Exul
+- Eye Monger
+- Eye of Fear and Flame
+- Eyedrake
+- Eyestalk of Gzemnid
+- Ezmerelda d'Avenir
+- Ezzat
+- F'yorl
+- Factol Skall
+- Faerie Borrower
+- Faerie Dragon (Blue)
+- Faerie Dragon (Green)
+- Faerie Dragon (Indigo)
+- Faerie Dragon (Orange)
+- Faerie Dragon (Red)
+- Faerie Dragon (Violet)
+- Faerie Dragon (Yellow)
+- Faerie Dragon Adult
+- Faerie Dragon Youth
+- Faerie Pathlighter
+- Faerie Pest
+- Faerl
+- Fala Lefaliir
+- Falcon
+- Faldorn
+- False Lich
+- Fantasma
+- Farastu Demodand
+- Farastu Stalker
+- Farmer
+- Faroul
+- Farrow
+- Fastieth
+- Fate Hag
+- Fated Shaker
+- Fathomer
+- Fazrian
+- Feathergale Knight
+- Fel Ardra
+- Fel'rekt Lafeen
+- Felbarren Dwarf
+- Felgolos
+- Felidar
+- Felidar
+- Female Steeder
+- Female Steeder
+- Female Steeder
+- Fennor
+- Fensir Devourer
+- Fensir Skirmisher
+- Fenthaza
+- Feonor
+- Feral Ashenwight
+- Fernitha
+- Ferocidon
+- Ferol Sal
+- Ferrumach Rilmani
+- Fewmaster Gholcag
+- Fey Spirit
+- Fey Spirit
+- Feyr
+- Fhenimore
+- Fidelio
+- Fiend Cultist
+- Fiendish Auger
+- Fiendish Flesh Golem
+- Fiendish Formian
+- Fiendish Giant Spider
+- Fiendish Icon
+- Fiendish Orc
+- Fiendish Spirit
+- Fiendish Spirit
+- Fierna
+- Figaro
+- Firbolg Primeval Warden
+- Firbolg Wanderer
+- Fire Elemental Myrmidon
+- Fire Elemental Myrmidon
+- Fire Giant Dreadnought
+- Fire Giant Dreadnought
+- Fire Giant Forgecaller
+- Fire Giant Royal Headsman
+- Fire Giant Servant
+- Fire Giant of Evil Fire
+- Fire Guardian
+- Fire Hellion
+- Fire Kraken
+- Firefist
+- Firegaunt
+- Firemane Angel
+- Firenewt Warlock of Imix
+- Firenewt Warlock of Imix
+- Firenewt Warrior
+- Firenewt Warrior
+- First-Year Student
+- Fish
+- Fist of Bane
+- Five-Armed Troll
+- Flabbergast
+- Flail Snail
+- Flail Snail
+- Flameskull
+- Flameskull
+- Flamewrath
+- Flaming Skeleton
+- Flapjack
+- Flask of Wine
+- Fleecemane Lion
+- Flesh Colossus
+- Flesh Golem
+- Flesh Golem
+- Flesh Meld
+- Flight Alabaster Angel
+- Flight Goldnight Angel
+- Flight of Moonsilver Angel
+- Flimp Shagglecran
+- Flind
+- Flind
+- Flitterstep Eidolon
+- Flizzlebin
+- Floon Blagmaar
+- Flumph
+- Flumph
+- Flux Blastseeker
+- Fluxcharger
+- Flying Dagger
+- Flying Horror
+- Flying Monkey
+- Flying Rocking Horse
+- Flying Shield
+- Flying Snake
+- Flying Snake
+- Flying Staff
+- Flying Sword
+- Flying Trident
+- Flying Wand
+- Flying Wonder
+- Fog Giant
+- Foghome
+- Fomorian
+- Fomorian
+- Fomorian Deep Crawler
+- Fomorian Noble
+- Forest Master
+- Foresworn
+- Forge Fitzwilliam
+- Forlarren
+- Four-Armed Gargoyle
+- Four-Armed Statue
+- Four-Armed Troll
+- Fox
+- Fractal Mascot
+- Fractine
+- Fragment of Krokulmar
+- Fraternity of Order Law Bender
+- Fraz-Urb'luu
+- Fraz-Urb'luu
+- Frilled Deathspitter
+- Frody Dartwild
+- Froghemoth
+- Froghemoth
+- Froghemoth Elder
+- Frontline Medic
+- Frost Druid
+- Frost Giant Everlasting One
+- Frost Giant Everlasting One
+- Frost Giant Ice Shaper
+- Frost Giant Servant
+- Frost Giant of Evil Water
+- Frost Salamander
+- Frost Salamander
+- Frost Worm
+- Frostmourn
+- Frozen Golem
+- Frulam Mondath
+- Fume Drake
+- Fungal Servant
+- Fury of Kostchtchie
+- Gadabout
+- Gadof Blinsky
+- Gaj
+- Galazeth Prismari
+- Galeb Duhr
+- Galeb Duhr
+- Galeokaerda
+- Gallows Speaker
+- Galsariad Ardyth (Tier 1)
+- Galsariad Ardyth (Tier 2)
+- Galsariad Ardyth (Tier 3)
+- Galvan
+- Galvan Magen
+- Galvanic Blastseeker
+- Galvanice Weird
+- Gammon Xungoon
+- Ganso Gigante
+- Gar Shatterkeel
+- Gar Shatterkeel
+- Gargantua
+- Gargantuan Rug of Smothering
+- Gargoyle
+- Gargoyle
+- Garra
+- Garret Levistusson
+- Gas Spore
+- Gas Spore Fungus
+- Gash
+- Gato
+- Gauth
+- Gauth
+- Gazer
+- Gazer
+- Gearbox
+- Gearkeeper Construct
+- Geist
+- Gelatinous Cube
+- Gelatinous Cube
+- Gem Stalker
+- Geonid
+- Gertrube
+- Gertruda
+- Geryon
+- Geryon
+- Ghald
+- Ghallanda Troubleshooter
+- Ghast Gravecaller
+- Ghazrim DuLoc
+- Ghelryn Foehammer
+- Ghostblade Eidolon
+- Giant Axe Beak
+- Giant Badger
+- Giant Canary
+- Giant Centipede
+- Giant Centipede
+- Giant Child
+- Giant Constrictor Snake
+- Giant Constrictor Snake
+- Giant Coral Snake
+- Giant Corrupted Rat
+- Giant Crab
+- Giant Crab
+- Giant Crayfish
+- Giant Dragonfly
+- Giant Elk
+- Giant Elk
+- Giant Fire Beetle
+- Giant Fire Beetle
+- Giant Fly
+- Giant Fly
+- Giant Flying Spider
+- Giant Four-Armed Gargoyle
+- Giant Goat
+- Giant Goat
+- Giant Hyena
+- Giant Hyena
+- Giant Insect
+- Giant Lightning Eel
+- Giant Lizard
+- Giant Lizard
+- Giant Lynx
+- Giant Octopus
+- Giant Octopus
+- Giant Ox
+- Giant Poisonous Snake
+- Giant Ram
+- Giant Raven
+- Giant Riding Lizard
+- Giant River Serpent
+- Giant Rocktopus
+- Giant Scorpion
+- Giant Scorpion
+- Giant Sea Eel
+- Giant Sea Horse
+- Giant Seahorse
+- Giant Shark
+- Giant Shark
+- Giant Shark Skeleton
+- Giant Slug
+- Giant Snail
+- Giant Snapping Turtle
+- Giant Space Hamster
+- Giant Squid
+- Giant Strider
+- Giant Strider
+- Giant Subterranean Lizard
+- Giant Swan
+- Giant Tick
+- Giant Venomous Snake
+- Giant Vulture
+- Giant Walrus
+- Giant Wasp
+- Giant Weasel
+- Giant Whirlwyrm
+- Giant White Moray Eel
+- Giant Zombie Constrictor Snake
+- Gibbering Mouther
+- Gibbering Mouther
+- Gibberling
+- Gibberling
+- Gideon Lightward
+- Giff
+- Giff
+- Giff Shipmate
+- Giff Shock Trooper
+- Giff Warlord
+- Gigant
+- Gigante
+- Gildha Duhn
+- Gingerbrute
+- Gingwatzim
+- Girallon
+- Girallon
+- Girallon Zombie
+- Gisela
+- Gishath, Sun's Avatar
+- Githyanki Buccaneer
+- Githyanki Dracomancer
+- Githyanki Gish
+- Githyanki Gish
+- Githyanki Kith'rak
+- Githyanki Kith'rak
+- Githyanki Knight
+- Githyanki Knight
+- Githyanki Star Seer
+- Githyanki Supreme Commander
+- Githyanki Supreme Commander
+- Githyanki Warrior
+- Githyanki Warrior
+- Githyanki Xenomancer
+- Githzerai Anarch
+- Githzerai Anarch
+- Githzerai Enlightened
+- Githzerai Enlightened
+- Githzerai Futurist
+- Githzerai Monk
+- Githzerai Monk
+- Githzerai Psion
+- Githzerai Traveler
+- Githzerai Uniter
+- Githzerai Zerth
+- Githzerai Zerth
+- Glabbagool
+- Glabrezu
+- Glabrezu
+- Gladiator
+- Gladiator
+- Glaive
+- Glass Pegasus
+- Glasswork Golem
+- Glasya
+- Gloam
+- Gloamwing
+- Gloine Nathair-Nathair
+- Gloom Weaver
+- Gloomstalker
+- Glyphic Shroomlight
+- Glyster
+- Gnarlid
+- Gnoll Demoniac
+- Gnoll Fang of Yeenoghu
+- Gnoll Fang of Yeenoghu
+- Gnoll Flesh Gnawer
+- Gnoll Hunter
+- Gnoll Pack Lord
+- Gnoll Pack Lord
+- Gnoll Witherling
+- Gnome Ceremorph
+- Gnome Squidling
+- Goat
+- Goat
+- Goblin Boss
+- Goblin Boss
+- Goblin Boss Archer
+- Goblin Gang Member
+- Goblin Hexer
+- Goblin Minion
+- Goblin Psi Brawler
+- Goblin Psi Commander
+- Gold Greatwyrm
+- Gold-Forged Sentinel
+- Golden Stag
+- Golgari Shaman
+- Goliath Giant-Kin
+- Goliath Warrior
+- Goliath Werebear
+- Gomazoa
+- Gondolo
+- Goon
+- Goon Balloon
+- Goose Mother
+- Gorgon
+- Gorgon
+- Gorila Gigante
+- Goristro
+- Goristro
+- Gorka Tharn
+- Gorvan Ironheart
+- Gorzil's Gang Troglodyte
+- Grabstab
+- Grandfather Oak
+- Grandfather Zitembe
+- Grandlejaw
+- Grandolpha Muzgardt
+- Granite Juggernaut
+- Graveyard Revenant
+- Gray Ooze
+- Gray Ooze
+- Gray Ooze Glob
+- Gray Render
+- Gray Scavver
+- Gray Slaad
+- Gray Slaad
+- Graz'zt
+- Grazilaxx
+- Great Cat
+- Great Chief Halric Bonesnapper
+- Great Kroom, Purple Worm
+- Great Ulfe
+- Greater Death Dragon
+- Greater Shadow Horror
+- Greater Star Spawn Emissary
+- Greater Tyrant Shadow
+- Green Abishai
+- Green Abishai
+- Green Greatwyrm
+- Green Hag
+- Green Hag
+- Green Slaad
+- Green Slaad
+- Gregir Fendelsohn (Levels 1-4)
+- Gregir Fendelsohn (Levels 5-8)
+- Gregir Fendelsohn (Levels 9-11)
+- Grell
+- Grell
+- Grell Psychic
+- Gremishka
+- Gremlin
+- Gremorly's Ghost
+- Grenl
+- Grick
+- Grick
+- Grick Alpha
+- Grick Ancient
+- Griffin
+- Griffin (Type 1)
+- Griffin (Type 2)
+- Griffon
+- Griffon
+- Griffon Cavalry Rider
+- Grim Champion of Bloodshed
+- Grim Champion of Desolation
+- Grim Champion of Pestilence
+- Grimlock
+- Grimlock
+- Grimzod Gargenhale
+- Grinda Garloth
+- Grinning Cat
+- Grippli Warrior
+- Grisdelfawr
+- Grisha
+- Groff
+- Grotesque Tentacle
+- Grottenelle Stonecutter
+- Grum'shar
+- Grung
+- Grung
+- Grung Elite Warrior
+- Grung Elite Warrior
+- Grung Wildling
+- Grung Wildling
+- Grunka
+- Grutha
+- Gryz Alakritos
+- Guard Captain
+- Guardian Giant
+- Guardian Naga
+- Guardian Naga
+- Guardian Portrait
+- Guardian Wolf
+- Guardian of Gorm
+- Guerreiro
+- Gulthias Blight
+- Gundren Rockseeker
+- Gundren Rockseeker
+- Gunvald Halraggson
+- Guthash
+- Gwyn Oresong
+- Gynosphinx
+- Hadozee Explorer
+- Hadozee Shipmate
+- Hadozee Warrior
+- Hadrosaur
+- Hadrosaurus
+- Hadrosaurus
+- Haint
+- Halaster Blackcloak
+- Halaster Horror
+- Halaster Puppet
+- Half-Blue Dragon Gladiator
+- Half-Dragon
+- Half-Green Dragon Assassin
+- Half-Ogre (Ogrillon)
+- Half-Red Dragon Gladiator
+- Half-Red Dragon Veteran
+- Halog
+- Hamadryad
+- Hamish Hewland
+- Hammerskull
+- Hands of Havoc Fire Starter
+- Hangry Otyugh
+- Hanne Hallen
+- Hare
+- Harengon Brigand
+- Harengon Sniper
+- Harkina Hunt
+- Harmonium Captain
+- Harmonium Peacekeeper
+- Harpy
+- Harpy
+- Harpy
+- Harpy Matriarch
+- Harrow Hawk
+- Harrow Hound
+- Harshnag
+- Harvester Devil
+- Hashalaq Quori
+- Hashutu
+- Hastain
+- Haungharassk
+- Haunting Revenant
+- Hazvongel
+- Headless Body
+- Headless Iron Golem
+- Heartstabber Mosquito
+- Hedrun Arnsfirth
+- Helga Ruvak
+- Hell Hound
+- Hell Hound
+- Hell Hound
+- Hellcat (Bezekira)
+- Hellenhild
+- Hellenrae
+- Hellfire Engine
+- Hellfire Engine
+- Hellion
+- Hellion (Enorme)
+- Hellion (Grande)
+- Hellion (Huge)
+- Hellion (Large)
+- Hellwasp
+- Hellwasp Grub
+- Helmed Horror
+- Helmed Horror
+- Helmed Horror Detention Drone
+- Hengar Aesnvaard
+- Henrik van der Voort
+- Heralds of Dust Exorcist
+- Heralds of Dust Remnant
+- Hertilod
+- Hester Barch
+- Hew Hackinstone
+- Hexton Modron
+- Hezrou
+- Hezrou
+- Hidra
+- Hiena
+- Hiena Gigante
+- Hiena Gigante
+- High Fae Impostor
+- High Fae Kindguard
+- High Fae Mage
+- High Fae Noble
+- Hill Giant
+- Hill Giant
+- Hill Giant Avalancher
+- Hill Giant Sergeant
+- Hill Giant Servant
+- Hill Giant Subchief
+- Hill Giant, Blorbo
+- Hippocamp
+- Hippogriff
+- Hippogriff
+- Hippopotamus
+- Hippopotamus
+- Hjoldak Hollowhelm
+- Hlam
+- Hoard Mimic
+- Hoard Scarab
+- Hobgoblin Captain
+- Hobgoblin Captain
+- Hobgoblin Devastator
+- Hobgoblin Devastator
+- Hobgoblin Iron Shadow
+- Hobgoblin Iron Shadow
+- Hobgoblin Warlord
+- Hobgoblin Warlord
+- Holga Kilgore
+- Hollow Dragon
+- Hollyphant
+- Homarid
+- Homunculus
+- Homunculus
+- Homunculus Servant
+- Honna
+- Hook Horror
+- Hook Horror
+- Hook Horror Spore Servant
+- Horizonback Tortoise
+- Horncaller
+- Horned Devil
+- Horned Devil
+- Horned Frog
+- Horned Sister
+- Horrid Plant
+- Host of Herons Angel
+- Hound Archon
+- Hound of Ill Omen
+- Howler
+- Howler
+- Howling Hatred Initiate
+- Howling Hatred Priest
+- Hrabbaz
+- Hrigg Roundrook
+- Hrossk
+- Huge Giant Crab
+- Huge Gray Ooze
+- Huge Ochre Jelly
+- Huge Polar Bear
+- Hulgaz
+- Hulil Lutan
+- Hulking Crab
+- Hulking Shadow
+- Humanoid Mutate
+- Hundred-Handed One
+- Hungry Sorrowsworn
+- Hunter Shark
+- Hunter Shark
+- Hurda
+- Hurricane
+- Husk Zombie
+- Hutijin
+- Hybrid Brute
+- Hybrid Flier
+- Hybrid Poisoner
+- Hybrid Shocker
+- Hybrid Spy
+- Hydia Moonmusk
+- Hydra
+- Hydra
+- Hydroloth
+- Hyena
+- Hypnos Magen
+- Hythonia
+- Iarno "Glasstaff" Albrek
+- Iaseda
+- Ice Devil
+- Ice Mephit
+- Ice Piercer
+- Ice Spider Queen
+- Icewind Kobold
+- Icewind Kobold Zombie
+- Icy Simulacrum
+- Ifan Talro'a
+- Ignatius Inkblot
+- Ignia
+- Illithilich
+- Illusionist
+- Illusionist Wizard
+- Ilvara Mizzrym
+- Imelda
+- Imix
+- Immortal Lotus Monk
+- Imoen
+- Imp
+- Imp
+- Imp Trickster
+- Imperator Uthor
+- Incarnation of Transience
+- Incarnation of Vibrance
+- Incomplete Dragon Skeleton
+- Incubus
+- Incubus
+- Inda Malayuri
+- Indentured Spirit
+- Indrina Lamsensettle
+- Infant Basilisk
+- Infant Hook Horror
+- Infected Elder Brain
+- Infected Townsperson
+- Inkling Mascot
+- Insight Acuere
+- Inspired
+- Intellect Devourer
+- Intellect Devourer
+- Intellect Snare
+- Intelligent Black Pudding
+- Invisible Stalker
+- Invisible Stalker
+- Iona
+- Irda Seeker
+- Irda Veil Keeper
+- Ireena Kolyana
+- Iriad
+- Irisoth
+- Iron Cobra
+- Iron Consul
+- Iron Defender
+- Iron Golem
+- Iron Golem
+- Iron Spider
+- Ironscale Hydra
+- Irvan Wastewalker (Tier 1)
+- Irvan Wastewalker (Tier 2)
+- Irvan Wastewalker (Tier 3)
+- Isabela Folcarae
+- Isarr Kronenstrom
+- Isendraug
+- Ishel
+- Ishvern
+- Iskander
+- Ismark Kolyanovich
+- Isolde
+- Isperia
+- Istarian Drone
+- Istrid Horn
+- Ivlis
+- Ixitxachitl
+- Ixitxachitl Cleric
+- Iymrith
+- Izek Strazni
+- Jabberwock
+- Jackal
+- Jackal
+- Jackalwere
+- Jackalwere
+- Jacko
+- Jaculi
+- Jade Giant Spider
+- Jade Statue
+- Jade Tigress
+- Jaheira
+- Jalester Silvermane
+- Jalynvyr Nir'Thinn
+- James Cryon
+- Jamil A'alithiya
+- Jammer Leech
+- Jamna Gleamsilver
+- Jandar Chergoba
+- Jarad Vod Savo
+- Jarazoun
+- Jarl Grugnur
+- Jarl Storvald
+- Jarlaxle Baenre
+- Jarund Elkhardt
+- Jasper Dimmerchasm
+- Jelayne
+- Jenevere
+- Jenks
+- Jermlaine
+- Jerot Galgin
+- Jessamine
+- Jeyev Veldrews
+- Jiangshi
+- Jijibisha Manivarshi
+- Jim Darkmagic
+- Jimjar
+- Jingle Jangle
+- Jobal
+- Jon Irenicus
+- Jorasco Medic
+- Josbert Plum
+- Joster Mareet
+- Jot
+- Juiblex
+- Juliana
+- Junior Drow Priestess of Lolth
+- Juvenile Eldritch Horror
+- Juvenile Hook Horror
+- Juvenile Kraken
+- Juvenile Mimic
+- K'Tulah
+- K'thriss Drow'b
+- Kaaltar
+- Kaarghaz
+- Kadroth
+- Kaevja Cynavern
+- Kagain
+- Kakkuu Spyder-Fiend
+- Kala Mabarin
+- Kalain
+- Kalaman Soldier
+- Kalaraq Quori
+- Kalashtar
+- Kalka-Kylla
+- Kamadan
+- Kansaldi Fire-Eyes
+- Kapak Draconian
+- Karas Chembryl
+- Karavarix
+- Karrnathi Undead Soldier
+- Kasem Aroon
+- Kasimir Velikov
+- Kavil Mereshanter
+- Kavoda
+- Kavu Predator
+- Kaylan Renaudon
+- Kedjou Kamal
+- Keg Robot
+- Kelek
+- Kella Darkhope
+- Kellikilli
+- Kelpie
+- Kelson Darktreader
+- Kelubar Consul
+- Kelubar Demodand
+- Kender Skirmisher
+- Kenku
+- Kenku
+- Ker-arach
+- Keresta Delvingstone
+- Kevetta Dolindar
+- Khai Kiroth
+- Khalessa Draga
+- Kharbek
+- Khargra
+- Khaspere Drylund
+- Ki-rin
+- Ki-rin
+- Kianna
+- Kiddywidget
+- Kieren
+- Killer Whale
+- Killer Whale
+- Killmoulis
+- Kindori
+- King Hekaton
+- King Jhaeros
+- King Snurre
+- King of Feathers
+- Kingsport
+- Kinyel Druu'giir
+- Kiril Stoyanovich
+- Kivan
+- Klauth
+- Knight of Eldraine
+- Knucklehead Trout
+- Koalinth
+- Koalinth Sergeant
+- Kobold Alado
+- Kobold Dragonshield
+- Kobold Dragonshield
+- Kobold Elite
+- Kobold Inventor
+- Kobold Inventor
+- Kobold Scale Sorcerer
+- Kobold Scale Sorcerer
+- Kobold Tinkerer
+- Kobold Underling
+- Kobold Vampire Spawn
+- Koh Tam
+- Koi Prawn
+- Kol'daan
+- Kolyarut
+- Kopoha
+- Korex
+- Koris
+- Korred
+- Korred
+- Kostchtchie
+- Kozilek
+- Kraken
+- Kraken
+- Kraken Priest
+- Kraul Death Priest
+- Kraul Warrior
+- Krebbyg Masq'il'yr
+- Krell Grohlg
+- Krenko
+- Krull
+- Kruthik Hive Lord
+- Kun Ahn-Jun
+- Kundarak Warden
+- Kuo-toa
+- Kuo-toa Archpriest
+- Kuo-toa Heretic
+- Kuo-toa Marauder
+- Kuo-toa Monitor
+- Kuo-toa Whip
+- Kurr
+- Kusa Xungoon
+- Kyrilla, Accursed Gorgon
+- Kysh
+- Lacedon
+- Lacedon Ghoul
+- Lady Dre
+- Lady Fiona Wachter
+- Lady Gondafrey
+- Lady Illmarrow
+- Lady Lydia Petrovna
+- Laeral Silverhand
+- Lagarto
+- Lagarto
+- Lagarto Gigante
+- Lagarto Gigante
+- Lahnis
+- Laiba "Nana" Rosse
+- Laleh Ghorbani
+- Lamai Tyenmo
+- Lamia
+- Lampad
+- Langdedrosa Cyanwrath
+- Lantern Archon
+- Large Mimic
+- Large Mimic
+- Larva
+- Larva
+- Laskilar
+- Laurin Ophidas
+- Lava Child
+- Lawmage
+- Laysa Matulin
+- Lazav
+- Leedara
+- Left Hand of Manshoon
+- Lemure
+- Leonin Iconoclast
+- Leosin Erlanthar
+- Leprechaun
+- Lesser Death Dragon
+- Lesser Mummy Lord
+- Lesser Star Spawn Emissary
+- Lesser Tyrant Shadow
+- Leucrotta
+- Leviathan
+- Levistus
+- Levna Drakehorn
+- Lhammaruntosz
+- Liara Portyr
+- Lichen Lich
+- Lief Lipsiege
+- Lifecraft Elephant
+- Lifferlas
+- Light Devourer
+- Lightning Golem
+- Lightning Hulk
+- Linan Swift
+- Lince Gigante
+- Lince Gigante
+- Linvala
+- Liondrake
+- Living Bigby's Hand
+- Living Blade of Disaster
+- Living Burning Hands
+- Living Cloudkill
+- Living Demiplane
+- Living Doll
+- Living Iron Statue
+- Living Lightning Bolt
+- Living Portent
+- Living Unseen Servant
+- Lizard
+- Lizard King
+- Lizard Queen
+- Lizardfolk
+- Lizardfolk Commoner
+- Lizardfolk Geomancer
+- Lizardfolk Render
+- Lizardfolk Scaleshield
+- Lizardfolk Shaman
+- Lizardfolk Sovereign
+- Lizardfolk Subchief
+- Lizardfolk Warden
+- Loading Rig
+- Lobo
+- Lobo
+- Locathah
+- Locathah Hunter
+- Lohezet
+- Lonely Sorrowsworn
+- Lonelywood Banshee
+- Lord Soth
+- Lords' Alliance Guard
+- Lords' Alliance Spy
+- Lorehold Apprentice
+- Lorehold Pledgemage
+- Lorehold Professor of Chaos
+- Lorehold Professor of Order
+- Lorry Wanwillow
+- Lorthuun
+- Lorwyn Giant
+- Losser Mirklav
+- Lost Sorrowsworn
+- Lothar
+- Loup Garou
+- Lowarnizel
+- Lu Zhong Yin
+- Ludmilla Vilisevic
+- Lulu
+- Lumalia
+- Lunar Dragon Wyrmling
+- Lungtian
+- Luvash
+- Lycanthropickle
+- Lynx Creatlach
+- Lyra
+- Lyrandar Scion
+- Lysan
+- Lyzandra "Lyzzie" Calderos
+- Macaw
+- Mad Golem
+- Mad Maggie
+- Mad Mary
+- Madam Eva
+- Madam Kulp
+- Maddgoth's Homunculus
+- Maegla Tarnlar
+- Maelephant
+- Maelephant Nomad
+- Mage Apprentice
+- Mage Hunter
+- Mage of Usamigaras
+- Magewright
+- Maggie Keeneyes (Tier 1)
+- Maggie Keeneyes (Tier 2)
+- Maggie Keeneyes (Tier 3)
+- Magister Umbero Zastro
+- Magma Mephit
+- Magma Mephit
+- Magmin
+- Magmin
+- Magnifico
+- Mago
+- Majesto
+- Malaina van Talstiv
+- Malaxxix
+- Male Steeder
+- Male Steeder
+- Malformed Kraken
+- Malinia
+- Malivar
+- Mammon
+- Mammoth
+- Mammoth
+- Manafret Cherryport
+- Manes
+- Manes
+- Manes Vaporspawn
+- Manshoon
+- Manshoon
+- Manshoon Simulacrum
+- Manticore
+- Manticore
+- Manticore, Heart-Piercer
+- Mantrap
+- Marfulb
+- Marid
+- Marid
+- Marilith
+- Marilith
+- Marisa
+- Markham Southwell
+- Markos Delphi
+- Marlos Urnrayle
+- Marta Moonshadow
+- Martial Arts Adept
+- Marut
+- Mary Greymalkin
+- Marzena Belview
+- Maschin-i-Bozorg
+- Master Refrum
+- Master Sage
+- Master Thief
+- Master of Cruelties
+- Master of Souls
+- Mastiff
+- Mastiff
+- Mattrim "Threestrings" Mereg
+- Maude
+- Maurezhi
+- Maurezhi
+- Maw Demon
+- Maw Demon
+- Maw of Sekolah
+- Maw of Yeenoghu
+- Maxeene
+- Meazel
+- Meazel
+- Mechachimera
+- Mechanical Bird
+- Medani Inquisitive
+- Medusa
+- Medusa
+- Medusa
+- Meenlock
+- Meenlock
+- Meera Raheer
+- Meeseeks
+- Megapede
+- Melannor Fellbranch
+- Meletian Hoplite
+- Melissara Shadowdusk
+- Meloon Wardragon
+- Memory Web
+- Mend-nets
+- Mennek Ariz
+- Mephistopheles
+- Mephistopheles
+- Mercane
+- Mercenary Envoy
+- Mercion
+- Mercykiller Bloodhound
+- Merfolk
+- Merfolk Salvager
+- Merfolk Scout
+- Merfolk Skirmisher
+- Merfolk Wavebender
+- Meri
+- Merregon
+- Merregon
+- Merrenoloth
+- Merrenoloth
+- Merrow
+- Merrow
+- Merrow Doublespeaker
+- Merrow Extortionist
+- Merrow Haranguer
+- Merrow Shallowpriest
+- Metal Wasp
+- Metallic Peacekeeper
+- Metallic Warbler
+- Mev Flintknapper
+- Mezzoloth
+- Mezzoloth
+- Miasmorne
+- Mighty Servant of Leuk-o
+- Miirym
+- Milivoj
+- Mimic
+- Mimic Chair
+- Mind Drinker Vampire
+- Mind Flayer
+- Mind Flayer Arcanist
+- Mind Flayer Clairvoyant
+- Mind Flayer Nothic
+- Mind Flayer Prophet
+- Mind Flayer Psion
+- Mind Mage
+- Mind's Eye Matter Smith
+- Mindwitness
+- Mindwitness
+- Minotaur
+- Minotaur Archaeologist
+- Minotaur Infiltrator
+- Minotaur Living Crystal Statue
+- Minotaur Skeleton
+- Minotaur Skeleton
+- Minotaur of Baphomet
+- Minsc and Boo!
+- Miraj Vizann
+- Miros Xelbrin
+- Mirran
+- Mirror Shade
+- Mirt
+- Mishka Belview
+- Mist Hulk
+- Mister Light
+- Mister Threadneedle
+- Mister Witch
+- Mite
+- Mjenir
+- Mobar
+- Modron Duodrone
+- Modron Monodrone
+- Modron Pentadrone
+- Modron Planar Incarnate
+- Modron Quadrone
+- Modron Tridrone
+- Moghadam
+- Molliver
+- Moloch
+- Moloch
+- Molten Magma Roper
+- Molydeus
+- Molydeus
+- Monastic High Curator
+- Monastic Infiltrator
+- Monastic Operative
+- Mongrelfolk
+- Monodrone
+- Monstrous Peryton
+- Moonlight Guardian
+- Moonshark
+- Moonstone Dragon Wyrmling
+- Moorbounder
+- Morak Ur'gray
+- Morcego Gigante
+- Mordakhesh
+- Morgantha
+- Morkoth
+- Morkoth
+- Morte
+- Mortlock Vanthampur
+- Morwena Veilmist
+- Mossback Steward
+- Mountain Goat
+- Mouth of Grolantor
+- Mouth of Grolantor
+- Mr. Dory
+- Mr. Greystone
+- Mr. Honeycutt
+- Mud Hulk
+- Mud Mephit
+- Mud Mephit
+- Muiral
+- Mule
+- Mule
+- Mummy Lord
+- Murder Comet
+- Murgaxor
+- Musharib
+- Musteval Guardinal
+- Mutated Drow
+- Myconid Adult
+- Myconid Adult
+- Myconid Adulto
+- Myconid Broto
+- Myconid Soberano
+- Myconid Sovereign
+- Myconid Spore Servant
+- Myconid Sprout
+- Myla
+- Myx Nargis Ruba
+- Na
+- Nabassu
+- Nabassu
+- Naergoth Bladelord
+- Naes Inuus
+- Naevys Tharesso
+- Nafas
+- Nafik
+- Naga Espiritual
+- Nagpa
+- Nagpa
+- Nahual
+- Naiad
+- Naiad
+- Nalfeshnee
+- Nalfeshnee
+- Nanny Pu'pu
+- Nar'l Xibrindas
+- Narbeck Horn
+- Narrak
+- Narth Tezrin
+- Narthus
+- Narzugon
+- Narzugon
+- Nass Lantomir's Ghost
+- Nat
+- Nauk
+- Navid
+- Naxa
+- Naxene Drathkala
+- Necrichor
+- Necro-Alchemist
+- Necromancer
+- Necromancer Wizard
+- Necromite of Myrkul
+- Necrotic Centipede
+- Nedylene
+- Needle Blight
+- Needle Blight
+- Needle Blight
+- Needle Lord
+- Needle Spawn
+- Neh-thalggu
+- Nellik
+- Nene
+- Neo-Otyugh
+- Neogi
+- Neogi
+- Neogi Hatchling
+- Neogi Hatchling
+- Neogi Hatchling Swarm
+- Neogi Master
+- Neogi Master
+- Neogi Pirate
+- Neogi Void Hunter
+- Neothelid
+- Neothelid
+- Nepartak
+- Nereid
+- Nergaliid
+- Neronvain
+- Nester
+- Nevermind Gnome Inventor
+- Nevermind Gnome Mastermind
+- Night Blade
+- Night Hag
+- Night Hag
+- Night Scavver
+- Nightmare
+- Nightmare
+- Nightmare Beast
+- Nightmare Haunt
+- Nightmare Shepherd
+- Nightsea Chil-liren
+- Nightveil Specter
+- Nightwalker
+- Nightwalker
+- Nihiloor
+- Nikolai Wachter
+- Nilbog
+- Nilbog
+- Niles Breakbone
+- Nimblewright
+- Nimblewright Guard
+- Nimblewright Hulk
+- Nimblewright Steed
+- Nimir
+- Nimira
+- Nimuel
+- Nine-Fingers Keene
+- Nintra Siotta
+- Niv-Mizzet
+- Nivix Cyclops
+- Nixylanna Vidorant
+- Noble Prodigy
+- Noggle Ransacker
+- Noggle Wild Mage
+- Nonaton Modron
+- Noori
+- Norker
+- Norker War Leader
+- Nosferatu
+- Noska Ur'gray
+- Nothic
+- Nothic
+- Nundro Rockseeker
+- Nupperibo
+- Nupperibo
+- Nycaloth
+- Nycaloth
+- Nym
+- Nyssa Otellion
+- Nythalyn Henlifel
+- Nyx-Fleece Ram
+- Oak Truestrike
+- Oaken Bolter
+- Obaya Uday
+- Oblex Spawn
+- Oblex Spawn
+- Obliteros
+- Obmi
+- Obzedat Ghost
+- Occult Extollant
+- Occult Initiate
+- Occult Silvertongue
+- Oceanus
+- Ochre Jelly
+- Ochre Jelly
+- Octon Modron
+- Octopus
+- Octopus
+- Oculorb
+- Oddlewin
+- Ogre Battering Ram
+- Ogre Battering Ram
+- Ogre Bolt Launcher
+- Ogre Bolt Launcher
+- Ogre Chain Brute
+- Ogre Chain Brute
+- Ogre Channeler
+- Ogre Chitterlord
+- Ogre Goblin Hucker
+- Ogre Howdah
+- Ogre Howdah
+- Ogre Lord Buhfal II
+- Ogrillon Ogre
+- Ogruhl
+- Oinoloth
+- Oinoloth
+- Olara
+- Old Croaker
+- Old Troglodyte
+- Olhydra
+- Ollin
+- Omin Dran
+- One-Eyed Shiver
+- Oneirovore
+- Oni
+- Oni
+- Ontharr Frume
+- Ontharyx
+- Onyx
+- Ooze Master
+- Ooze-Folk
+- Ophelia
+- Oracle
+- Oracle of Strixhaven
+- Orc Blade of Ilneval
+- Orc Claw of Luthic
+- Orc Eye of Gruumsh
+- Orc Hand of Yurtrus
+- Orc Nurtured One of Yurtrus
+- Orc Red Fang of Shargaas
+- Orc War Chief
+- Orcus
+- Orcus
+- Oread
+- Oreioth
+- Oren Yogilvy
+- Orien Enforcer
+- Orinix
+- Oriq Blood Mage
+- Oriq Recruiter
+- Orlando
+- Orlekto
+- Orog
+- Orok
+- Orond Gralhund
+- Orthon
+- Orthon
+- Ortimay Swift and Dark
+- Orvex Ocrammas
+- Orzhov Giant
+- Osvaldo Cassalanter
+- Otherworldly Corrupter
+- Otherworldly Steed
+- Othokent
+- Othovir
+- Ott Steeltoes
+- Otto
+- Otto Belview
+- Otyugh
+- Otyugh
+- Otyugh Mutate
+- Ougalop
+- Oussa
+- Owlbear
+- Owlbear
+- Ox
+- Ox
+- Oxen
+- Padraich
+- Pain Devil (Excruciarch)
+- Paloma
+- Panopticus Wizard
+- Panther
+- Panther
+- Paolo Maykapal
+- Papagaio
+- Paper Bird
+- Paper Whirlwind
+- Parasite-infested Behir
+- Pari
+- Parriwimple
+- Parrot
+- Parson Pellinost
+- Parvaz
+- Patrina Velikovna
+- Pazrodine
+- Pazuzu
+- Peacock
+- Pech
+- Pech
+- Peebles
+- Pegasus
+- Pegasus
+- Pelyious Avhoste
+- Pendragon Beestinger
+- Pentadrone
+- Performer
+- Performer Legend
+- Performer Maestro
+- Perigee
+- Peryton
+- Peryton
+- Pest Mascot
+- Pestilence Demon
+- Phaerimm
+- Phaerimm Agent
+- Phaerimm Elder
+- Phaerimm Hatchling
+- Phaerimm Scout
+- Phaia
+- Phantom Warrior
+- Phantom Warrior (Archer)
+- Pharblex Spattergoo
+- Phase Spider
+- Phase Spider
+- Phisarazu Spyder-Fiend
+- Phoenix
+- Phoenix
+- Phoenix Anvil
+- Phylaskia
+- Piccolo
+- Pidlwick II
+- Piercer
+- Piercer
+- Pig
+- Piggy Wiggle Butt
+- Piranha
+- Piranha
+- Pirate
+- Pirate Admiral
+- Pirate Bosun
+- Pirate Captain
+- Pirate Captain
+- Pirate Deck Wizard
+- Pirate First Mate
+- Pit Fiend
+- Pit Fiend
+- Pixie
+- Pixie
+- Pixie Wonderbringer
+- Piyarz
+- Planar Incarnate
+- Planetar
+- Planetar
+- Plasmoid Boss
+- Plasmoid Explorer
+- Plasmoid Warrior
+- Play-by-Play Generator
+- Plesiosaurus
+- Plesiosaurus
+- Podling
+- Poison Weird
+- Poisonous Snake
+- Polar Bear
+- Polar Serpent
+- Poltergeist
+- Poltergeist
+- Polukranos
+- Polvo Gigante
+- Polvo Gigante
+- Pony
+- Porro
+- Portentia Dran
+- Portia Dzuth
+- Pow Ming
+- Pral
+- Precognitive Mage
+- Preeta Kreepa
+- Priest of Osybus
+- Primeval Owlbear
+- Prince Derendil
+- Prince Kirina
+- Prince Simbon
+- Prince Xeleth
+- Princeps Kovik
+- Princess Ebonmire
+- Princess Serissa
+- Princess Xedalli
+- Prismari Apprentice
+- Prismari Pledgemage
+- Prismari Professor of Expression
+- Prismari Professor of Perfection
+- Prisoner 13
+- Prisoner 237
+- Prolix Yusaf
+- Prophetess Dran
+- Pseudodragon
+- Psionic Ashenwight
+- Psionic Shambling Mound
+- Psurlon
+- Psurlon Leader
+- Psurlon Ringer
+- Psychic Gray Ooze
+- Pterafolk
+- Pteranodon
+- Pudim Negro
+- Puppeteer Parasite
+- Purple Worm
+- Purple Wormling
+- Qawasha
+- Quadrone
+- Quadrone Detention Drone
+- Quaggoth
+- Quaggoth Spore Servant
+- Quaggoth Thonot
+- Quandrix Apprentice
+- Quandrix Pledgemage
+- Quandrix Professor of Substance
+- Quandrix Professor of Theory
+- Quasit
+- Quavilithku Spyder-Fiend
+- Queen Forfallen
+- Queen Zanobis
+- Quenthel Baenre
+- Questing Knight
+- Quetzalcoatlus
+- Quetzalcoatlus
+- Quickling
+- Quickling
+- Quipper
+- Qunbraxel
+- R04M
+- Rabbithead
+- Rack
+- Radiant Idol
+- Raegrin Mau
+- Raezil
+- Raggadragga
+- Raggnar Redtooth
+- Rahadin
+- Rain
+- Rak Tulkhesh
+- Rakdos
+- Rakdos Lampooner
+- Rakdos Performer, Blade Juggler
+- Rakdos Performer, Fire Eater
+- Rakdos Performer, High-Wire Acrobat
+- Raklupis Spyder-Fiend
+- Rakshasa
+- Rakshasa
+- Ram Sugar
+- Ramius
+- Ras Nsi
+- Rath Modar
+- Rato Gigante
+- Raven
+- Raven
+- Raven Uth Vogler
+- Razerblast
+- Razorvine Blight
+- Reaper Spirit
+- Reaper of Bhaal
+- Reckoner
+- Red Abishai
+- Red Abishai
+- Red Greatwyrm
+- Red Ruin
+- Red Slaad
+- Red Slaad
+- Redbrand Ruffian
+- Redbrand Ruffian
+- Redbud
+- Redcap
+- Redcap
+- Redtooth Werefox
+- Reduced-Threat Aboleth
+- Reduced-Threat Basilisk
+- Reduced-Threat Behir
+- Reduced-Threat Beholder
+- Reduced-Threat Black Pudding
+- Reduced-Threat Carrion Crawler
+- Reduced-Threat Clay Golem
+- Reduced-Threat Darkmantle
+- Reduced-Threat Displacer Beast
+- Reduced-Threat Dragon Turtle
+- Reduced-Threat Ettercap
+- Reduced-Threat Flesh Golem
+- Reduced-Threat Glabrezu
+- Reduced-Threat Gray Ooze
+- Reduced-Threat Helmed Horror
+- Reduced-Threat Hezrou
+- Reduced-Threat Hook Horror
+- Reduced-Threat Ochre Jelly
+- Reduced-Threat Otyugh
+- Reduced-Threat Owlbear
+- Reduced-Threat Peryton
+- Reduced-Threat Remorhaz
+- Reduced-Threat Stone Golem
+- Reduced-Threat Vrock
+- Reduced-Threat Wight
+- Reduced-Threat Wyvern
+- Reef Shark
+- Reef Shark
+- Reflection
+- Refraction of Ilvaash
+- Regenerating Black Pudding
+- Reghed Chieftain
+- Reghed Great Warrior
+- Reghed Shaman
+- Reghed Warrior
+- Regisaur
+- Regular Orthoclath
+- Reigar
+- Reindeer
+- Relentless Impaler
+- Relentless Juggernaut
+- Relentless Slasher
+- Relic Sloth
+- Remallia Haventree
+- Remorhaz
+- Remorhaz
+- Renaer Neverember
+- Renwick
+- Replica Duodrone
+- Replica Monodrone
+- Replica Pentadrone
+- Replica Quadrone
+- Replica Tridrone
+- Rerak
+- Retriever
+- Retriever
+- Returned Drifter
+- Returned Kakomantis
+- Returned Palamnite
+- Returned Sentry
+- Revenant
+- Revenant
+- Rezmir
+- Rezran "Snake Eyes" Agrodro
+- Rhinoceros
+- Rhinoceros
+- Rhundorth
+- Rictavio
+- Riding Horse
+- Riffel
+- Riffler
+- Rihuud
+- Rilago
+- Rilly June
+- Rilsa Rael
+- Rime Hulk
+- Rimmon
+- Ringlerun
+- Rip Tide Priest
+- Rishindar
+- River Mist
+- River Serpent
+- Riverine
+- Rivibiddel
+- Roc
+- Roc
+- Rock Gnome Recluse
+- Ront
+- Rool
+- Rooster
+- Roper
+- Roper
+- Rosavalda "Rose" Durst
+- Rosie Beestinger
+- Rot Troll
+- Rot Troll
+- Rotter
+- Rowboat Mimic
+- Rubblebelt Stalker
+- Rug of Smothering
+- Ruidium Elephant
+- Ruin Grinder
+- Ruin Spider
+- Rumpadump
+- Runara
+- Runed Behir
+- Runic Colossus
+- Rust Monster
+- Rusted Behemoth
+- Rusted Berserker
+- Rusted Wyrm
+- Rutterkin
+- Rutterkin
+- Rystia Zav
+- Saber-Toothed Tiger
+- Sabrina Kilgore (Levels 1-4)
+- Sabrina Kilgore (Levels 5-8)
+- Sabrina Kilgore (Levels 9-11)
+- Sacerdote
+- Sacred Statue
+- Sacred Statue
+- Sacred Stone Monk
+- Saemon Havarian
+- Saeth Cromley
+- Sage
+- Sahuagin
+- Sahuagin Baron
+- Sahuagin Baron
+- Sahuagin Blademaster
+- Sahuagin Champion
+- Sahuagin Coral Smasher
+- Sahuagin Deep Diver
+- Sahuagin Hatchling Swarm
+- Sahuagin High Priestess
+- Sahuagin Priest
+- Sahuagin Priestess
+- Sahuagin Warlock of Uk'otoa
+- Sahuagin Warrior
+- Sahuagin Wave Shaper
+- Sailback
+- Salamander
+- Salamander
+- Salamander Fire Snake
+- Salamander Inferno Master
+- Salida
+- Samara Strongbones
+- Samira Arah
+- Sammaster (Dracolich Form)
+- Sammaster (Lich Form)
+- Sanbalet
+- Sandesyl Morgia
+- Sandwurm
+- Sangora
+- Sangzor
+- Sapo Gigante
+- Sapphire Dragon Wyrmling
+- Sapphire Greatwyrm
+- Sapphire Sentinel
+- Sarcelle Malinosh
+- Sarevok
+- Sarevok
+- Sarith Kzekarit
+- Sarlamir
+- Sarusanda Allester
+- Satyr
+- Satyr
+- Satyr Reveler
+- Satyr Revelmaster
+- Satyr Thornbearer
+- Sauriv
+- Savid
+- Scaladar
+- Scarecrow
+- Scarecrow
+- Scarecrow
+- Scarlet Sentinel
+- Scholarly Agent
+- Scholarly Excavator
+- Scholarly Mastermind
+- Scion of Grolantor
+- Scion of Memnor
+- Scion of Skoraeus
+- Scion of Stronmaus
+- Scion of Surtur
+- Scion of Thrym
+- Scorchbringer Guard
+- Scorpion
+- Scorpion
+- Scout Captain
+- Scrag
+- Scrapper
+- Screaming Devilkin
+- Scribble
+- Scufflecup Teacup
+- Scuttling Serpentmaw
+- Sea Elf
+- Sea Elf Scout
+- Sea Fury
+- Sea Hag
+- Sea Hag
+- Sea Horse
+- Sea Lion
+- Sea Spawn
+- Sea Spawn
+- Seahorse
+- Seal
+- Sekelok
+- Selenelion Twin
+- Sentient Gray Ooze
+- Sentient Ochre Jelly
+- Sentinel Marshal
+- Seodra
+- Sephek Kaltro
+- Septon Modron
+- Serapio
+- Sergeant
+- Serpopard
+- Serra Angel
+- Servitor Thrull
+- Servo
+- Setessan Hoplite
+- Severin
+- Sewer King
+- Shadar-kai Gloom Weaver
+- Shadar-kai Shadow Dancer
+- Shadar-kai Soul Monger
+- Shade
+- Shadow Dancer
+- Shadow Demon
+- Shadow Demon
+- Shadow Horror
+- Shadow Mastiff
+- Shadow Mastiff
+- Shadow Mastiff Alpha
+- Shadow Spirit
+- Shadow-Marked Agent
+- Shadowghast
+- Shadowmoor Giant
+- Shadrix Silverquill
+- Shago
+- Shalai
+- Shaldoor
+- Shalendra Floshin
+- Shalfey
+- Shalfi Lewin
+- Shalvus Martholio
+- Shambling Mound
+- Shambling Mound
+- Shambling Mound Totem Elemental
+- Shanzezim
+- Shapechanged Roper
+- Shard Shunner
+- Sharda
+- Shariel
+- Sharkbody Abomination
+- Sharwyn Hucrele
+- Shator Demodand
+- Shator Warden
+- Shatterskull Giant
+- Sheep
+- Shell Shark
+- Shemeshka
+- Shemshime
+- Shield Dwarf Guard
+- Shield Dwarf Noble
+- Shield Guardian
+- Shield Guardian
+- Shifter
+- Shira
+- Shoal Serpent
+- Shoalar Quanderil
+- Shoalar Quanderil
+- Shockerstomper
+- Sholeh
+- Shoosuva
+- Shredwing
+- Shrieker
+- Shrieker Fungus
+- Shrieker Fungus
+- Shunn Shurreth
+- Sibriex
+- Sigarda
+- Sildar Hallwinter
+- Sildar Hallwinter
+- Silver Greatwyrm
+- Silverlily
+- Silverquill Apprentice
+- Silverquill Pledgemage
+- Silverquill Professor of Radiance
+- Silverquill Professor of Shadow
+- Simic Merfolk
+- Simon Aumar
+- Sinensa
+- Sing-Along
+- Sion
+- Sir Baric Nylef
+- Sir Braford
+- Sir Godfrey Gwilym
+- Sir Jared
+- Sir Talavar
+- Sir Ursas
+- Sirac of Suzail
+- Sire of Insanity
+- Siren
+- Sirene
+- Sivak Draconian
+- Sivis Scribe
+- Skaab
+- Skabatha Nightshade
+- Skeemo Weirdbottle
+- Skeletal Alchemist
+- Skeletal Bloodfin
+- Skeletal Giant Owl
+- Skeletal Horror
+- Skeletal Juggernaut
+- Skeletal Knight
+- Skeletal Owlbear
+- Skeletal Polar Bear
+- Skeletal Rats
+- Skeletal Riding Horse
+- Skeletal Swarm
+- Skeletal Two-Headed Owlbear
+- Skeleton Key
+- Skeleton Lord
+- Sken Zabriss
+- Skittering Horror
+- Skitterwidget
+- Skr'a S'orsk
+- Skriss
+- Skulk
+- Skull Flier
+- Skull Lasher of Myrkul
+- Skull Lord
+- Skum
+- Sky Leviathan
+- Sky Whale
+- Skyjek Roc
+- Skylla
+- Skyswimmer
+- Skyweaver
+- Slaad Tadpole
+- Slaad Tadpole
+- Sladis Vadir
+- Slarkrethel
+- Slayer
+- Sled Dog
+- Slithering Bloodfin
+- Slithering Tracker
+- Slithering Tracker
+- Sloopidoop
+- Sludge Hag
+- Slurmy
+- Smoke Mephit
+- Snake Horror
+- Snapping Hydra
+- Snarla
+- Sneak
+- Snow Golem
+- Snow Leopard
+- Snow Maiden
+- Snowy Owlbear
+- Snurrevin
+- Society of Sensation Muse
+- Sofina
+- Solar
+- Solar
+- Solar Bastion Knight
+- Solar Dragon Wyrmling
+- Soluun Xibrindas
+- Sorrowfish
+- Soul Monger
+- Soul Shaker
+- Soulstinger Demon
+- Sovereign Basidia
+- Space Clown
+- Space Eel
+- Space Guppy
+- Space Hamster
+- Space Hamster
+- Space Mollymawk
+- Space Swine
+- Spawn of Kyuss
+- Spawn of Kyuss
+- Speaker Devil
+- Spectator
+- Spectator
+- Specter of Night
+- Spectral Cloud
+- Spellcaster
+- Spellcaster (Healer)
+- Spellcaster (Healer)
+- Spellcaster (Healer)
+- Spellcaster (Mage)
+- Spellcaster (Mage)
+- Spellcaster (Mage)
+- Spellix Romwod
+- Sperm Whale
+- Sphinx (Type 1)
+- Sphinx (Type 2)
+- Sphinx of Judgment
+- Sphinx of Lore
+- Sphinx of Secrets
+- Sphinx of Valor
+- Sphinx of Wonder
+- Spider King
+- Spiderbait
+- Spiderdragon
+- Spiderfrog
+- Spiked Tomb Guardian
+- Spined Devil
+- Spirit
+- Spirit Dragon Wyrmling
+- Spirit Naga
+- Spirit Statue Mascot
+- Spirit Troll
+- Spirit Troll
+- Spirit of Hunger
+- Spitting Mimic
+- Spore Servant Octopus
+- Spore of Moander
+- Spotted Lion
+- Spring Eladrin
+- Spring Eladrin
+- Sprite
+- Sprite
+- Sprite Skirmisher
+- Spy Master
+- Squiddly
+- Squire
+- Ssendam, Lord of Madness
+- Ssurran Poisoner
+- Stalagma Steelshadow
+- Stalker of Baphomet
+- Stanimir
+- Star Angler
+- Star Lancer
+- Star Spawn Grue
+- Star Spawn Grue
+- Star Spawn Hulk
+- Star Spawn Hulk
+- Star Spawn Larva Mage
+- Star Spawn Larva Mage
+- Star Spawn Mangler
+- Star Spawn Mangler
+- Star Spawn Seer
+- Star Spawn Seer
+- Stargleam
+- Starlight Apparition
+- Statue of Talos
+- Statue of Vergadain
+- Steam Mephit
+- Steam Mephit
+- Steel Crane
+- Steel Defender
+- Steel Defender
+- Steel Leaf Kavu
+- Steel Predator
+- Steel Predator
+- Stegosaurus
+- Stegosaurus
+- Stella Wachter
+- Stench Kow
+- Stench Kow
+- Stirge
+- Stirge
+- Stolos
+- Stomping Foot
+- Stone Cursed
+- Stone Cursed
+- Stone Defender
+- Stone Dragon Statue
+- Stone Giant Dreamwalker
+- Stone Giant Dreamwalker
+- Stone Giant Rockspeaker
+- Stone Giant Statue
+- Stone Giant of Evil Earth
+- Stone Guardian (Animated Armor)
+- Stone Guardian (Helmed Horror)
+- Stone Guardian (Shield Guardian)
+- Stone Guardian (Stone Golem)
+- Stone Juggernaut
+- Stonecloak
+- Stonemelder
+- Stool
+- Storm Crab
+- Storm Giant Quintessent
+- Storm Giant Quintessent
+- Storm Giant Tempest Caller
+- Storm Herald
+- Strahd Zombie
+- Strahd von Zarovich
+- Strahd's Animated Armor
+- Strahd, Master of Death House
+- Strefan Maurer
+- Strigoi
+- Strixhaven Campus Guide
+- Strongheart
+- Styx Dragon
+- Su-monster
+- Succubus
+- Succubus
+- Sul Khatesh
+- Suldil Baldoriel
+- Summer Eladrin
+- Summer Eladrin
+- Sunbird
+- Sunder Shaman
+- Sundeth
+- Sunfly
+- Surrakar
+- Svirfneblin Wererat
+- Swanmay
+- Swarm of Animated Books
+- Swarm of Bats
+- Swarm of Bats
+- Swarm of Beetles
+- Swarm of Books
+- Swarm of Campestris
+- Swarm of Centipedes
+- Swarm of Corrupted Rats
+- Swarm of Cranium Rats
+- Swarm of Cranium Rats
+- Swarm of Crawling Claws
+- Swarm of Dretches
+- Swarm of Gibberlings
+- Swarm of Gremishkas
+- Swarm of Hoard Scarabs
+- Swarm of Insects
+- Swarm of Insects
+- Swarm of Larvae
+- Swarm of Lemures
+- Swarm of Maggots
+- Swarm of Mechanical Spiders
+- Swarm of Piranhas
+- Swarm of Piranhas
+- Swarm of Poisonous Snakes
+- Swarm of Quippers
+- Swarm of Rats
+- Swarm of Rats
+- Swarm of Ravens
+- Swarm of Ravens
+- Swarm of Rot Grubs
+- Swarm of Rot Grubs
+- Swarm of Scarabs
+- Swarm of Sorrowfish
+- Swarm of Spiders
+- Swarm of Stirges
+- Swarm of Sunflies
+- Swarm of Undead Snakes
+- Swarm of Venomous Snakes
+- Swarm of Wasps
+- Swarm of Zombie Limbs
+- Swashbuckler
+- Swashbuckler
+- Swavain Basilisk
+- Sweettooth Horror
+- Sword Spider
+- Sword Wraith Commander
+- Sword Wraith Commander
+- Sword Wraith Warrior
+- Sylgar
+- Sylvira Savikas
+- Syndra Silvane
+- Sythian Skalderang
+- Szikzith
+- Szoldar Szoldarovich
+- Tabaxi Hunter
+- Tabaxi Minstrel
+- Talisolvanar "Tally" Fellbranch
+- Talon Beast
+- Tanarukk
+- Tanarukk
+- Tanazir Quandrix
+- Tarak
+- Tarkanan Assassin
+- Tarkanan Marauder
+- Tarkanan Ruffian
+- Tarnhem
+- Tarrasque
+- Tarrasque
+- Tartha
+- Tarul Var
+- Tashlyn Yafeera
+- Tasloi
+- Tasloi Sniper
+- Tatina Rookledust
+- Tau
+- Tecuziztecatl
+- Telepathic Pentacle
+- Tem Temble
+- Tempest Hart
+- Tempest Spirit
+- Terastodon
+- Teremini Nightsedge
+- Terenzio Cassalanter
+- Terra Stomper
+- Terracotta Warrior
+- Terran Magen
+- Texugo Gigante
+- Thane Kayalithica
+- Thanoi Hunter
+- Tharashk Hunter
+- Thavius Kreeg
+- Thayan Apprentice
+- Thayan Warrior
+- Themberchaud
+- Theran Chimera
+- Therzt
+- Thessalar
+- Thessalar's Homunculus
+- Thessalheart Construct
+- Thessalhydra
+- Thessalkraken
+- Thinnings
+- Tholtz Daggerdark
+- Thomas T. Toad
+- Thopter (Bat)
+- Thopter (Blood Hawk)
+- Thopter (Eagle)
+- Thopter (Hawk)
+- Thopter (Owl)
+- Thopter (Pseudodragon)
+- Thopter (Raven)
+- Thopter (Vulture)
+- Thorn Slinger
+- Thornboldt "Thorn" Durst
+- Thorny
+- Thorny Vegepygmy
+- Thorvin Twinbeard
+- Thought Spy
+- Thousand Teeth
+- Thrakkus
+- Three Earrings
+- Thri-kreen
+- Thri-kreen Hunter
+- Thri-kreen Marauder
+- Thri-kreen Psion
+- Thunderbeast Skeleton
+- Thurl Merosska
+- Thurstwell Vanthampur
+- Thwad Underbrew
+- Tiamat
+- Tiax
+- Tiberius Inuus
+- Tiefling Acrobat
+- Tiefling Muralist
+- Tigre
+- Timbermaw
+- Time Dragon Wyrmling
+- Tin Soldier
+- Tiny Servant
+- Tissina Khyret
+- Titanothere
+- Titivilus
+- Titivilus
+- Tixie Tockworth
+- Tixie's Shield Guardian
+- Tlacatecolo
+- Tlexolotl
+- Tlincalli
+- Tloques-Popolocas
+- Tomb Dwarf
+- Tomb Guardian
+- Tomb Tapper
+- Tommy Two-Butts
+- Tonalli
+- Tooth-N-Claw
+- Topaz Dragon Wyrmling
+- Topaz Greatwyrm
+- Topi
+- Topolah
+- Topsy
+- Torbit
+- Torgja Stonecrusher
+- Torgja Stonecrusher (Levels 1-4)
+- Torgja Stonecrusher (Levels 5-8)
+- Torgja Stonecrusher (Levels 9-11)
+- Torlin Silvershield
+- Tornscale
+- Torogar Steelfist
+- Tortle
+- Tortle
+- Tortle Druid
+- Tortle Druid
+- Tosh Starling (Levels 1-4)
+- Tosh Starling (Levels 5-8)
+- Tosh Starling (Levels 9-11)
+- Tough
+- Tough Boss
+- Tower Hand
+- Tower Sage
+- Traag Draconian
+- Transcendent Order Conduit
+- Transcendent Order Instinct
+- Transmuter
+- Transmuter Wizard
+- Trapper
+- Traxigor
+- Treant
+- Treant
+- Treant Sapling
+- Treant Totem Elemental
+- Tree Blight
+- Tree Blight
+- Treefolk
+- Trench Giant
+- Trenzia
+- Trepsin
+- Tressym
+- Tressym
+- Tri-flower Frond
+- Tribal Warrior
+- Tribal Warrior Spore Servant
+- Triceratops
+- Triceratops
+- Tridrone
+- Trilobite
+- Trilobite (Giant)
+- Triton Master of Waves
+- Triton Shorestalker
+- Trobriand
+- Troglodyte
+- Troglodyte
+- Troglodyte Champion of Laogzed
+- Troll Amalgam
+- Troll Limb
+- Troll Mutate
+- Tromokratis
+- Trostani
+- Tsucora Quori
+- Tug
+- Tungsten Ward
+- Turlang
+- Turntimber Giant
+- Turvy
+- Twig Blight
+- Twig Blight
+- Two Dry Cloaks
+- Two-Headed Cerberus
+- Two-Headed Crocodile
+- Two-Headed Owlbear
+- Two-Headed Plesiosaurus
+- Two-Headed Troll
+- Typhon
+- Tyrannosaurus Rex
+- Tyrannosaurus Rex
+- Tyrannosaurus Zombie
+- Tyrant
+- Tyrant Shadow
+- Tyreus, Illusionist
+- Udaak
+- Ulamog
+- Ulder Ravengard
+- Ulitharid
+- Ultroloth
+- Ultroloth
+- Uma
+- Umber Hulk
+- Umber Hulk
+- Umberto Noblin
+- Umbragen Shadow Walker
+- Umbraxakar
+- Undead Bulette
+- Undead Cockatrice
+- Undead Shambling Mound
+- Undead Soldier
+- Undead Spirit
+- Undead Spirit
+- Undead Tree
+- Undercity Medusa
+- Underworld Cerberus
+- Undying Councilor
+- Undying Soldier
+- Unicorn
+- Unicorn
+- Unspeakable Horror
+- Urgala Meltimer
+- Urso Pardo Desperto
+- Urso Polar
+- Urso Polar Gigante
+- Urso Preto
+- Urstul Floxin
+- Urubu Gigante
+- Urwin Martikov
+- Usagt
+- Uthgardt Barbarian Leader
+- Uthgardt Shaman
+- Uvashar
+- Uzoma Baten
+- Vaal
+- Vaasha
+- Vadalis Heir
+- Vaeve
+- Vajra Safahr
+- Valenar Hawk
+- Valenar Hound
+- Valenar Steed
+- Valendar
+- Valetta
+- Valin Sarnaster
+- Valindra Shadowmantle
+- Valindra Shadowmantle
+- Valtagar Steelshadow
+- Valygar
+- Vampirate
+- Vampirate Captain
+- Vampirate Mage
+- Vampire Familiar
+- Vampire Infernalist
+- Vampire Neonate
+- Vampire Nightbringer
+- Vampire Null
+- Vampire Spawn
+- Vampire Spawn
+- Vampire Spellcaster
+- Vampire Umbral Lord
+- Vampire Warden
+- Vampiric Ixitxachitl
+- Vampiric Ixitxachitl Cleric
+- Vampiric Jade Statue
+- Vampiric Mind Flayer
+- Vampiric Mist
+- Vampiric Mist
+- Vanifer
+- Varakkta
+- Vargouille
+- Vargouille
+- Vargouille Reflection
+- Varnoth
+- Varnyr
+- Varram
+- Vasilka
+- Vecna Impersonator
+- Vegepygmy
+- Vegepygmy
+- Vegepygmy Chief
+- Vegepygmy Chief
+- Vegepygmy Moldmaker
+- Vegepygmy Scavenger
+- Vegepygmy Thorny Hunter
+- Veiled Presence
+- Veldyskar
+- Vellin Farstride
+- Vellynne Harpell
+- Velociraptor
+- Velociraptor
+- Velomachus Lorehold
+- Venom Troll
+- Venom Troll
+- Venomfang
+- Venomous Snake
+- Verbeeg Longstrider
+- Verbeeg Marauder
+- Verin Thelyss
+- Verminaard
+- Vertrand Shadowdusk
+- Vespa Gigante
+- Vespa Gigante Desperta
+- Veteran
+- Vi Aroon
+- Viari
+- Viconia DeVir
+- Victor Vallakovich
+- Victoro Cassalanter
+- Viktor
+- Viln Tirin
+- Vilnius
+- Vincent Trench
+- Vine Blight
+- Vine Blight
+- Vine Blight Tangler
+- Vinx
+- Violet Fungus
+- Violet Fungus
+- Violet Fungus
+- Violet Fungus
+- Violet Fungus Necrohulk
+- Virruza
+- Virvos Magen
+- Vistana Assassin
+- Vistana Bandit
+- Vistana Bandit Captain
+- Vistana Commoner
+- Vistana Guard
+- Vistana Spy
+- Vistana Thug
+- Vizeran DeVir
+- Vladimir Horngaard
+- Vlazok
+- Voalsh
+- Vocath
+- Void Scavver
+- Volenta Popofsky
+- Volothamp "Volo" Geddarm
+- Vond
+- Vorvolaka
+- Vox Seeker
+- Vrock
+- Vrock
+- Vulkoori Stingblade
+- Vulkoori Venom Priest
+- Vulture
+- Vulture
+- Vuuthramis
+- Waeloquay
+- Wakanga O'tamu
+- Walking Corpse
+- Walking Statue of Waterdeep
+- Walnut Dankgrass
+- Walrus
+- War Devil
+- War Priest
+- War Priest
+- Warden Archon
+- Warduke
+- Warforged Colossus
+- Warforged Soldier
+- Warforged Titan
+- Warforged Warrior
+- Warhorse
+- Warhorse Skeleton
+- Warlord
+- Warlord
+- Warrior Commander
+- Warrior Infantry
+- Warrior Veteran
+- Warrior of Madarua
+- Warwyck Blastimoff
+- Wasteland Dragonnel
+- Wastrilith
+- Wastrilith
+- Water Elemental
+- Water Elemental Myrmidon
+- Water Elemental Myrmidon
+- Water Totem Elemental
+- Water Weird
+- Weasel
+- Wei Feng Ying
+- Werebat
+- Werebear
+- Wereboar
+- Werejaguar
+- Wererat
+- Wereraven
+- Weretiger
+- Werevulture
+- Werewolf
+- Werewolf (Krallenhorde)
+- Werewyvern
+- Wersten Kern
+- West Wind
+- Whirling Chandelier
+- Whirlwyrm
+- Whistler
+- White Abishai
+- White Abishai
+- White Greatwyrm
+- White Jade Emperor
+- White Maw
+- Whymsee
+- Wiggan Nettlebee
+- Wight Lifedrinker
+- Wild Dog
+- Wildfire Spirit
+- Will-o'-Wells
+- Will-o'-Wisp
+- Will-o'-Wisp
+- Willifort Crowelle
+- Windfall
+- Windharrow
+- Wine Weird
+- Winged Bull
+- Winged Kobold
+- Winged Lion
+- Winged Thrull
+- Winter Eladrin
+- Winter Eladrin
+- Winter Wolf
+- Wiri Fleagol
+- Witchkite
+- Witchlight Hand (Medium)
+- Witchlight Hand (Small)
+- Witchstalker
+- Witherbloom Apprentice
+- Witherbloom Pledgemage
+- Witherbloom Professor of Decay
+- Witherbloom Professor of Growth
+- Withers
+- Woe Strider
+- Wolf-in-Sheep's-Clothing
+- Wolfwere
+- Wolfwere Alpha
+- Wood Elf
+- Wood Elf Wizard
+- Wood Woad
+- Woodcrasher Baloth
+- Wooden Donkey
+- Worg
+- Worg
+- Worker Robot
+- Wretched Sorrowsworn
+- Wurm
+- Wurm
+- Wurm
+- Wyhan
+- Wyllow
+- Wynling
+- X01
+- Xan Moonblade
+- Xanathar
+- Xandala
+- Xarann A'Daragon
+- Xardorok Sunblight
+- Xenk Yendar
+- Xill
+- Xilonen
+- Xocopol
+- Xolkin Alassandar
+- Xorn
+- Xorn
+- Xorta
+- Xot
+- Xvart
+- Xvart Speaker
+- Xvart Warlock of Raxivort
+- Y
+- Y'demi
+- Yagnoloth
+- Yagra Stonefist
+- Yak
+- Yakfolk Priest
+- Yakfolk Warrior
+- Yalaga Maladwyn
+- Yalah Gralhund
+- Yan-C-Bin
+- Yantha Coaxrock
+- Yanthdel Henlifel
+- Yarana
+- Yarnspinner
+- Yeenoghu
+- Yeenoghu
+- Yellow Musk Creeper
+- Yellow Musk Zombie
+- Yestabrod
+- Yeth Hound
+- Yeth Hound
+- Yeti
+- Yeti
+- Yeti Leader
+- Yeti Tyke
+- Yeti Tyke
+- Yevgeni Krushkin
+- Yggdrasti
+- Ygorl, Lord of Entropy
+- Yinra Emberwind
+- Yochlol
+- Yochlol
+- Yorb
+- Yorn
+- Young Amethyst Dragon
+- Young Amonkhet Dragon
+- Young Basilisk
+- Young Bulette
+- Young Cloud Giant
+- Young Crystal Dragon
+- Young Deep Dragon
+- Young Deep Dragon
+- Young Dragon Turtle
+- Young Emerald Dragon
+- Young Griffon (Medium)
+- Young Griffon (Pequeno)
+- Young Griffon (Small)
+- Young Griffon (Tiny)
+- Young Hill Giant
+- Young Hook Horror
+- Young Horizonback Tortoise
+- Young Kraken
+- Young Kruthik
+- Young Kruthik
+- Young Lunar Dragon
+- Young Moonstone Dragon
+- Young Ogre Servant
+- Young Purple Worm
+- Young Remorhaz
+- Young Remorhaz
+- Young Sapphire Dragon
+- Young Sea Serpent
+- Young Solar Dragon
+- Young Spirit Dragon
+- Young Time Dragon
+- Young Topaz Dragon
+- Young Troglodyte
+- Young Wereraven
+- Young Winter Wolf
+- Young-Gi
+- Yrlakka
+- Yuan-ti Abomination
+- Yuan-ti Abomination
+- Yuan-ti Anathema
+- Yuan-ti Broodguard
+- Yuan-ti Infiltrator
+- Yuan-ti Malison (Type 1)
+- Yuan-ti Malison (Type 2)
+- Yuan-ti Malison (Type 3)
+- Yuan-ti Malison (Type 4)
+- Yuan-ti Malison (Type 5)
+- Yuan-ti Mind Whisperer
+- Yuan-ti Nightmare Speaker
+- Yuan-ti Pit Master
+- Yuan-ti Priest
+- Yuan-ti Pureblood
+- Yuk Yuk
+- Yusdrayl
+- Zagum
+- Zakya Rakshasa
+- Zala Morphus
+- Zaltember
+- Zalthar Shadowdusk
+- Zarak
+- Zaratan
+- Zargash
+- Zariel
+- Zariel
+- Zaroum Al-Saryak
+- Zastra
+- Zaythir
+- Zebra
+- Zegana
+- Zegdar
+- Zendikar Dragon
+- Zendikar Golem
+- Zeond
+- Zephyros
+- Zhanthi
+- Zhent Martial Arts Adept
+- Zhentarim Thug
+- Zhentilar Paladin of Bane
+- Zhentilar Soldier
+- Zi Liang
+- Zikran
+- Zikzokrishka
+- Zilchyn Q'Leptin
+- Zindar
+- Zisatta
+- Zlan
+- Zodar
+- Zombie Cat
+- Zombie Clot
+- Zombie Horse
+- Zombie Plague Spreader
+- Zorak Lightdrinker
+- Zorbo
+- Zorhanna Adulare
+- Zorhanna's Simulacrum
+- Zox Clammersham
+- Zress Orlezziir
+- Zuggtmoy
+- Zuggtmoy
+- Zuleika Toranescu
+- Zygfrek Belview
+- Zythan
+
+## ingles_vocabulario_simples — 243 casos
+- Acolyte
+- Adult Black Dragon
+- Adult Blue Dragon
+- Adult Brass Dragon
+- Adult Bronze Dragon
+- Adult Copper Dragon
+- Adult Copper Dragon
+- Adult Gold Dragon
+- Adult Gold Dragon
+- Adult Green Dragon
+- Adult Green Dragon
+- Adult Red Dragon
+- Adult Red Dragon
+- Adult Silver Dragon
+- Adult Silver Dragon
+- Adult White Dragon
+- Adult White Dragon
+- Ancient Black Dragon
+- Ancient Black Dragon
+- Ancient Blue Dragon
+- Ancient Blue Dragon
+- Ancient Brass Dragon
+- Ancient Brass Dragon
+- Ancient Bronze Dragon
+- Ancient Bronze Dragon
+- Ancient Copper Dragon
+- Ancient Copper Dragon
+- Ancient Gold Dragon
+- Ancient Gold Dragon
+- Ancient Green Dragon
+- Ancient Green Dragon
+- Ancient Red Dragon
+- Ancient Silver Dragon
+- Ancient Silver Dragon
+- Ancient White Dragon
+- Ape
+- Ape
+- Archer
+- Archer
+- Assassin
+- Assassin
+- Bandit
+- Bandit
+- Bat
+- Bat
+- Berserker
+- Berserker
+- Black Bear
+- Black Dragon Wyrmling
+- Black Earth Guard
+- Black Earth Priest
+- Black Guard Drake
+- Blue Dragon Wyrmling
+- Blue Dragon Wyrmling
+- Blue Guard Drake
+- Boar
+- Boar
+- Brass Dragon Wyrmling
+- Brass Dragon Wyrmling
+- Bronze Dragon Wyrmling
+- Bronze Dragon Wyrmling
+- Bronze Scout
+- Bugbear
+- Bugbear Warrior
+- Commoner
+- Commoner
+- Copper Dragon Wyrmling
+- Crocodile
+- Cultist
+- Dragon
+- Drake (Large)
+- Drake (Large)
+- Drake (Small)
+- Drake (Small)
+- Eagle
+- Eagle
+- Earth Elemental
+- Earth Elemental
+- Elemental Cultist
+- Fire Elemental
+- Fire Elemental
+- Fire Giant
+- Fire Giant
+- Fire Snake
+- Frog
+- Frog
+- Frost Giant
+- Frost Giant
+- Frost Giant Skeleton
+- Frost Giant Zombie
+- Ghast
+- Ghast
+- Ghost
+- Ghost Dragon
+- Ghoul
+- Ghoul
+- Giant
+- Giant Ape
+- Giant Bat
+- Giant Boar
+- Giant Boar
+- Giant Crocodile
+- Giant Crocodile
+- Giant Eagle
+- Giant Eagle
+- Giant Frog
+- Giant Frog
+- Giant Ice Toad
+- Giant Owl
+- Giant Rat
+- Giant Skeleton
+- Giant Spider
+- Giant Spider
+- Giant Spider
+- Giant Toad
+- Giant Wolf Spider
+- Giant Wolf Spider
+- Gnoll
+- Gnoll Vampire
+- Gnoll Warrior
+- Gnoll Warrior
+- Goblin
+- Goblin Commoner
+- Goblin Warrior
+- Goblin Warrior
+- Gold Dragon Wyrmling
+- Gold Dragon Wyrmling
+- Greater Zombie
+- Green Dragon Wyrmling
+- Green Dragon Wyrmling
+- Green Guard Drake
+- Guard
+- Guard
+- Guard
+- Guard Drake
+- Guard Drake
+- Hawk
+- Hawk
+- Hobgoblin
+- Hobgoblin Warrior
+- Huge Stone Golem
+- Ice Spider
+- Ice Toad
+- Ice Troll
+- Ice Troll
+- Juvenile Shadow Dragon
+- Knight
+- Knight
+- Kobold
+- Kobold Commoner
+- Kobold Warrior
+- Large Drake
+- Lich
+- Lion
+- Mage
+- Mummy
+- Noble
+- Noble
+- Ogre
+- Ogre
+- Ogre Skeleton
+- Ogre Zombie
+- Ogre Zombie
+- Orc
+- Orc Commoner
+- Owl
+- Owl
+- Priest
+- Priest Acolyte
+- Rat
+- Rat
+- Red Dragon Wyrmling
+- Red Dragon Wyrmling
+- Red Guard Drake
+- Red Wizard
+- Scout
+- Scout
+- Shadow
+- Shadow
+- Shadow
+- Shadow Assassin
+- Shadow Dragon
+- Silver Dragon Wyrmling
+- Skeleton
+- Skeleton Warrior
+- Small Drake
+- Soldier
+- Specter
+- Specter
+- Spider
+- Spy
+- Stone Giant
+- Stone Giant
+- Stone Golem
+- Stone Golem
+- Stone Warrior
+- Storm Giant
+- Storm Giant
+- Storm Giant Skeleton
+- Thug
+- Tiger
+- Troll
+- Troll
+- Vampire
+- Vampire
+- Vampire Warrior
+- Warrior
+- Warrior
+- White Dragon Wyrmling
+- White Guard Drake
+- Wight
+- Wight
+- Wolf
+- Wolf
+- Wraith
+- Wyvern
+- Wyvern
+- Young Black Dragon
+- Young Black Dragon
+- Young Blue Dragon
+- Young Blue Dragon
+- Young Brass Dragon
+- Young Brass Dragon
+- Young Bronze Dragon
+- Young Bronze Dragon
+- Young Copper Dragon
+- Young Copper Dragon
+- Young Fire Giant
+- Young Frost Giant
+- Young Gold Dragon
+- Young Gold Dragon
+- Young Green Dragon
+- Young Green Dragon
+- Young Red Dragon
+- Young Red Dragon
+- Young Red Shadow Dragon
+- Young Silver Dragon
+- Young Silver Dragon
+- Young White Dragon
+- Young White Dragon
+- Zombie
+- Zombie Rat
+- Zombie Snake
+
+## ingles_nome_proprio_dificil — 111 casos
+- "The Demogorgon"
+- Alyxian the Absolved
+- Alyxian the Callous
+- Alyxian the Dispossessed
+- Alyxian the Hunter
+- Alyxian the Tormented
+- Amidor the Dandelion
+- Aradrine the Owl
+- Archon of the Triumvirate
+- Arkhan the Cruel
+- Aspirant of the Comet
+- Bakaris the Younger
+- Beast of the Land
+- Beast of the Land
+- Beast of the Sea
+- Beast of the Sea
+- Beast of the Sky
+- Beast of the Sky
+- Belak the Outcast
+- Booyahg Slave of the Archfey
+- Booyahg Slave of the Fiend
+- Booyahg Slave of the Great Old One
+- Burney the Barber
+- Buster the Bear
+- Clapperclaw the Scarecrow
+- Cradle of the Cloud Scion
+- Cradle of the Fire Scion
+- Cradle of the Frost Scion
+- Cradle of the Hill Scion
+- Cradle of the Stone Scion
+- Cradle of the Storm Scion
+- Ctenmiir the Vampire
+- Druid of the Old Ways
+- Duergar Keeper of the Flame
+- Elder Monastery of the Distressed Body Monk
+- Falcon the Hunter
+- Fomorian Warlock of the Dark
+- Gorthok the Thunder Boar
+- Grumink the Renegade
+- Hag of the Fetid Gaze
+- Hierophant of the Comet
+- Iggwilv the Witch Queen
+- Initiate of the Comet
+- Inquisitor of the Mind Fire
+- Inquisitor of the Sword
+- Inquisitor of the Tome
+- Kal the Crisp
+- Karkethzerethzerus, the Sable Despoiler
+- Kas the Betrayer
+- Keeper of the Feather
+- Kettlesteam the Kenku
+- King Robbit the Slimy
+- Knight of the Black Sword
+- Knight of the Mithral Shield
+- Knight of the Order
+- Layla the Lizard
+- Maccath the Crimson
+- Maegera the Dawn Titan
+- Mahadi the Rakshasa
+- Miska the Wolf-Spider
+- Monastery of the Distressed Body Grand Master
+- Monastery of the Distressed Body Monk
+- Montaron and the Laughing Skull
+- Mormesk the Wraith
+- Nerozar the Defeated
+- Nezznar the Black Spider
+- Nezznar the Spider
+- Nurvureem, The Dark Lady
+- Oracs the Enduring
+- Oshundo the Alhoon
+- Pollenella the Honeybee
+- Rishaal the Page-Turner
+- Ruxithid the Chosen
+- Saleeth the Couatl
+- Seth the Shapeshifting Dragon
+- Shedrak of the Eyes
+- Sheldon the Blueberry Dragon
+- Shuushar the Awakened
+- Smiler the Defiler
+- Splugoth the Returned
+- Squirt the Oilcan
+- Talis the White
+- Tasha the Witch
+- The Abbot
+- The Angry
+- The Bagman
+- The Gardener
+- The Hungry
+- The Keeper
+- The Lonely
+- The Lord of Blades
+- The Lost
+- The Mad Mage of Mount Baratok
+- The Pudding King
+- The Stranger
+- The Weevil
+- The Wretched
+- Vecna the Archlich
+- Vecna the Archlich
+- Veteran of the Gauntlet
+- Warlock of the Archfey
+- Warlock of the Archfey
+- Warlock of the Fiend
+- Warlock of the Fiend
+- Warlock of the Great Old One
+- Warlock of the Great Old One
+- Wolf of the Overworld
+- Xazax the Eyemonger
+- Xzar the Chaos Clone
+- Zargon the Returner
+- Ziraj the Hunter
+
+## provavelmente_pt — 61 casos
+- Arconte do Triunvirato
+- Aribeth de Tylmarande
+- Blob de Aniquilação
+- Carraça Gigante
+- Cavalo de Guerra
+- Cavalo de Monta
+- Cão de Piscar
+- Deep Rothé
+- Deep Rothé
+- Diabo da Corrente
+- Diabo do Gelo
+- Dragão Ancião Branco
+- Dragão Ancião Prateado
+- Dragão Ancião Vermelho
+- Dragão Branco Wyrmling
+- Dragão Negro Wyrmling
+- Dragão Prateado Wyrmling
+- Dragão Topázio Jovem
+- Elemental da Água
+- Enxame de Membros Zumbis
+- Enxame de Vespas
+- Espião
+- Espírito Aberrante
+- Esqueleto de Cavalo de Guerra
+- Estátua de Talos
+- Estátua de Vergadain
+- Fanático Cultista
+- Fênix Arclight
+- Guardião de Pedra (Armadura Animada)
+- Homem-Pássaro
+- Horror Indizível
+- Kupalué
+- Kwayothé
+- Leão
+- Leão
+- Lobo do Inverno
+- Mente Vampírica do Sugador de Cérebros
+- Mephit de Fumaça
+- Mephit do Gelo
+- Monstro da Ferrugem
+- Mwaxanaré
+- Mão Rastejante
+- Môrgæn
+- Múmia
+- Múmia Lorde
+- O Homem da Bolsa
+- Ogrémoch
+- Pseudodragão
+- Pônei
+- Rothé
+- Rothé
+- Senhor Demônio de Ashmouth
+- Senhor dos Animais
+- Tentáculo Enorme
+- Tigre Dente de Sabre
+- Totem Elemental do Manto Andante
+- Urso da Caverna
+- Weird da Água
+- Young Griffon (Miúdo)
+- Young Griffon (Médio)
+- Zalkoré
+
+
+---
+
+# Nota sobre a classificação acima
+
+O balde "ingles_outro_revisar" (3990 casos) ficou grande demais porque meu
+glossário de teste era pequeno. Isso NÃO significa que todos exigem contexto
+individual — pelo contrário: o vocabulário de nomes é bem concentrado (só 3738
+palavras distintas no total, e as ~150 mais comuns já cobrem a maior parte das
+aparições: "dragon" 168x, "giant" 158x, "young" 61x, "warrior" 46x, "swarm" 45x,
+"adult" 40x, "drow" 35x, "ancient" 34x, "wyrmling" 33x, "elemental" 29x, "stone"
+28x, "golem" 26x, "zombie" 24x, "black/red/green/blue/white" (cores de dragão)
+20x+ cada, etc.)
+
+Isso indica que a tradução em massa é viável com um glossário maior (uns
+300-500 termos: idades de dragão, cores, materiais, tipos de morto-vivo, raças
+como drow/duergar/githyanki/kobold, etc.) — trabalho de dicionário, não de
+julgamento caso a caso.
+
+O grupo que realmente precisa de atenção individual é menor: os 111 nomes com
+padrão "X the Y" (ex: "Xazax the Eyemonger") em ingles_nome_proprio_dificil,
+mais nomes próprios de personagens únicos sem esse padrão (não capturados por
+essa heurística simples — teria que ser feito por ausência na lista de espécies
+conhecidas, próximo passo quando essa etapa for retomada).

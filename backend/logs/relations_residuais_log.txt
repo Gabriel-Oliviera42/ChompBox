@@ -1,0 +1,9 @@
+# Preenchimento residual pós-correção de falsos positivos
+
+Alyxian the Absolved: ['<> Aventureiros']
+Alyxian the Callous: ['! Corruptores', '! Mortos-vivos']
+Eater of Hope: ['! Criaturas Celestiais', '! Aventureiros', 'v Cultistas']
+Avatar of Death: ['! Vivos', '! Aventureiros']
+Incarnation of Transience: ['<> Fadas']
+Statue of Talos: ['<> Elementais', '! Aventureiros']
+Statue of Vergadain: ['^ Criadores']

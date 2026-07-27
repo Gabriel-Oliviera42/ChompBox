@@ -1,0 +1,29 @@
+# Separação rpg_system -> system + source
+
+Sem valor original (default D&D 5e aplicado): 0
+
+## Mapeamento aplicado (valor original -> system / source)
+- D&D (3076x) -> system='D&D 5e', source=None
+- Outro/Sistema Próprio (808x) -> system='Outro/Sistema Próprio', source=None
+- D&D 5e (386x) -> system='D&D 5e', source=None
+- TftYP (15x) -> system='D&D 5e', source='TftYP'
+- ToA (15x) -> system='D&D 5e', source='ToA'
+- ToFW (14x) -> system='D&D 5e', source='ToFW'
+- IMR (10x) -> system='D&D 5e', source='IMR'
+- KftGV (10x) -> system='D&D 5e', source='KftGV'
+- DSotDQ (8x) -> system='D&D 5e', source='DSotDQ'
+- BMT (7x) -> system='D&D 5e', source='BMT'
+- FRAiF (5x) -> system='D&D 5e', source='FRAiF'
+- HotB (5x) -> system='D&D 5e', source='HotB'
+- MaBJoV (5x) -> system='D&D 5e', source='MaBJoV'
+- PaBTSO (5x) -> system='D&D 5e', source='PaBTSO'
+- PSA (5x) -> system='D&D 5e', source='PSA'
+- PSI (5x) -> system='D&D 5e', source='PSI'
+- PSK (5x) -> system='D&D 5e', source='PSK'
+- PSX (5x) -> system='D&D 5e', source='PSX'
+- RMBRE (5x) -> system='D&D 5e', source='RMBRE'
+- Tormenta20 (5x) -> system='Tormenta20', source=None
+- DIP (2x) -> system='D&D 5e', source='DIP'
+- SCC (2x) -> system='D&D 5e', source='SCC'
+- VD (1x) -> system='D&D 5e', source='VD'
+- FTD (1x) -> system='D&D 5e', source='FTD'

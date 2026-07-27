@@ -1,181 +1,123 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
-import axios from "axios";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://localhost:8000";
+let nextGroupId = 1;
+let nextEntryId = 1;
 
 const useStore = create(
   persist(
     (set, get) => ({
-      // Estado da Party
-      party: [
-        { id: 1, level: 3 },
-        { id: 2, level: 3 },
-        { id: 3, level: 3 },
-        { id: 4, level: 3 },
-      ],
+      // ----- tema -----
+      theme: "dark",
+      toggleTheme: () =>
+        set((s) => ({ theme: s.theme === "dark" ? "light" : "dark" })),
 
-      // Estado do Encontro
-      encounter: [],
-
-      // Estado da UI
-      searchQuery: "",
-      monsters: [],
-      loading: false,
-      difficulty: null,
-
-      // Estado do Poder do Grupo
-      powerLevel: "standard", // 'standard', 'strong', 'weak'
-
-      // Estado de Filtros
-      selectedTag: null, // 'Minion', 'Boss', 'Brute', 'Skirmisher', 'Scary', null
-
-      // Ações da Party
-      addPartyMember: () => {
-        const newId = Math.max(...get().party.map((p) => p.id), 0) + 1;
-        set((state) => ({
-          party: [...state.party, { id: newId, level: 1 }],
-        }));
-      },
-
-      removePartyMember: (id) => {
-        set((state) => ({
-          party: state.party.filter((member) => member.id !== id),
-        }));
-      },
-
-      updatePartyLevel: (id, level) => {
-        set((state) => ({
-          party: state.party.map((member) =>
-            member.id === id ? { ...member, level } : member,
-          ),
-        }));
-      },
-
-      setPowerLevel: (level) => {
-        set({ powerLevel: level });
-      },
-
-      setSelectedTag: (tag) => {
-        set({ selectedTag: tag });
-      },
-
-      resetParty: () => {
-        set({
-          party: [
-            { id: 1, level: 3 },
-            { id: 2, level: 3 },
-            { id: 3, level: 3 },
-            { id: 4, level: 3 },
+      // ----- grupo (party) -----
+      partyGroups: [{ id: nextGroupId++, count: 4, level: 1, countsForXp: true, itemQuality: "padrao" }],
+      addGenericGroup: () =>
+        set((s) => ({
+          partyGroups: [
+            ...s.partyGroups,
+            { id: nextGroupId++, count: 1, level: 1, countsForXp: true, itemQuality: "padrao" },
           ],
-          powerLevel: "standard",
-        });
+        })),
+      updateGroup: (id, patch) =>
+        set((s) => ({
+          partyGroups: s.partyGroups.map((g) => (g.id === id ? { ...g, ...patch } : g)),
+        })),
+      removeGroup: (id) =>
+        set((s) => ({ partyGroups: s.partyGroups.filter((g) => g.id !== id) })),
+      partyLevelsFlat: () => {
+        const levels = [];
+        for (const g of get().partyGroups) {
+          if (!g.countsForXp) continue;
+          for (let i = 0; i < g.count; i++) levels.push(g.level);
+        }
+        return levels;
       },
+      partyCharacterCount: () =>
+        get().partyGroups.reduce((acc, g) => acc + g.count, 0),
 
-      // Ações do Encontro
-      addToEncounter: (monster) => {
-        set((state) => {
-          const existing = state.encounter.find((m) => m.id === monster.id);
+      // ----- monstro selecionado (modal de detalhe) -----
+      selectedMonsterName: null,
+      openMonster: (name) => set({ selectedMonsterName: name }),
+      closeMonster: () => set({ selectedMonsterName: null }),
+
+      // ----- encontro atual -----
+      encounter: [], // [{ entryId, monster, quantity }]
+      addToEncounter: (monster) =>
+        set((s) => {
+          const existing = s.encounter.find((e) => e.monster.name === monster.name);
           if (existing) {
             return {
-              encounter: state.encounter.map((m) =>
-                m.id === monster.id ? { ...m, quantity: m.quantity + 1 } : m,
+              encounter: s.encounter.map((e) =>
+                e.monster.name === monster.name ? { ...e, quantity: e.quantity + 1 } : e
               ),
             };
-          } else {
-            return {
-              encounter: [...state.encounter, { ...monster, quantity: 1 }],
-            };
           }
-        });
+          return {
+            encounter: [...s.encounter, { entryId: nextEntryId++, monster, quantity: 1 }],
+          };
+        }),
+      setEncounterQuantity: (entryId, quantity) =>
+        set((s) => ({
+          encounter:
+            quantity <= 0
+              ? s.encounter.filter((e) => e.entryId !== entryId)
+              : s.encounter.map((e) => (e.entryId === entryId ? { ...e, quantity } : e)),
+        })),
+      removeFromEncounter: (entryId) =>
+        set((s) => ({ encounter: s.encounter.filter((e) => e.entryId !== entryId) })),
+      clearEncounter: () => set({ encounter: [] }),
+      setEncounter: (entries) =>
+        set({
+          encounter: entries.map((e) => ({ entryId: nextEntryId++, monster: e.monster, quantity: e.quantity })),
+        }),
+
+      // ----- salvos / histórico -----
+      savedEncounters: [],
+      history: [],
+      saveCurrentEncounter: (label) =>
+        set((s) => ({
+          savedEncounters: [
+            { id: Date.now(), label: label || `Encontro ${s.savedEncounters.length + 1}`, encounter: s.encounter, savedAt: new Date().toISOString() },
+            ...s.savedEncounters,
+          ],
+        })),
+      deleteSavedEncounter: (id) =>
+        set((s) => ({ savedEncounters: s.savedEncounters.filter((e) => e.id !== id) })),
+      pushHistory: (entry) =>
+        set((s) => ({ history: [entry, ...s.history].slice(0, 30) })),
+      clearHistory: () => set({ history: [] }),
+
+      // ----- filtros da biblioteca -----
+      filters: {
+        q: "", cr_min: 0, cr_max: 30, hp_min: 0, hp_max: null,
+        size: [], type_base: [], biomes: [],
+        roles: [], sapience: [], niche: [], identity: [], system: [],
+        source: [], alignment: [],
       },
-
-      removeFromEncounter: (id) => {
-        set((state) => ({
-          encounter: state.encounter.filter((monster) => monster.id !== id),
-        }));
-      },
-
-      updateEncounterQuantity: (id, quantity) => {
-        if (quantity <= 0) {
-          get().removeFromEncounter(id);
-          return;
-        }
-
-        set((state) => ({
-          encounter: state.encounter.map((monster) =>
-            monster.id === id ? { ...monster, quantity } : monster,
-          ),
-        }));
-      },
-
-      clearEncounter: () => {
-        set({ encounter: [] });
-      },
-
-      // Ações da UI
-      setSearchQuery: (query) => {
-        set({ searchQuery: query });
-      },
-
-      fetchMonsters: async () => {
-        try {
-          const response = await axios.get(`${API_URL}/api/monsters`);
-          set({ monsters: response.data, loading: false });
-        } catch (error) {
-          console.error("Erro ao buscar monstros:", error);
-          set({ loading: false });
-        }
-      },
-
-      calculateEncounter: async () => {
-        const { party, encounter, powerLevel } = get();
-
-        if (party.length === 0 || encounter.length === 0) {
-          set({ difficulty: null });
-          return;
-        }
-
-        // Aplicar bônus do Poder do Grupo
-        let adjustedPartyLevels = party.map((member) => {
-          let adjustedLevel = member.level;
-
-          if (powerLevel === "strong") {
-            adjustedLevel = member.level + 1;
-          } else if (powerLevel === "weak") {
-            adjustedLevel = member.level + 2;
-          }
-          // 'standard' mantém o nível original
-
-          return adjustedLevel;
-        });
-
-        const monstersXp = encounter.flatMap((monster) =>
-          Array(monster.quantity).fill(monster.xp || 0),
-        );
-
-        try {
-          const response = await axios.post(`${API_URL}/api/calculate`, {
-            party_levels: adjustedPartyLevels,
-            monsters_xp: monstersXp,
-          });
-
-          set({ difficulty: response.data });
-        } catch (error) {
-          console.error("Erro ao calcular encontro:", error);
-        }
-      },
+      setFilters: (patch) => set((s) => ({ filters: { ...s.filters, ...patch } })),
+      resetFilters: () =>
+        set({
+          filters: {
+            q: "", cr_min: 0, cr_max: 30, hp_min: 0, hp_max: null,
+            size: [], type_base: [], biomes: [],
+            roles: [], sapience: [], niche: [], identity: [], system: [],
+            source: [], alignment: [],
+          },
+        }),
     }),
     {
-      name: "dd-encounter-curator-storage", // nome do storage
-      partialize: (state) => ({
-        // Apenas estes campos serão persistidos
-        party: state.party,
-        powerLevel: state.powerLevel,
-        encounter: state.encounter,
+      name: "koboldplus-storage",
+      partialize: (s) => ({
+        theme: s.theme,
+        partyGroups: s.partyGroups,
+        savedEncounters: s.savedEncounters,
+        history: s.history,
       }),
-    },
-  ),
+    }
+  )
 );
 
 export default useStore;

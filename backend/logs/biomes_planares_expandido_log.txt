@@ -1,0 +1,251 @@
+# Expansão de cobertura de biomas planares
+
+Total de adições: 247
+
+Harvester Devil: + Inferno-
+Space Clown: + Abismo-
+Abyssal Chicken: + Abismo-
+Archduke Zariel of Avernus: + Inferno-
+Crokek'toeck: + Abismo-
+Hellwasp: + Inferno-
+Kostchtchie: + Abismo-
+Mahadi the Rakshasa: + Inferno-
+Echo of Demogorgon: + Abismo-
+Fire Hellion: + Inferno-
+Fury of Kostchtchie: + Abismo-
+Maw of Yeenoghu: + Abismo-
+Stalker of Baphomet: + Abismo-
+Aurnozci: + Abismo-
+Werevulture: + Abismo-
+Ayperobo Swarm: + Inferno-
+Baalzebul: + Inferno-
+Bel: + Inferno-
+Dispater: + Inferno-
+Ekengarik: + Inferno-
+Fiendish Formian: + Inferno-
+Glasya: + Inferno-
+Maelephant Nomad: + Inferno-
+Shredwing: + Inferno-
+Zagum: + Inferno-
+Fiendish Orc: + Abismo-
+Mordakhesh: + Inferno-
+Sul Khatesh: + Inferno-
+Zakya Rakshasa: + Inferno-
+Cackler: + Abismo-
+Rakdos: + Abismo-
+Sire of Insanity: + Abismo-
+Chardalyn Berserker: + Abismo-
+Baalzebul: + Inferno-
+Bebilith: + Abismo-
+Pazuzu: + Abismo-
+Sewer King: + Inferno-
+Air Elemental: + Plano Elemental do Ar-
+Azer: + Plano Elemental do Fogo-
+Balor: + Abismo-
+Barlgura: + Abismo-
+Bone Devil: + Inferno-
+Diabo da Corrente: + Inferno-
+Chasme: + Abismo-
+Djinni: + Plano Elemental do Ar-
+Dretch: + Abismo-
+Earth Elemental: + Plano Elemental da Terra-
+Efreeti: + Plano Elemental do Fogo-
+Fire Elemental: + Plano Elemental do Fogo-
+Galeb Duhr: + Plano Elemental da Terra-
+Glabrezu: + Abismo-
+Gnoll Fang of Yeenoghu: + Abismo-
+Goristro: + Abismo-
+Hezrou: + Abismo-
+Ice Devil: + Inferno-
+Magma Mephit: + Plano Elemental do Fogo-
+Magmin: + Plano Elemental do Fogo-
+Manes: + Abismo-
+Marid: + Plano Elemental da Água-
+Marilith: + Abismo-
+Nalfeshnee: + Abismo-
+Quasit: + Abismo-
+Rakshasa: + Inferno-
+Salamander: + Plano Elemental do Fogo-
+Shadow Demon: + Abismo-
+Diabo Espinhento: + Inferno-
+Vrock: + Abismo-
+Elemental da Água: + Plano Elemental da Água-
+Weird da Água: + Plano Elemental da Água-
+Xorn: + Plano Elemental da Terra-
+Yochlol: + Abismo-
+Air Elemental Myrmidon: + Plano Elemental do Ar-
+Alkilith: + Abismo-
+Amnizu: + Inferno-
+Armanite: + Abismo-
+Babau: + Abismo-
+Bulezau: + Abismo-
+Draegloth: + Abismo-
+Dybbuk: + Abismo-
+Earth Elemental Myrmidon: + Plano Elemental da Terra-
+Elder Tempest: + Plano Elemental do Ar-
+Fire Elemental Myrmidon: + Plano Elemental do Fogo-
+Firenewt Warlock of Imix: + Plano Elemental do Fogo-
+Firenewt Warrior: + Plano Elemental do Fogo-
+Fraz-Urb'luu: + Abismo-
+Green Abishai: + Inferno-
+Howler: + Abismo-
+Maurezhi: + Abismo-
+Maw Demon: + Abismo-
+Merregon: + Inferno-
+Molydeus: + Abismo-
+Nabassu: + Abismo-
+Narzugon: + Inferno-
+Orcus: + Abismo-
+Orthon: + Inferno-
+Rutterkin: + Abismo-
+Tanarukk: + Abismo-
+Titivilus: + Inferno-
+Vargouille: + Abismo-
+Wastrilith: + Abismo-
+Water Elemental Myrmidon: + Plano Elemental da Água-
+White Abishai: + Inferno-
+Yeenoghu: + Abismo-
+Zuggtmoy: + Abismo-
+Maelephant: + Inferno-
+Vargouille Reflection: + Abismo-
+Eater of Hope: + Inferno-
+Nightmare Shepherd: + Inferno-
+Air Elemental Myrmidon: + Plano Elemental do Ar-
+Alkilith: + Abismo-
+Amnizu: + Inferno-
+Armanite: + Abismo-
+Baphomet: + Abismo-
+Black Abishai: + Inferno-
+Blue Abishai: + Inferno-
+Bulezau: + Abismo-
+Dybbuk: + Abismo-
+Earth Elemental Myrmidon: + Plano Elemental da Terra-
+Elder Tempest: + Plano Elemental do Ar-
+Fire Elemental Myrmidon: + Plano Elemental do Fogo-
+Fraz-Urb'luu: + Abismo-
+Graz'zt: + Abismo-
+Green Abishai: + Inferno-
+Howler: + Abismo-
+Hutijin: + Inferno-
+Juiblex: + Abismo-
+Maurezhi: + Abismo-
+Merregon: + Inferno-
+Molydeus: + Abismo-
+Nabassu: + Abismo-
+Orcus: + Abismo-
+Orthon: + Inferno-
+Red Abishai: + Inferno-
+Rutterkin: + Abismo-
+Sibriex: + Abismo-
+Wastrilith: + Abismo-
+Water Elemental Myrmidon: + Plano Elemental da Água-
+White Abishai: + Inferno-
+Yeenoghu: + Abismo-
+Zariel: + Inferno-
+Zuggtmoy: + Abismo-
+Devil Dog: + Abismo-
+Soulstinger Demon: + Abismo-
+Senhor Demônio de Ashmouth: + Abismo-
+Demon: + Abismo-
+Hellion (Enorme): + Abismo-
+Hellion (Grande): + Abismo-
+Air Totem Elemental: + Plano Elemental do Ar-
+Demon: + Abismo-
+Earth Totem Elemental: + Plano Elemental da Terra-
+Pestilence Demon: + Abismo-
+Imix: + Plano Elemental do Fogo-
+Ogrémoch: + Plano Elemental da Terra-
+Olhydra: + Plano Elemental da Água-
+Gibberling: + Abismo-
+Tiamat: + Abismo-
+Daemogoth: + Inferno-
+Daemogoth Titan: + Abismo-
+Tooth-N-Claw: + Inferno-
+Nahual: + Abismo-
+Reduced-Threat Glabrezu: + Abismo-
+Reduced-Threat Hezrou: + Abismo-
+Reduced-Threat Vrock: + Abismo-
+Camlash: + Abismo-
+Degloth: + Abismo-
+Hazvongel: + Abismo-
+Kakkuu Spyder-Fiend: + Abismo-
+Miska the Wolf-Spider: + Abismo-
+Phisarazu Spyder-Fiend: + Abismo-
+Quavilithku Spyder-Fiend: + Abismo-
+Raklupis Spyder-Fiend: + Abismo-
+Vlazok: + Abismo-
+Babau: + Abismo-
+Devourer: + Abismo-
+Draegloth: + Abismo-
+Firenewt Warlock of Imix: + Plano Elemental do Fogo-
+Firenewt Warrior: + Plano Elemental do Fogo-
+Maw Demon: + Abismo-
+Shoosuva: + Abismo-
+Tanarukk: + Abismo-
+Vargouille: + Abismo-
+Barbed Devil: + Inferno-
+Bearded Devil: + Abismo-
+Demobat: + Abismo-
+Demodog: + Abismo-
+Demogorgon Spawn: + Abismo-
+Dretch: + Abismo-
+Hell Hound: + Abismo-
+Imp Trickster: + Inferno-
+Air Elemental: + Plano Elemental do Ar-
+Azer Pyromancer: + Plano Elemental do Fogo-
+Azer Sentinel: + Plano Elemental do Fogo-
+Balor: + Abismo-
+Barbed Devil: + Inferno-
+Barlgura: + Abismo-
+Bearded Devil: + Inferno-
+Bone Devil: + Inferno-
+Chain Devil: + Inferno-
+Chasme: + Abismo-
+Dao: + Plano Elemental da Terra-
+Dretch: + Abismo-
+Earth Elemental: + Plano Elemental da Terra-
+Efreeti: + Plano Elemental do Fogo-
+Erinyes: + Inferno-
+Fire Elemental: + Plano Elemental do Fogo-
+Galeb Duhr: + Plano Elemental da Terra-
+Glabrezu: + Abismo-
+Gnoll Demoniac: + Abismo-
+Gnoll Fang of Yeenoghu: + Abismo-
+Gnoll Pack Lord: + Abismo-
+Gnoll Warrior: + Abismo-
+Goristro: + Abismo-
+Hell Hound: + Inferno-
+Hezrou: + Abismo-
+Diabo do Gelo: + Inferno-
+Imp: + Inferno-
+Jackalwere: + Abismo-
+Lamia: + Abismo-
+Lemure: + Inferno-
+Magma Mephit: + Plano Elemental do Fogo-
+Magmin: + Plano Elemental do Fogo-
+Manes Vaporspawn: + Abismo-
+Marid: + Plano Elemental da Água-
+Marilith: + Abismo-
+Nalfeshnee: + Abismo-
+Oni: + Inferno-
+Rakshasa: + Inferno-
+Sahuagin Baron: + Inferno-
+Sahuagin Priest: + Inferno-
+Sahuagin Warrior: + Inferno-
+Salamander: + Plano Elemental do Fogo-
+Salamander Fire Snake: + Plano Elemental do Fogo-
+Salamander Inferno Master: + Plano Elemental do Fogo-
+Shadow Demon: + Abismo-
+Spirit Naga: + Abismo-
+Swarm of Dretches: + Abismo-
+Swarm of Lemures: + Inferno-
+Vrock: + Abismo-
+Water Elemental: + Plano Elemental da Água-
+Water Weird: + Plano Elemental da Água-
+Xorn: + Plano Elemental da Terra-
+Yochlol: + Abismo-
+Master of Cruelties: + Abismo-
+Hellion (Huge): + Abismo-
+Hellion (Large): + Abismo-
+Abhorrent Overlord: + Inferno-
+Hulgaz: + Inferno-

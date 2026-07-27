@@ -1,0 +1,64 @@
+# Resolução individual de identity e roles contaminados
+
+## identity (49)
+Sapphire Sentinel: 'Tanque*' -> 'Brutamontes'
+Hrigg Roundrook: 'Suporte' -> 'Lacaio'
+Shadow-Marked Agent: 'Escaramuçador*' -> 'Subchefe'
+Sivis Scribe: 'Suporte*' -> 'Lacaio'
+Horizonback Tortoise: 'Tanque' -> 'Montaria/Besta de Carga'
+Mossback Steward: 'Suporte' -> 'Lacaio'
+Flying Horror: 'Emboscador' -> 'Lacaio'
+Frontline Medic: 'Suporte' -> 'Lacaio'
+Hybrid Flier: 'Escaramuçador' -> 'Lacaio'
+Hybrid Poisoner: 'Emboscador' -> 'Lacaio'
+Fox: 'Solitário' -> 'Não-combatente'
+Living Bigby's Hand: 'Utilitário' -> 'Armadilha/Perigo'
+Living Blade of Disaster: 'Artilharia' -> 'Armadilha/Perigo'
+Living Demiplane: 'Utilitário' -> 'Não-combatente'
+Brain in Iron: 'Construto' -> 'Brutamontes'
+Loading Rig: 'Utilitário' -> 'Não-combatente'
+Hunter Shark: 'Predador*' -> 'Lacaio'
+Killer Whale: 'Predador Ápice*' -> 'Lacaio'
+Mammoth: 'Tanque' -> 'Montaria/Besta de Carga'
+Deinonychus: 'Predador' -> 'Lacaio'
+Ogre Bolt Launcher: 'Artilharia*' -> 'Lacaio'
+Mind's Eye Matter Smith: 'Utilitário*' -> 'Lacaio'
+Dybbuk: 'Emboscador' -> 'Lacaio'
+Ogre Bolt Launcher: 'Artilharia*' -> 'Lacaio'
+Shadow Dancer: 'Escaramuçador*' -> 'Subchefe'
+Yantha Coaxrock: 'Conjurador*' -> 'Lacaio'
+Construct (Shield Guardian): 'Tanque*' -> 'Brutamontes'
+Shoal Serpent: 'Predador Ápice*' -> 'Lacaio'
+Guardian of Gorm: 'Tanque' -> 'Lacaio'
+Half-Green Dragon Assassin: 'Escaramuçador' -> 'Subchefe'
+Clockwork Mule: 'Utilitário' -> 'Montaria/Besta de Carga'
+Elister: 'Suporte*' -> 'Lacaio'
+Spiked Tomb Guardian: 'Tanque*' -> 'Brutamontes'
+Ophelia: 'Suporte' -> 'Lacaio'
+Parvaz: 'Utilitário' -> 'Lacaio'
+Witchlight Hand (Medium): 'Utilitário' -> 'Lacaio'
+Witchlight Hand (Small): 'Utilitário' -> 'Lacaio'
+Mechanical Bird: 'Utilitário*' -> 'Armadilha/Perigo'
+Keresta Delvingstone: 'Suporte*' -> 'Lacaio'
+Corrupted Rat: 'Praga/Verme' -> 'Enxame'
+Clay Golem: 'Tanque*' -> 'Brutamontes'
+Flying Snake: 'Predador Ápice' -> 'Lacaio'
+Killer Whale: 'Predador' -> 'Lacaio'
+Knight: 'Tanque' -> 'Subchefe'
+Warhorse Skeleton: 'Morto-vivo' -> 'Montaria/Besta de Carga'
+Giant Hyena: 'Horda/Enxame' -> 'Lacaio'
+Giant Lizard: 'Solitário' -> 'Montaria/Besta de Carga'
+Giant Octopus: 'Predador Ápice' -> 'Lacaio'
+Wolf: 'Solitário*' -> 'Lacaio'
+
+## roles (10)
+Asmodeus: ['Chefe*', 'Artilharia++'] -> ['Artilharia++', 'Líder']
+Avatar of Baalzebul: ['Chefe*', 'Controlador+'] -> ['Controlador+', 'Líder']
+Lorry Wanwillow: ['Escaramuçador+', 'Simbionte+'] -> ['Escaramuçador+', 'Utilitário']
+Vulture: ['Predador+', 'Simbionte-'] -> ['Predador+']
+Planar Incarnate: ['Chefe+', 'Artilharia+'] -> ['Artilharia+', 'Líder']
+Goblin Commoner: ['Social/Matilha+', 'Utilitário+'] -> ['Utilitário+']
+X01: ['Construto'] -> ['Utilitário']
+Elise: ['Utilitário+', 'Construto+'] -> ['Utilitário+']
+Halaster Horror: ['Horror', 'Emboscador'] -> ['Emboscador']
+Halaster Puppet: ['Construto', 'Utilitário'] -> ['Utilitário']

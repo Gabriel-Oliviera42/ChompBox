@@ -1,0 +1,102 @@
+# Reversão parcial: Homebrew/Terceiros de volta como valor próprio de system
+
+Stranger Things -> Cultura Pop (Cinema/TV) (renomeado): 3
+Convertidos p/ Homebrew/Terceiros (nome não-ambíguo): 758
+Resolvidos por casamento de registro (nome ambíguo, campos distinguem): 63
+Resolvidos por escolha arbitrária (registros indistinguíveis pós-normalização): 25
+Não encontrados no bruto: 0
+
+## Resolvidos por casamento de registro
+Space Hamster -> homebrew
+Space Hamster -> dnd
+Bel -> dnd
+Bel -> homebrew
+Ceratops -> dnd
+Ceratops -> homebrew
+Baalzebul -> dnd
+Baalzebul -> homebrew
+Sarevok -> dnd
+Sarevok -> homebrew
+Expert -> dnd
+Expert -> dnd
+Spellcaster (Healer) -> dnd
+Spellcaster (Mage) -> dnd
+Pech -> dnd
+Pech -> homebrew
+Warrior -> dnd
+Warrior -> homebrew
+Felidar -> dnd
+Felidar -> homebrew
+Wurm -> dnd
+Wurm -> homebrew
+Wurm -> homebrew
+Amphisbaena -> dnd
+Amphisbaena -> homebrew
+Pirate Captain -> dnd
+Pirate Captain -> homebrew
+Chimeric Fox -> homebrew
+Ash Zombie -> dnd
+Ash Zombie -> homebrew
+Gundren Rockseeker -> homebrew
+Gundren Rockseeker -> dnd
+Dryad -> dnd
+Giant Spider -> homebrew
+Giant Spider -> dnd
+Harpy -> homebrew
+Harpy -> dnd
+Pit Fiend -> homebrew
+Pixie -> dnd
+Pixie -> homebrew
+Steel Predator -> dnd
+Steel Predator -> homebrew
+Stone Cursed -> homebrew
+Summer Eladrin -> homebrew
+Sword Wraith Commander -> homebrew
+Piranha -> homebrew
+Piranha -> dnd
+Swarm of Piranhas -> dnd
+Swarm of Piranhas -> homebrew
+Kraken -> homebrew
+Kraken -> dnd
+Large Mimic -> homebrew
+Large Mimic -> dnd
+Gnoll Warrior -> homebrew
+Gnoll Warrior -> dnd
+Goblin Warrior -> homebrew
+Goblin Warrior -> dnd
+Leão -> dnd
+Lagarto -> dnd
+Yeti Tyke -> dnd
+Yeti Tyke -> homebrew
+Aberrant Spirit -> dnd
+Aberrant Spirit -> homebrew
+
+## Escolhas arbitrárias (revisar se algum dia importar)
+Expert | CR 1 | ['Humanoide'] | Neutro -> dnd (empate, escolha arbitrária)
+Expert | CR 1 | ['Humanoide'] | Neutro -> homebrew (empate, escolha arbitrária)
+Spellcaster (Healer) | CR 1 | ['Humanoide'] | Neutro -> dnd (empate, escolha arbitrária)
+Spellcaster (Healer) | CR 1 | ['Humanoide'] | Neutro -> homebrew (empate, escolha arbitrária)
+Spellcaster (Mage) | CR 1 | ['Humanoide'] | Neutro -> dnd (empate, escolha arbitrária)
+Spellcaster (Mage) | CR 1 | ['Humanoide'] | Neutro -> homebrew (empate, escolha arbitrária)
+Chimeric Fox | CR 0 | ['Besta'] | Neutro -> dnd (empate, escolha arbitrária)
+Dryad | CR 1 | ['Fada'] | Neutro -> dnd (empate, escolha arbitrária)
+Dryad | CR 1 | ['Fada'] | Neutro e Bom -> homebrew (empate, escolha arbitrária)
+Giant Spider | CR 1 | ['Besta'] | Neutro -> dnd (empate, escolha arbitrária)
+Harpy | CR 1 | ['Monstruosidade'] | Caótico e Mau -> dnd (empate, escolha arbitrária)
+Pit Fiend | CR 20 | ['Corruptor'] | Leal e Mau -> dnd (empate, escolha arbitrária)
+Stone Cursed | CR 1 | ['Construto'] | Leal e Mau -> dnd (empate, escolha arbitrária)
+Summer Eladrin | CR 10 | ['Fada'] | Caótico e Neutro -> dnd (empate, escolha arbitrária)
+Sword Wraith Commander | CR 8 | ['Morto-vivo'] | Leal e Mau -> dnd (empate, escolha arbitrária)
+Leão | CR 1 | ['Besta'] | Neutro -> homebrew (empate, escolha arbitrária)
+Lagarto | CR 0 | ['Besta'] | Neutro -> homebrew (empate, escolha arbitrária)
+Ganso Gigante | CR 3 | ['Fada'] | Neutro -> dnd (empate, escolha arbitrária)
+Lince Gigante | CR 1/2 | ['Fada'] | Neutro -> dnd (empate, escolha arbitrária)
+Lince Gigante | CR 1/2 | ['Fada'] | Neutro -> homebrew (empate, escolha arbitrária)
+Boi Gigante | CR 3 | ['Fada'] | Neutro e Mau -> dnd (empate, escolha arbitrária)
+Boi Gigante | CR 3 | ['Fada'] | Neutro e Mau -> homebrew (empate, escolha arbitrária)
+Carneiro Gigante | CR 1 | ['Fada'] | Neutro e Mau -> dnd (empate, escolha arbitrária)
+Carneiro Gigante | CR 1 | ['Fada'] | Neutro e Mau -> homebrew (empate, escolha arbitrária)
+Carrapato Gigante | CR 2 | ['Monstruosidade'] | Neutro e Mau -> dnd (empate, escolha arbitrária)
+
+## Não encontrados no bruto
+

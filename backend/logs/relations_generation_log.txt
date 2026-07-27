@@ -1,0 +1,144 @@
+# Geração de relations
+
+## Regra 1 — vínculo nomeado via padrão "X of Y" (16)
+Echo of Demogorgon (^ Demogorgon)  <->  Demogorgon (v Echo of Demogorgon)
+Fury of Kostchtchie (^ Kostchtchie)  <->  Kostchtchie (v Fury of Kostchtchie)
+Maw of Yeenoghu (^ Yeenoghu)  <->  Yeenoghu (v Maw of Yeenoghu)
+Stalker of Baphomet (^ Baphomet)  <->  Baphomet (v Stalker of Baphomet)
+Avatar of Baalzebul (^ Baalzebul)  <->  Baalzebul (v Avatar of Baalzebul)
+Aspect of Tiamat (^ Tiamat)  <->  Tiamat (v Aspect of Tiamat)
+Dragonborn of Tiamat (^ Tiamat)  <->  Tiamat (v Dragonborn of Tiamat)
+Gnoll Fang of Yeenoghu (^ Yeenoghu)  <->  Yeenoghu (v Gnoll Fang of Yeenoghu)
+Firenewt Warlock of Imix (^ Imix)  <->  Imix (v Firenewt Warlock of Imix)
+Bridesmaid of Zuggtmoy (^ Zuggtmoy)  <->  Zuggtmoy (v Bridesmaid of Zuggtmoy)
+Chamberlain of Zuggtmoy (^ Zuggtmoy)  <->  Zuggtmoy (v Chamberlain of Zuggtmoy)
+Firenewt Warlock of Imix (^ Imix)  <->  Imix (v Firenewt Warlock of Imix)
+Left Hand of Manshoon (^ Manshoon)  <->  Manshoon (v Left Hand of Manshoon)
+Cultist of Demogorgon (^ Demogorgon)  <->  Demogorgon (v Cultist of Demogorgon)
+Gnoll Fang of Yeenoghu (^ Yeenoghu)  <->  Yeenoghu (v Gnoll Fang of Yeenoghu)
+Minotaur of Baphomet (^ Baphomet)  <->  Baphomet (v Minotaur of Baphomet)
+
+## Regra 2 — conjuntos pequenos desenhados juntos (106 grupos)
+Heralds of: líder=Heralds of Dust Exorcist | subordinados=['Heralds of Dust Remnant']
+Ancient Deep: sem líder claro, 2 membros pareados como <>
+Astral Elf: líder=Astral Elf Commander | subordinados=['Astral Elf Aristocrat', 'Astral Elf Honor Guard', 'Astral Elf Star Priest', 'Astral Elf Warrior']
+Neogi Hatchling: líder=Neogi Hatchling | subordinados=['Neogi Hatchling Swarm']
+Master of: líder=Master of Cruelties | subordinados=['Master of Souls']
+Death Giant: sem líder claro, 2 membros pareados como <>
+Hill Giant: líder=Hill Giant Avalancher | subordinados=['Hill Giant Subchief', 'Hill Giant Sergeant', 'Hill Giant', 'Hill Giant Servant']
+Maw of: sem líder claro, 2 membros pareados como <>
+Scion of: sem líder claro, 6 membros pareados como <>
+Storm Giant: sem líder claro, 4 membros pareados como <>
+Animated Armor: líder=Animated Armor | subordinados=['Animated Armor Detention Drone']
+Helmed Horror: sem líder claro, 2 membros pareados como <>
+Wood Elf: sem líder claro, 2 membros pareados como <>
+Avatar of: sem líder claro, 2 membros pareados como <>
+Phantom Warrior: sem líder claro, 2 membros pareados como <>
+Vistana Bandit: líder=Vistana Bandit Captain | subordinados=['Vistana Bandit']
+Alyxian the: sem líder claro, 5 membros pareados como <>
+Ayo Jabe: sem líder claro, 3 membros pareados como <>
+Dermot Wurder: sem líder claro, 3 membros pareados como <>
+Galsariad Ardyth: sem líder claro, 3 membros pareados como <>
+Irvan Wastewalker: sem líder claro, 3 membros pareados como <>
+Maggie Keeneyes: líder=Maggie Keeneyes (Tier 3) | subordinados=['Maggie Keeneyes (Tier 2)', 'Maggie Keeneyes (Tier 1)']
+Violet Fungus: líder=Violet Fungus Necrohulk | subordinados=['Violet Fungus']
+Dragon Army: líder=Dragon Army Officer | subordinados=['Dragon Army Dragonnel', 'Dragon Army Soldier']
+Dreaming Dark: líder=Dreaming Dark Mindkiller | subordinados=['Dreaming Dark Infiltrator']
+Emerald Claw: líder=Emerald Claw Commander | subordinados=['Emerald Claw Knight']
+Core Spawn: sem líder claro, 4 membros pareados como <>
+Cultist of: sem líder claro, 4 membros pareados como <>
+Drow Elite: líder=Drow Elite Warrior of Lolth | subordinados=['Drow Elite Warrior']
+Aspect of: sem líder claro, 2 membros pareados como <>
+Dragon Turtle: líder=Dragon Turtle | subordinados=['Dragon Turtle Wyrmling']
+Dragonborn of: líder=Dragonborn of Bahamut | subordinados=['Dragonborn of Tiamat', 'Dragonborn of Sardior']
+Rakdos Performer,: sem líder claro, 3 membros pareados como <>
+Giant Sea: sem líder claro, 2 membros pareados como <>
+Gray Ooze: sem líder claro, 2 membros pareados como <>
+Icewind Kobold: sem líder claro, 2 membros pareados como <>
+Young Griffon: sem líder claro, 6 membros pareados como <>
+Brain in: líder=Brain in a Jar | subordinados=['Brain in Iron']
+Ashen Heir: sem líder claro, 4 membros pareados como <>
+Arlo Kettletoe: sem líder claro, 3 membros pareados como <>
+Enna Galakiir: sem líder claro, 3 membros pareados como <>
+Gregir Fendelsohn: sem líder claro, 3 membros pareados como <>
+Sabrina Kilgore: sem líder claro, 3 membros pareados como <>
+Torgja Stonecrusher: sem líder claro, 4 membros pareados como <>
+Tosh Starling: sem líder claro, 3 membros pareados como <>
+Nezznar the: sem líder claro, 2 membros pareados como <>
+High Fae: sem líder claro, 4 membros pareados como <>
+Adult Blue: sem líder claro, 2 membros pareados como <>
+Adult Red: sem líder claro, 2 membros pareados como <>
+Air Elemental: líder=Air Elemental Myrmidon | subordinados=['Air Elemental']
+Awakened Shrub: sem líder claro, 2 membros pareados como <>
+Bone Naga: sem líder claro, 3 membros pareados como <>
+Displacer Beast: sem líder claro, 2 membros pareados como <>
+Earth Elemental: líder=Earth Elemental Myrmidon | subordinados=['Earth Elemental']
+Faerie Dragon: sem líder claro, 9 membros pareados como <>
+Fire Elemental: sem líder claro, 2 membros pareados como <>
+Gas Spore: líder=Gas Spore Fungus | subordinados=['Gas Spore']
+Giant Shark: sem líder claro, 2 membros pareados como <>
+Goblin Boss: líder=Goblin Boss Archer | subordinados=['Goblin Boss']
+Half-Red Dragon: líder=Half-Red Dragon Gladiator | subordinados=['Half-Red Dragon Veteran']
+Hook Horror: sem líder claro, 2 membros pareados como <>
+Urso Polar: sem líder claro, 2 membros pareados como <>
+Shambling Mound: sem líder claro, 2 membros pareados como <>
+Enxame de: sem líder claro, 2 membros pareados como <>
+Tribal Warrior: sem líder claro, 2 membros pareados como <>
+Vine Blight: sem líder claro, 2 membros pareados como <>
+Cavalo de: sem líder claro, 2 membros pareados como <>
+Young Red: sem líder claro, 2 membros pareados como <>
+Yuan-ti Malison: sem líder claro, 5 membros pareados como <>
+Cranium Rat: sem líder claro, 3 membros pareados como <>
+Elder Brain: sem líder claro, 2 membros pareados como <>
+Shadow Mastiff: sem líder claro, 2 membros pareados como <>
+Star Spawn: sem líder claro, 5 membros pareados como <>
+Sword Wraith: líder=Sword Wraith Commander | subordinados=['Sword Wraith Warrior']
+Water Elemental: sem líder claro, 2 membros pareados como <>
+Eater of: líder=Eater of Knowledge | subordinados=['Eater of Hope']
+Transcendent Order: líder=Transcendent Order Conduit | subordinados=['Transcendent Order Instinct']
+Lords' Alliance: sem líder claro, 2 membros pareados como <>
+Vampiric Ixitxachitl: sem líder claro, 2 membros pareados como <>
+Aberrant Zealot: líder=Aberrant Zealot | subordinados=['Aberrant Zealot (Tentacled)']
+Goblin Psi: líder=Goblin Psi Commander | subordinados=['Goblin Psi Brawler']
+Mind Flayer: sem líder claro, 6 membros pareados como <>
+Amonkhet Mummy: líder=Amonkhet Mummy Lord | subordinados=['Amonkhet Mummy']
+Elder Dinosaur: sem líder claro, 7 membros pareados como <>
+Stone Guardian: sem líder claro, 4 membros pareados como <>
+Animated Object: sem líder claro, 6 membros pareados como <>
+Black Earth: sem líder claro, 2 membros pareados como <>
+Crushing Wave: sem líder claro, 2 membros pareados como <>
+Eternal Flame: sem líder claro, 2 membros pareados como <>
+Howling Hatred: líder=Howling Hatred Priest | subordinados=['Howling Hatred Initiate']
+Champion of: sem líder claro, 3 membros pareados como <>
+Ice Spider: líder=Ice Spider Queen | subordinados=['Ice Spider']
+Sea Elf: sem líder claro, 2 membros pareados como <>
+Shield Dwarf: sem líder claro, 2 membros pareados como <>
+Estátua de: líder=Estátua de Talos | subordinados=['Estátua de Vergadain']
+Albino Dwarf: sem líder claro, 2 membros pareados como <>
+Yellow Musk: sem líder claro, 2 membros pareados como <>
+Witchlight Hand: sem líder claro, 2 membros pareados como <>
+Vespa Gigante: sem líder claro, 2 membros pareados como <>
+Dragão Ancião: sem líder claro, 3 membros pareados como <>
+Death Knight: líder=Death Knight | subordinados=['Death Knight Aspirant']
+Sphinx of: sem líder claro, 5 membros pareados como <>
+Egg Hunter: líder=Egg Hunter Adult | subordinados=['Egg Hunter Hatchling']
+Incarnation of: líder=Incarnation of Transience | subordinados=['Incarnation of Vibrance']
+Nevermind Gnome: sem líder claro, 2 membros pareados como <>
+Statue of: líder=Statue of Talos | subordinados=['Statue of Vergadain']
+
+## Regra 3 — fallback categórico (contagem por categoria usada)
+- ! Aventureiros: 635
+- <> Aventureiros: 342
+- <> Animais: 107
+- ^ Criadores: 103
+- ! Vivos: 51
+- v Presas: 50
+- <> Elementais: 40
+- ! Criaturas Celestiais: 38
+- <> Outros Gigantes: 37
+- ! Mortais: 34
+- v Cultistas: 31
+- <> Fadas: 25
+- <> Outros Dragões: 22
+- ! Corruptores: 15
+- ! Mortos-vivos: 15

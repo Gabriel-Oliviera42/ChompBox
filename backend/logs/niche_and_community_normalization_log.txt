@@ -1,0 +1,8 @@
+# Normalização de niche_and_community
+
+## Unificações aplicadas (1)
+- Necrófago (Come carniça)+ -> Necrófago+ (1x)
+
+Campo já estava bem padronizado (46 bases -> poucas fusões óbvias).
+Categorias de baixa frequência (Servos de Imix, Titã/Força da Natureza etc.)
+foram mantidas — parecem tags de lore específicas, não sinônimos.

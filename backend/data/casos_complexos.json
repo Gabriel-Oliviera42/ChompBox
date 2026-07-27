@@ -1,0 +1,54 @@
+[
+    {
+        "name": "Demogorgon",
+        "hit_points": [
+            "464",
+            "(32d12 + 256)"
+        ],
+        "alignment": "Caótico e Mau",
+        "armor_class": 22,
+        "size": [
+            "Grande"
+        ],
+        "challenge_rating": "26",
+        "speed": [
+            "15 Metros (50 Pés / 10 Quadrados)",
+            "Natação 15 Metros (50 Pés / 10 Quadrados)"
+        ],
+        "rpg_system": [
+            "D&D"
+        ],
+        "identity": "Chefe*",
+        "roles": [
+            "Brutamontes++",
+            "Controlador+"
+        ],
+        "biomes": [
+            "Terras Exteriores",
+            "Abismo",
+            "Ruínas-"
+        ],
+        "type_base": [
+            "Fiend"
+        ],
+        "sapience": [
+            "Onisciente/Cósmico"
+        ],
+        "niche_and_community": [
+            "Predador Ápice++",
+            "Territorial++"
+        ],
+        "relations": [
+            "^ Outros Demônios",
+            "! Deuses",
+            "! Aventureiros",
+            "v Cultistas",
+            "<> Criaturas do Abismo",
+            "! Mortais",
+            "^ Seres do Caos",
+            "! Anjos",
+            "v Servos",
+            "! Criaturas Celestiais"
+        ]
+    }
+]

@@ -87,7 +87,6 @@ jspm_packages/
 
 # Gatsby files
 .cache/
-public
 
 # Storybook build outputs
 .out
@@ -135,3 +134,23 @@ celerybeat.pid
 .mypy_cache/
 .dmypy.json
 dmypy.json
+
+# Windows
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+*.bak
+*.tmp
+
+# Claude Code (config/tooling local, não é parte do projeto)
+.claude/
+
+# ----- específico do Chompbox -----
+
+# snapshots antigos do banco (superados por monsters_bank.json, só ocupam
+# espaço -- ver backend/logs/00_RESUMO_CONSOLIDADO.md)
+backend/data/_archive/
+backend/logs/_archive/
+
+# saída da tentativa de tradução mecânica (abandonada, ver DEVLOG.md)
+backend/data/name_translation_map_full.json

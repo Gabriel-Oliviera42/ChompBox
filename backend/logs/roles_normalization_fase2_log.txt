@@ -1,0 +1,26 @@
+# Normalização de roles — fase 2
+
+## Unificações aplicadas (11)
+- Presas- -> Não-combatente- (2x)
+- Atacante+ -> Escaramuçador+ (2x)
+- Ladrão+ -> Emboscador+ (1x)
+- Assassino+ -> Emboscador+ (1x)
+- Estudante -> Não-combatente (1x)
+- Combatente -> Escaramuçador (1x)
+- Curador -> Suporte (1x)
+- Assistente -> Suporte (1x)
+- Observador -> Explorador (1x)
+
+## Contaminação cruzada entre campos — NÃO alterado (9)
+- Asmodeus: 'Chefe*' em roles parece ser valor de 'identity' (lista: ['Chefe*', 'Artilharia++'])
+- Avatar of Baalzebul: 'Chefe*' em roles parece ser valor de 'identity' (lista: ['Chefe*', 'Controlador+'])
+- Lorry Wanwillow: 'Simbionte+' em roles parece ser valor de 'niche_and_community' (lista: ['Escaramuçador+', 'Simbionte+'])
+- Vulture: 'Simbionte-' em roles parece ser valor de 'niche_and_community' (lista: ['Predador+', 'Simbionte-'])
+- Planar Incarnate: 'Chefe+' em roles parece ser valor de 'identity' (lista: ['Chefe+', 'Artilharia+'])
+- Goblin Commoner: 'Social/Matilha+' em roles parece ser valor de 'niche_and_community' (lista: ['Social/Matilha+', 'Utilitário+'])
+- X01: 'Construto' em roles parece ser valor de 'type_base' (lista: ['Construto'])
+- Elise: 'Construto+' em roles parece ser valor de 'type_base' (lista: ['Utilitário+', 'Construto+'])
+- Halaster Puppet: 'Construto' em roles parece ser valor de 'type_base' (lista: ['Construto', 'Utilitário'])
+
+## Outros casos suspeitos — NÃO alterado (1)
+- Halaster Horror: 'Horror' — possível cópia acidental do nome da criatura para roles (lista: ['Horror', 'Emboscador'])

@@ -1,0 +1,97 @@
+# Consolidação de biomas raros (< ~25 usos)
+
+Tags trocadas: 274
+
+## Contagem antes -> depois (só valores tocados)
+- Anomalia Planar: 2 -> 0
+- Arena: 4 -> 0
+- Biblioteca: 2 -> 0
+- Campo: 1 -> 0
+- Campo de Batalha: 1 -> 0
+- Celestial: 1 -> 0
+- Cemitério/Tumba: 516 -> 525
+- Charco: 23 -> 0
+- Construído: 1 -> 0
+- Conto de Fadas: 2 -> 0
+- Elísio: 1 -> 0
+- Escola: 4 -> 0
+- Espaço/Espaço Selvagem: 18 -> 0
+- Familiar: 1 -> 0
+- Fazenda: 5 -> 0
+- Faéria/Agrestia das Fadas: 7 -> 0
+- Floresta de Cogumelos: 6 -> 0
+- Frio: 15 -> 0
+- Hades: 1 -> 0
+- Horror Cósmico: 6 -> 0
+- Horror Gótico: 5 -> 0
+- Ilhas Flutuantes: 1 -> 0
+- Jardins: 1 -> 0
+- Labirinto: 1 -> 0
+- Lagos: 1 -> 0
+- Mar Profundo: 223 -> 245
+- Masmorra: 1565 -> 1566
+- Monte Celestia: 1 -> 0
+- Mundano/Natural: 4 -> 0
+- Navio/Náutico: 22 -> 0
+- Nuvens/Céu: 61 -> 64
+- Outros Planos: 0 -> 41
+- Pendor das Sombras: 4 -> 0
+- Plano Astral: 6 -> 0
+- Plano Elemental: 0 -> 55
+- Plano Elemental da Luz: 1 -> 0
+- Plano Elemental da Terra: 12 -> 0
+- Plano Elemental da Água: 10 -> 0
+- Plano Elemental do Ar: 9 -> 0
+- Plano Elemental do Fogo: 23 -> 0
+- Planície: 191 -> 200
+- Pântano: 375 -> 398
+- Qualquer: 261 -> 265
+- Recife de Coral: 9 -> 0
+- Rios: 5 -> 0
+- Rural: 3 -> 0
+- Subaquático: 161 -> 195
+- Submundo/Criminal: 15 -> 0
+- Subterrâneo: 748 -> 754
+- Suburbano: 1 -> 0
+- Tecnológico: 7 -> 0
+- Tempestade: 2 -> 0
+- Terras Ermas: 890 -> 891
+- Terras Exteriores: 72 -> 76
+- Tundra: 11 -> 0
+- Urbano: 2081 -> 2117
+- Água: 19 -> 0
+- Ártico: 63 -> 89
+
+## Distribuição final completa
+2174 Floresta
+2117 Urbano
+1566 Masmorra
+891 Terras Ermas
+754 Subterrâneo
+657 Ruínas
+608 Montanha
+562 Selva
+525 Cemitério/Tumba
+425 Deserto
+398 Pântano
+288 Cavernas de Cristal
+265 Qualquer
+245 Mar Profundo
+200 Planície
+195 Subaquático
+173 Costa
+149 Savana
+133 Abismo
+124 Inferno
+89 Ártico
+76 Terras Exteriores
+67 Vulcão/Magma
+64 Nuvens/Céu
+63 Esgotos
+55 Plano Elemental
+53 Plano Material
+45 Cavernas
+42 Colina
+41 Outros Planos
+
+Total de valores distintos: 30 (antes: 71)

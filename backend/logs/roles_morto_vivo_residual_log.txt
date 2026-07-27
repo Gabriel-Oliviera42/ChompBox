@@ -1,0 +1,7 @@
+# Limpeza residual de "Morto-vivo" em roles
+
+Frostmourn: ['Morto-vivo+', 'Tanque+'] -> ['Tanque+']
+Skeletal Bloodfin: ['Morto-vivo'] -> ['Escaramuçador']
+Yalaga Maladwyn: ['Morto-vivo+', 'Emboscador+'] -> ['Emboscador+']
+Icewind Kobold Zombie: ['Morto-vivo'] -> ['Enxame']
+Ogre Zombie: ['Brutamontes+', 'Morto-vivo+'] -> ['Brutamontes+']

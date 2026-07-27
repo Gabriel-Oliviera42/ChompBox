@@ -1,0 +1,1115 @@
+SEÇÃO 1: CORREÇÕES AUTOMÁTICAS (Sucesso):
+[Monstro: "Factol Skall"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Heralds of Dust Exorcist"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Fiendish Icon"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Harvester Devil"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Chaos Quadrapod"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Deep Crow"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Oak Truestrike"] - Alinhamento corrigido de 'Neutro ou Bom' para 'Neutro e Bom'.
+[Monstro: "Omin Dran"] - Alinhamento corrigido de 'Leal ou Neutro' para 'Leal e Neutro'.
+[Monstro: "Pendragon Beestinger"] - Alinhamento corrigido de 'Neutro ou Mau' para 'Neutro e Mau'.
+[Monstro: "Phoenix Anvil"] - Alinhamento corrigido de 'Leal ou Neutro' para 'Leal e Neutro'.
+[Monstro: "Portentia Dran"] - Alinhamento corrigido de 'Leal ou Mau' para 'Leal e Mau'.
+[Monstro: "Exul"] - Alinhamento corrigido de 'Neutro e Eficiente' para 'Neutro'.
+[Monstro: "Malivar"] - Alinhamento corrigido de 'Caótico e Eficiente' para 'Caótico e Neutro'.
+[Monstro: "Greater Shadow Horror"] - Alinhamento corrigido de 'Neutro e Eficiente' para 'Neutro'.
+[Monstro: "Morwena Veilmist"] - Alinhamento corrigido de 'Neutro e Eficiente' para 'Neutro'.
+[Monstro: "Tyreus, Illusionist"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dankwood Hag"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dum-Dum Goblin"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Hill Giant, Blorbo"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Adult Lunar Dragon"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ancient Lunar Dragon"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Astral Elf Aristocrat"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Cosmic Horror"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Esthetic"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Eye Monger"] - Alinhamento corrigido de 'Leal e Maléfico' para 'Leal e Mau'.
+[Monstro: "Feyr"] - Alinhamento corrigido de 'Caótico e Maléfico' para 'Caótico e Mau'.
+[Monstro: "Gaj"] - Alinhamento corrigido de 'Neutro e Maléfico' para 'Neutro e Mau'.
+[Monstro: "Lunar Dragon Wyrmling"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Murder Comet"] - Alinhamento corrigido de 'Neutro e Elemental' para 'Neutro'.
+[Monstro: "Neogi Hatchling Swarm"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Neogi Pirate"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Plasmoid Boss"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Plasmoid Explorer"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Plasmoid Warrior"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Space Clown"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Void Scavver"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Abyssal Chicken"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Crokek'toeck"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Death's Head of Bhaal"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Duke Thalamra Vanthampur"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Elliach"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Kostchtchie"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Krull"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Mahadi the Rakshasa"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Reaper of Bhaal"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Barrowghast"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Cinder Hulk"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Cloud Giant of Evil Air"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Cradle of the Fire Scion"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Cradle of the Frost Scion"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Cradle of the Hill Scion"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Death Giant Reaper"] - Alinhamento corrigido de 'Maligno' para 'Neutro e Mau'.
+[Monstro: "Death Giant Shrouded One"] - Alinhamento corrigido de 'Maligno' para 'Neutro e Mau'.
+[Monstro: "Echo of Demogorgon"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ettin Ceremorph"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Fomorian Deep Crawler"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Fomorian Noble"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Fomorian Warlock of the Dark"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Frost Giant Ice Shaper"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Giant Child"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Grinning Cat"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Lightning Hulk"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Maw of Yeenoghu"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Mud Hulk"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Rime Hulk"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Scion of Grolantor"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Stone Giant of Evil Earth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Storm Herald"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Tempest Spirit"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Troll Amalgam"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Troll Mutate"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ambitious Assassin"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Aurnozci"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Enchanting Infiltrator"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Gremorly's Ghost"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Grim Champion of Bloodshed"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Malaxxix"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Minotaur Infiltrator"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Otherworldly Corrupter"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Arrant Quill"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Bak Mei"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Anacreda"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Asmodeus"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Avatar of Baalzebul"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Demon Ichor"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Sarevok"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shredwing"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Slayer"] - Alinhamento corrigido de 'Alinhamento do hospedeiro' para 'Variável'.
+[Monstro: "Styx Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Arrigal"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Baba Lysaga"] - Alinhamento corrigido de 'Caótica e Maligna' para 'Caótico e Mau'.
+[Monstro: "Baron Vargas Vallakovich"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Barovian Witch"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Clovin Belview"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Lief Lipsiege"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Luvash"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Mishka Belview"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Mongrelfolk"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Patrina Velikovna"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Phantom Warrior"] - Alinhamento corrigido de 'Neutro Maligno' para 'Neutro e Mau'.
+[Monstro: "Rahadin"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Sangzor"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Stanimir"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Stella Wachter"] - Alinhamento corrigido de 'Caótico Bom' para 'Caótico e Bom'.
+[Monstro: "Tree Blight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Victor Vallakovich"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Vilnius"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Aboleth Spawn"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Ashann"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Ayo Jabe (Tier 1)"] - Alinhamento corrigido de 'Caótico Bom' para 'Caótico e Bom'.
+[Monstro: "Ayo Jabe (Tier 2)"] - Alinhamento corrigido de 'Caótico Bom' para 'Caótico e Bom'.
+[Monstro: "Ayo Jabe (Tier 3)"] - Alinhamento corrigido de 'Caótico Bom' para 'Caótico e Bom'.
+[Monstro: "Corrupted Giant Shark"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Dancing Flame"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Death Embrace"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Galeokaerda"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Irvan Wastewalker (Tier 2)"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Irvan Wastewalker (Tier 3)"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "James Cryon"] - Alinhamento corrigido de 'Leal Neutro' para 'Leal e Neutro'.
+[Monstro: "Jamil A'alithiya"] - Alinhamento corrigido de 'Caótico Bom' para 'Caótico e Bom'.
+[Monstro: "Koris"] - Alinhamento corrigido de 'Leal Neutro' para 'Leal e Neutro'.
+[Monstro: "Laurin Ophidas"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Occult Extollant"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Occult Initiate"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Scholarly Agent"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Scholarly Excavator"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Rock Gnome Recluse"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Avatar of Death"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Larva"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kobold Tinkerer"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Merrow Extortionist"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Anhkolox"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Belephaion"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Captain Hask"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Fewmaster Gholcag"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Greater Death Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Jeyev Veldrews"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kalaman Soldier"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Kansaldi Fire-Eyes"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Kapak Draconian"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Karavarix"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Lesser Death Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Lohezet"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Boromar Smuggler"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Boromar Underboss"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Daask Bruiser"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Daask Raider"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sentinel Marshal"] - Alinhamento corrigido de 'Leal Neutro' para 'Leal e Neutro'.
+[Monstro: "Tarkanan Marauder"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Tarkanan Ruffian"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Core Spawn Crawler"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Core Spawn Emissary"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Core Spawn Seer"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Core Spawn Worm"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Frost Giant Zombie"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Gloomstalker"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Hulil Lutan"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Husk Zombie"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kobold Underling"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Merrow Shallowpriest"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Sahuagin Warlock of Uk'otoa"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sea Fury"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Shadowghast"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Sken Zabriss"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Three Earrings"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Belashyrra"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Corrin Delmaco"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Rak Tulkhesh"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sul Khatesh"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Cultist of Bane"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Cultist of Bhaal"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Cultist of Myrkul"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dead Three Scion"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Deep Dragon Wyrmling"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Elite Warrior of Lolth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drow Mage of Lolth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drow of Lolth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drow Priestess of Lolth"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Karas Chembryl"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Manshoon"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Phaerimm Agent"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Phaerimm Hatchling"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Queen Forfallen"] - Alinhamento corrigido de 'Neutro e Eterno' para 'Neutro'.
+[Monstro: "Sammaster (Dracolich Form)"] - Alinhamento corrigido de 'Caótico e Eterno' para 'Caótico e Neutro'.
+[Monstro: "Sammaster (Lich Form)"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Spore of Moander"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Valindra Shadowmantle"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Werewyvern"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Young Deep Dragon"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Zhentilar Paladin of Bane"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Zhentilar Soldier"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Zlan"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Adult Deep Dragon"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ancient Crystal Dragon"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Ancient Deep Dragon"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Animated Breath"] - Alinhamento corrigido de 'Neutro e Elemental' para 'Neutro'.
+[Monstro: "Aspect of Tiamat"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Black Greatwyrm"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Blue Greatwyrm"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Deep Dragon Wyrmling"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Eyedrake"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Green Greatwyrm"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Hollow Dragon"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Red Greatwyrm"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Dragão Topázio Jovem"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Anarquista"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Arconte do Triunvirato"] - Alinhamento corrigido de 'Leal Neutro' para 'Leal e Neutro'.
+[Monstro: "Fênix Arclight"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Bloodfray Giant"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Cackler"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Devkarin Lich"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Flux Blastseeker"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Fluxcharger"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Flying Horror"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Galvanic Blastseeker"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Galvanice Weird"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Gloamwing"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Golgari Shaman"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Hybrid Brute"] - Alinhamento corrigido de 'Neutro/Bom' para 'Neutro e Bom'.
+[Monstro: "Hybrid Flier"] - Alinhamento corrigido de 'Neutro/Bom' para 'Neutro e Bom'.
+[Monstro: "Hybrid Poisoner"] - Alinhamento corrigido de 'Neutro/Bom' para 'Neutro e Bom'.
+[Monstro: "Hybrid Shocker"] - Alinhamento corrigido de 'Neutro/Bom' para 'Neutro e Bom'.
+[Monstro: "Hybrid Spy"] - Alinhamento corrigido de 'Neutro/Bom' para 'Neutro e Bom'.
+[Monstro: "Jarad Vod Savo"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kraul Death Priest"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kraul Warrior"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nightveil Specter"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Obzedat Ghost"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Orzhov Giant"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Rakdos"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Rakdos Lampooner"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Rakdos Performer, Blade Juggler"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Rakdos Performer, Fire Eater"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Rakdos Performer, High-Wire Acrobat"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Shadow Horror"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sire of Insanity"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Skittering Horror"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Bullywug Croaker"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Bullywug Royal"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Captain Xendros"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drowned Ascetic"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drowned Assassin"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drowned Blade"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drowned Master"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Harpy Matriarch"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Juvenile Kraken"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Maw of Sekolah"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Merfolk Scout"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Doric"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Edgin Darvis"] - Alinhamento corrigido de 'Caótico Bom' para 'Caótico e Bom'.
+[Monstro: "Forge Fitzwilliam"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sofina"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kuo-toa Marauder"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Narthus"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Pral"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Blagothkus"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Captain Othelstan"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Dragonclaw"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Dragonwing"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Dralmorrer Borngray"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Four-Armed Troll"] - Alinhamento corrigido de '?' para 'Sem Alinhamento'.
+[Monstro: "Golden Stag"] - Alinhamento corrigido de '?' para 'Sem Alinhamento'.
+[Monstro: "Trepsin"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Auril (First Form)"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Auril (Second Form)"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Auril (Third Form)"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Awakened White Moose"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Bjornhild Solvigsdottir"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Coldlight Walker"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Gnome Ceremorph"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Goliath Warrior"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Grandolpha Muzgardt"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Ice Troll"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Icewind Kobold"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Icewind Kobold Zombie"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kobold Vampire Spawn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Living Blade of Disaster"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Lonelywood Banshee"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nass Lantomir's Ghost"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Prisoner 237"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Sephek Kaltro"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Andras"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Stolos"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Thessalar"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Thessalkraken"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Aurumvorax"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Soul Shaker"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Tlacatecolo"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Whistler"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ashen Animated Armor"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Fragment of Krokulmar"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Prisoner 13"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Tixie Tockworth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Zorhanna's Simulacrum"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Goblin Gang Member"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Krenko"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Noggle Ransacker"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Noggle Wild Mage"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Shadowmoor Giant"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Brain in a Jar"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Nezznar the Black Spider"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Redbrand Ruffian"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Hastain"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Prince Xeleth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Cryonax"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dagryn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Darien"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Farastu Stalker"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sarevok"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shator Warden"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Skeleton Lord"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Skeleton Warrior"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Ssendam, Lord of Madness"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Tasloi"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Tasloi Sniper"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Viconia DeVir"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Wolfwere"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Wolfwere Alpha"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Xzar the Chaos Clone"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Asteroid Spider"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nightmare Beast"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Puppeteer Parasite"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dream Eater"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ember"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Blaze"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Creeper"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ender Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Faerie Pest"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "High Fae Impostor"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "High Fae Kindguard"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "High Fae Mage"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "High Fae Noble"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Knight of Eldraine"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Sweettooth Horror"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Witchkite"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Dire Corby"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Eye of Fear and Flame"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Fog Giant"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Jermlaine"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Norker War Leader"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Screaming Devilkin"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Xill"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Dankwood Duergar"] - Alinhamento corrigido de 'Leal e Rabugento' para 'Leal e Mau'.
+[Monstro: "Ancient Black Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ancient Blue Dragon"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Arcanaloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Assassin"] - Alinhamento corrigido de 'Leal, Neutro, Caótico, Neutro e Maligno, Maligno' para 'Leal e Mau'.
+[Monstro: "Balor"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Bandit"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Bandit Captain"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Banshee"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Behir"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Beholder"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Beholder Zombie"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Black Dragon Wyrmling"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Blue Dragon Wyrmling"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Blue Slaad"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Bullywug"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Cambion"] - Alinhamento corrigido de 'Leal e Neutro, Caótico e Maligno' para 'Variável'.
+[Monstro: "Centauro"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Chimera"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Chuul"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Cloud Giant"] - Alinhamento corrigido de 'Neutro ou Bom' para 'Neutro e Bom'.
+[Monstro: "Mão Rastejante"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Death Slaad"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Death Tyrant"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Demilich"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dretch"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drider"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drow"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Elite Warrior"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Mage"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Priestess of Lolth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Druid"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Dust Mephit"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ettercap"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ettin"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Fomorian"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Frost Giant"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Gargoyle"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ghast"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Giant Eagle"] - Alinhamento corrigido de 'Neutro/Bom' para 'Neutro e Bom'.
+[Monstro: "Giant Vulture"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Glabrezu"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Gnoll"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Gnoll Fang of Yeenoghu"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Gnoll Pack Lord"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Goblin"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Goblin Boss"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Goristro"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Green Dragon Wyrmling"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Green Hag"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Green Slaad"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Grell"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Grimlock"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Harpy"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Hell Hound"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Hezrou"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Hill Giant"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Hobgoblin"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Hobgoblin Captain"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Incubus"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Intellect Devourer"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Jackalwere"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Kobold"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Lizard King"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Lizard Queen"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Mage"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Magma Mephit"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Manes"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Manticore"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Marilith"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Medusa"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Nalfeshnee"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Needle Blight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Night Hag"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nightmare"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nothic"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nycaloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ogre"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Peryton"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Poltergeist"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Quadrone"] - Alinhamento corrigido de 'Leal Neutro' para 'Leal e Neutro'.
+[Monstro: "Quaggoth"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Quaggoth Thonot"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Quasit"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Rakshasa"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Red Dragon Wyrmling"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Sea Hag"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Shadow"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Shadow Demon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Slaad Tadpole"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Smoke Mephit"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Specter"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Steam Mephit"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Thri-kreen"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Tribal Warrior"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Troglodyte"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Troll"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Twig Blight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ultroloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Umber Hulk"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Vrock"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "White Dragon Wyrmling"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Wight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Will-o'-Wisp"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Winged Kobold"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Winter Wolf"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yeti"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Yochlol"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Young Black Dragon"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Young Blue Dragon"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Abjurer Wizard"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Alkilith"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Allip"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Amnizu"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Angry Sorrowsworn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Annis Hag"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Bheur Hag"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Black Abishai"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Blackguard"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Blue Abishai"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Bodak"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Boggle"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Boneclaw"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Bulezau"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Cadaver Collector"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Choker"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Choldrith"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Corpse Flower"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Darkling"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Darkling Elder"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Death Kiss"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Deathlock"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Deathlock Mastermind"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Derro"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Derro Savant"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Devourer"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Dhergoloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dire Troll"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Draegloth"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Drow Arachnomancer"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Drow Inquisitor"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Drow Matron Mother"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Dybbuk"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Elder Brain"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Elder Oblex"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Fraz-Urb'luu"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Frost Giant Everlasting One"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Gauth"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Gazer"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Geryon"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Giff"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Grung"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Grung Elite Warrior"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Grung Wildling"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Maurezhi"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Maw Demon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Meazel"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Meenlock"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Merregon"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Merrenoloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Moloch"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Molydeus"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Morkoth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Mouth of Grolantor"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Nabassu"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Nagpa"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Narzugon"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Ogre Battering Ram"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ogre Bolt Launcher"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ogre Chain Brute"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ogre Howdah"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Oinoloth"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Orcus"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Orthon"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Redcap"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Retriever"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Rot Troll"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Rutterkin"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Sea Spawn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shadar-kai Gloom Weaver"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shadar-kai Shadow Dancer"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Shadar-kai Soul Monger"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shadow Mastiff"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Slithering Tracker"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Spawn of Kyuss"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Spirit Troll"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Star Spawn Grue"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Star Spawn Hulk"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Star Spawn Larva Mage"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Star Spawn Mangler"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Star Spawn Seer"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Swashbuckler"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Ulitharid"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Vampiric Mist"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Vargouille"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Venom Troll"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Wastrilith"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "White Abishai"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Yeenoghu"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Yeth Hound"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yuan-ti Anathema"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yuan-ti Broodguard"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Zuggtmoy"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Baernaloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dabus"] - Alinhamento corrigido de 'Leal Neutro' para 'Leal e Neutro'.
+[Monstro: "Darkweaver"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Decaton Modron"] - Alinhamento corrigido de 'Leal Neutro' para 'Leal e Neutro'.
+[Monstro: "Doomguard Doom Lord"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Doomguard Rot Blade"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Eater of Knowledge"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Farastu Demodand"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Fated Shaker"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Fraternity of Order Law Bender"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Githzerai Futurist"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Githzerai Traveler"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Kelubar Demodand"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Planar Incarnate"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Razorvine Blight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shator Demodand"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shemeshka"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Vargouille Reflection"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Arasta"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ashen Rider"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Blood-Toll Harpy"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Broken King Antigonos"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Flitterstep Eidolon"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Ghostblade Eidolon"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Medusa"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Returned Kakomantis"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Returned Palamnite"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Returned Sentry"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Woe Strider"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Abyssal Wretch"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Adult Oblex"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Alkilith"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Allip"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Amnizu"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Armanite"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Autumn Eladrin"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Dhergoloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dire Troll"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drow Arachnomancer"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drow Favored Consort"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow House Captain"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Inquisitor"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Matron Mother"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Shadowblade"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Duergar Despot"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Duergar Hammerer"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Eidolon"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Hydroloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Juiblex"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Maurezhi"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Meazel"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Merregon"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Merrenoloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Moloch"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Molydeus"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Nabassu"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Nagpa"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Ogre Battering Ram"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ogre Bolt Launcher"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ogre Chain Brute"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ogre Howdah"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Oinoloth"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Orcus"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Orthon"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Red Abishai"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Retriever"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Rot Troll"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Rutterkin"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Sibriex"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Skulk"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Spring Eladrin"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Venom Troll"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Wastrilith"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "White Abishai"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Yagnoloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yeenoghu"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Zariel"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Zuggtmoy"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Phaerimm Elder"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Phaerimm Scout"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Slurmy"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Goon"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Clown"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Bridesmaid of Zuggtmoy"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Chamberlain of Zuggtmoy"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Drow Assassin"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Bandit"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Commoner"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Cultist"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Guard"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Noble"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Scout"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drow Spy"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Duergar Alchemist"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Grisha"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ixitxachitl"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ixitxachitl Cleric"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Lorthuun"] - Alinhamento corrigido de 'Desconhecido' para 'Sem Alinhamento'.
+[Monstro: "Mev Flintknapper"] - Alinhamento corrigido de 'Desconhecido' para 'Sem Alinhamento'.
+[Monstro: "Narrak"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Shedrak of the Eyes"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "The Pudding King"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Troglodyte Champion of Laogzed"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Vampiric Ixitxachitl"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Vampiric Ixitxachitl Cleric"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Xazax the Eyemonger"] - Alinhamento corrigido de 'Desconhecido' para 'Sem Alinhamento'.
+[Monstro: "Yestabrod"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Jelayne"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Aberrant Zealot"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Aberrant Zealot (Tentacled)"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Ash Zombie"] - Alinhamento corrigido de 'Neutro Maligno' para 'Neutro e Mau'.
+[Monstro: "Cloaker Mutate"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Fiendish Auger"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Flesh Meld"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Goblin Psi Brawler"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Goblin Psi Commander"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Grell Psychic"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Humanoid Mutate"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Intellect Snare"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nezznar the Spider"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Oculorb"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Oshundo the Alhoon"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Psionic Shambling Mound"] - Alinhamento corrigido de 'N/A' para 'Sem Alinhamento'.
+[Monstro: "Qunbraxel"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Redbrand Ruffian"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Refraction of Ilvaash"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Ruxithid the Chosen"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Rivibiddel"] - Alinhamento corrigido de 'Desconhecido' para 'Sem Alinhamento'.
+[Monstro: "Shalfi Lewin"] - Alinhamento corrigido de 'Desconhecido' para 'Sem Alinhamento'.
+[Monstro: "Manticore, Heart-Piercer"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Boneca Assustadora"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Senhor Demônio de Ashmouth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Geist"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Chupacabra"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dryad"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Drake (Large)"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Drake (Small)"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Emrakul"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Gnarlid"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Kraken"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Animated Object (Medium)"] - Alinhamento corrigido de 'Irracional' para 'Sem Alinhamento'.
+[Monstro: "Animated Object (Small)"] - Alinhamento corrigido de 'Irracional' para 'Sem Alinhamento'.
+[Monstro: "Animated Object (Tiny)"] - Alinhamento corrigido de 'Irracional' para 'Sem Alinhamento'.
+[Monstro: "Aerisi Kalinoth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Aquatic Ghoul"] - Alinhamento corrigido de 'Irracional' para 'Sem Alinhamento'.
+[Monstro: "Bastian Thermandar"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Black Earth Guard"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Black Earth Priest"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Eternal Flame Guardian"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Eternal Flame Priest"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Fathomer"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Feathergale Knight"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Flamewrath"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Gar Shatterkeel"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Ghald"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Grumink the Renegade"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Hellenrae"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Marlos Urnrayle"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Miraj Vizann"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ogrémoch"] - Alinhamento corrigido de 'Neutro e Elemental' para 'Neutro'.
+[Monstro: "Olhydra"] - Alinhamento corrigido de 'Neutro e Elemental' para 'Neutro'.
+[Monstro: "One-Eyed Shiver"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Oreioth"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Razerblast"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Renwick"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Rhundorth"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Sacred Stone Monk"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Shoalar Quanderil"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Skyweaver"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Stonemelder"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Thurl Merosska"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Vanifer"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Wiggan Nettlebee"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Windharrow"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yan-C-Bin"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Cipolla"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Derro Apprentice"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Derro Raider"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Drelnza"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Gibberling"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Memory Web"] - Alinhamento corrigido de 'Neutro e Neutro' para 'Neutro'.
+[Monstro: "Sion"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Swarm of Gibberlings"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Iskander"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Naergoth Bladelord"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Neronvain"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Severin"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Tiamat"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Dirt-Under-Nails"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Daemogoth"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Daemogoth Titan"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Cressaro"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Great Chief Halric Bonesnapper"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Khaspere Drylund"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Klauth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Maegera the Dawn Titan"] - Alinhamento corrigido de 'Caótico e Elemental' para 'Caótico e Neutro'.
+[Monstro: "Mirran"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Noori"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Nym"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Orlekto"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Purple Wormling"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Rool"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sharda"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sheep"] - Alinhamento corrigido de '' para 'Sem Alinhamento'.
+[Monstro: "The Weevil"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Tholtz Daggerdark"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Uthgardt Barbarian Leader"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Uthgardt Shaman"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Estátua de Talos"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Tooth-N-Claw"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Topi"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Calcryx"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Centaur Mummy"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Chief Nosnra"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Four-Armed Gargoyle"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Irisoth"] - Alinhamento corrigido de 'N/A' para 'Sem Alinhamento'.
+[Monstro: "Jot"] - Alinhamento corrigido de 'N/A' para 'Sem Alinhamento'.
+[Monstro: "Kelpie"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Malformed Kraken"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Nahual"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Reduced-Threat Aboleth"] - Alinhamento corrigido de 'Neutro Maligno' para 'Neutro e Mau'.
+[Monstro: "Reduced-Threat Ettercap"] - Alinhamento corrigido de 'Neutro Maligno' para 'Neutro e Mau'.
+[Monstro: "Reduced-Threat Otyugh"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Reduced-Threat Peryton"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Sir Braford"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Snarla"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Snurrevin"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Stone Dragon Statue"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Tarul Var"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "White Maw"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Young Fire Giant"] - Alinhamento corrigido de 'Caótico Maligno' para 'Caótico e Mau'.
+[Monstro: "Artus Cimber"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Asharra"] - Alinhamento corrigido de 'Leal Neutro' para 'Leal e Neutro'.
+[Monstro: "Elok Jaharwon"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Flask of Wine"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Giant Four-Armed Gargoyle"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Girallon Zombie"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ifan Talro'a"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kwayothé"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Laskilar"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Su-monster"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Valindra Shadowmantle"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Withers"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Xandala"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Zebra"] - Alinhamento corrigido de '' para 'Sem Alinhamento'.
+[Monstro: "Gertrube"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Black Rose Bearer"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Blade Lieutenant"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Blade Scout"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Bone Roc"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Borthak"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Camlash"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Citadel Spider"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "False Lich"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Glaive"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Hazvongel"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Jerot Galgin"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kakkuu Spyder-Fiend"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Kas the Betrayer"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Mirror Shade"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Miska the Wolf-Spider"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Phisarazu Spyder-Fiend"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Quavilithku Spyder-Fiend"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Raklupis Spyder-Fiend"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Relentless Impaler"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Spiderdragon"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Tasha the Witch"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Warforged Warrior"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Windfall"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Abjurer"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Babau"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Banderhobb"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Barghest"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Bheur Hag"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Black Guard Drake"] - Alinhamento corrigido de 'Neutro e Indefinido' para 'Caótico e Neutro'.
+[Monstro: "Blue Guard Drake"] - Alinhamento corrigido de 'Neutro e Indefinido' para 'Caótico e Neutro'.
+[Monstro: "Bodak"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Boggle"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Darkling"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Darkling Elder"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Death Kiss"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Deep Scion"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Devourer"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Flind"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Frost Giant Everlasting One"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Gauth"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Gazer"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Giant Strider"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Gnoll Flesh Gnawer"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Gnoll Hunter"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Gnoll Witherling"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Grung"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Grung Elite Warrior"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Grung Wildling"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Kraken Priest"] - Alinhamento corrigido de 'Leal, Neutro, Caótico, Maligno' para 'Variável'.
+[Monstro: "Leucrotta"] - Alinhamento corrigido de 'Caótico, Maligno' para 'Caótico e Mau'.
+[Monstro: "Maw Demon"] - Alinhamento corrigido de 'Caótico, Maligno' para 'Caótico e Mau'.
+[Monstro: "Meenlock"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Mind Flayer Psion"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Mindwitness"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Morkoth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Mouth of Grolantor"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Nilbog"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Orc Blade of Ilneval"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Orc Claw of Luthic"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Orc Hand of Yurtrus"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Orc Nurtured One of Yurtrus"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Orc Red Fang of Shargaas"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Quickling"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Redcap"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Sea Spawn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shadow Mastiff"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shoosuva"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Slithering Tracker"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Spawn of Kyuss"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Swarm of Cranium Rats"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Swashbuckler"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Tanarukk"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Vargouille"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Wood Woad"] - Alinhamento corrigido de 'Neutro e Leal' para 'Leal e Neutro'.
+[Monstro: "Xvart"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Xvart Speaker"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Xvart Warlock of Raxivort"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Yeth Hound"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yuan-ti Nightmare Speaker"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yuan-ti Pit Master"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Relentless Juggernaut"] - Alinhamento corrigido de 'Maligno' para 'Neutro e Mau'.
+[Monstro: "Bavlorna Blightstraw"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Endelyn Moongrave"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Envy"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Giant Swan"] - Alinhamento corrigido de 'Neutro/Bom' para 'Neutro e Bom'.
+[Monstro: "Glass Pegasus"] - Alinhamento corrigido de 'Caótico/Bom' para 'Caótico e Bom'.
+[Monstro: "Harengon Brigand"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Jabberwock"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Kelek"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Living Doll"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Skabatha Nightshade"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Skylla"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Warduke"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Zarak"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Zargash"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Ahmaergo"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Ammalia Cassalanter"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Bonnie"] - Alinhamento corrigido de '' para 'Sem Alinhamento'.
+[Monstro: "Diatryma"] - Alinhamento corrigido de '' para 'Sem Alinhamento'.
+[Monstro: "Drow Gunslinger"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Emmek Frewn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Grum'shar"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Losser Mirklav"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Obliteros"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Orond Gralhund"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ott Steeltoes"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Animated Staff"] - Alinhamento corrigido de 'Neutro e Eterno' para 'Neutro'.
+[Monstro: "Berlain Shadowdusk"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Bore Worm"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Cassiok Shadowdusk"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Copper Stormforge"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Deformed Duergar"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drivvin Freth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Five-Armed Troll"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Halaster Blackcloak"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Halaster Horror"] - Alinhamento corrigido de 'Desconhecido' para 'Sem Alinhamento'.
+[Monstro: "Horned Sister"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Junior Drow Priestess of Lolth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kavil Mereshanter"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Marta Moonshadow"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Muiral"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Mutated Drow"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nester"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Play-by-Play Generator"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Shunn Shurreth"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Stalagma Steelshadow"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Sundeth"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Thwad Underbrew"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Torbit"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Umbraxakar"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Wyllow"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Xarann A'Daragon"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Cultist of Demogorgon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Demobat"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Demodog"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Demogorgon Spawn"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Dretch"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Aberrant Cultist"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Aboleth"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Adult White Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ancient Black Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ancient Blue Dragon"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Dragão Ancião Vermelho"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Dragão Ancião Branco"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Arcanaloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Arch-hag"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Balor"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Banshee"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Behir"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Beholder"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Beholder Zombie"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dragão Negro Wyrmling"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Blob de Aniquilação"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Bone Naga"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Bugbear Stalker"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Bugbear Warrior"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Chuul"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Crawling Claw"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Cyclops Oracle"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Cyclops Sentry"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Death Cultist"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Death Dog"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Death Knight"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Death Knight Aspirant"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Death Slaad"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Death Tyrant"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Demilich"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Elemental Cultist"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Fiend Cultist"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Fire Giant"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Flameskull"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Flaming Skeleton"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Fomorian"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Frost Giant"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Gargoyle"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ghast"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ghast Gravecaller"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ghoul"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Urubu Gigante"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Gibbering Mouther"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Glabrezu"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Goblin Boss"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Goblin Hexer"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Goblin Minion"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Goblin Warrior"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Goristro"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Gulthias Blight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Harpy"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Juvenile Shadow Dragon"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Kraken"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Kuo-toa"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kuo-toa Archpriest"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kuo-toa Monitor"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Kuo-toa Whip"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Lacedon Ghoul"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Lamia"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Larva"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Lemure"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Lich"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Magmin"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Manes"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Manes Vaporspawn"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Manticore"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Marilith"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Mud Mephit"] - Alinhamento corrigido de 'Neutro e Elemental' para 'Neutro'.
+[Monstro: "Nalfeshnee"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Needle Blight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Night Hag"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nightmare"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nothic"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Nycaloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ogre"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Ogre Zombie"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Ogrillon Ogre"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Oni"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Peryton"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Red Slaad"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Roper"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Salamander Inferno Master"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Scarecrow"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Shadow Demon"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Shadow Dragon"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Esqueleto"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Mephit de Fumaça"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Spined Devil"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Spirit Naga"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Succubus"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Swarm of Crawling Claws"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Swarm of Dretches"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Swarm of Larvae"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Swarm of Lemures"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Tree Blight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Troglodyte"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Troll"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Troll Limb"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Twig Blight"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Ultroloth"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Umber Hulk"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Vine Blight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Violet Fungus Necrohulk"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Vrock"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Warhorse Skeleton"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Dragão Branco Wyrmling"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Wight"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Will-o'-Wisp"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Lobo do Inverno"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yeti"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Yochlol"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Young Black Dragon"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Young Blue Dragon"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Boi Gigante"] - Alinhamento corrigido de 'Neutro Caótico' para 'Neutro e Mau'.
+[Monstro: "Carneiro Gigante"] - Alinhamento corrigido de 'Neutro Caótico' para 'Neutro e Mau'.
+[Monstro: "Falcon the Hunter"] - Alinhamento corrigido de 'Neutro/Bom' para 'Neutro e Bom'.
+[Monstro: "Vulkoori Venom Priest"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Aeorian Absorber"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Arclight Phoenix"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Cosmotronic Blastseeker"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Counterflux Blastseeker"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Mind Mage"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Soldier"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Thought Spy"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Sahuagin High Priestess"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Sahuagin Wave Shaper"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Sanbalet"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Telepathic Pentacle"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Lorwyn Giant"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Ervan Soulfallen"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Achaierai"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Aribeth de Tylmarande"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Dankwood Grung"] - Alinhamento corrigido de 'Leal e Rabugento' para 'Leal e Mau'.
+[Monstro: "King Robbit the Slimy"] - Alinhamento corrigido de 'Leal e Rabugento' para 'Leal e Mau'.
+[Monstro: "Sludge Hag"] - Alinhamento corrigido de 'Neutro e Pegajoso' para 'Neutro e Mau'.
+[Monstro: "Spiderfrog"] - Alinhamento corrigido de 'Caótico e Pegajoso' para 'Caótico e Mau'.
+[Monstro: "Yeti Tyke"] - Alinhamento corrigido de 'Caótico e Bobo' para 'Caótico e Bom'.
+[Monstro: "Mezzoloth"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Young Red Shadow Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Young White Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Yuan-ti Abomination"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Champion"] - Alinhamento corrigido de 'Neutro Bom' para 'Neutro e Bom'.
+[Monstro: "Lampad"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Leonin Iconoclast"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Setessan Hoplite"] - Alinhamento corrigido de 'Bom' para 'Neutro e Bom'.
+[Monstro: "Murgaxor"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Tau"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Thane Kayalithica"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Yakfolk Priest"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Yakfolk Warrior"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Sharwyn Hucrele"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Drufi"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Eblis"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Jobal"] - Alinhamento corrigido de 'Neutro e Evil' para 'Neutro e Mau'.
+[Monstro: "Awakened Giant Wasp"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Statue of Vergadain"] - Alinhamento corrigido de '-' para 'Sem Alinhamento'.
+[Monstro: "Ancient White Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Blob of Annihilation"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Dire Worg"] - Alinhamento corrigido de 'Neutro e Caótico' para 'Neutro e Mau'.
+[Monstro: "Young White Dragon"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Yuan-ti Abomination"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Yuan-ti Infiltrator"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Carraça Gigante"] - Alinhamento corrigido de 'Neutro Maligno' para 'Neutro e Mau'.
+[Monstro: "Wretched Sorrowsworn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Abhorrent Overlord"] - Alinhamento corrigido de 'Leal e Maligno' para 'Leal e Mau'.
+[Monstro: "Akroan Hoplite"] - Alinhamento corrigido de 'Leal' para 'Leal e Neutro'.
+[Monstro: "Tromokratis"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Chitine"] - Alinhamento corrigido de 'Caótico e Evil' para 'Caótico e Mau'.
+[Monstro: "Boi Gigante"] - Alinhamento corrigido de 'Neutro Caótico' para 'Neutro e Mau'.
+[Monstro: "Carneiro Gigante"] - Alinhamento corrigido de 'Neutro Caótico' para 'Neutro e Mau'.
+[Monstro: "Carrapato Gigante"] - Alinhamento corrigido de 'Neutro Caótico' para 'Neutro e Mau'.
+[Monstro: "Lonely Sorrowsworn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Lost Sorrowsworn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Shadow Mastiff Alpha"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+[Monstro: "Aphemia"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Hierophant of the Comet"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Hulgaz"] - Alinhamento corrigido de 'Leal e Evil' para 'Leal e Mau'.
+[Monstro: "Beast of Malar"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Dracohydra"] - Alinhamento corrigido de 'Caótico e Maligno' para 'Caótico e Mau'.
+[Monstro: "Draconian Dreadnought"] - Alinhamento corrigido de 'Caótico' para 'Caótico e Neutro'.
+[Monstro: "Draconian Foot Soldier"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Eo Ashmajiir"] - Alinhamento corrigido de 'Caótico Neutro' para 'Caótico e Neutro'.
+[Monstro: "Faldorn"] - Alinhamento corrigido de 'Neutro e Maligno' para 'Neutro e Mau'.
+
+SEÇÃO 2: REVISÃO MANUAL NECESSÁRIA:
+

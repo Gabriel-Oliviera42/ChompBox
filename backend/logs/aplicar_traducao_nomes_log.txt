@@ -1,0 +1,5 @@
+# Aplicação da tradução de nomes em monsters_bank.json
+
+Total de criaturas: 4405
+Nomes trocados: 1906
+Referências em relations trocadas: 800

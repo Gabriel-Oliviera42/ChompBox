@@ -1,0 +1,1138 @@
+# Normalização de hit_points
+
+## Casos especiais mantidos intactos (4)
+- Steel Defender: ['5 + cinco vezes seu nível de Artífice', '(d8s igual ao seu nível de Artífice)'] (mantido — regra narrativa própria, não normatizável)
+- Meeseeks: ['—', '(imune a dano)'] (mantido — regra narrativa própria, não normatizável)
+- Steel Defender: ['2 + seu modificador de Inteligência + cinco vezes seu nível de artificer'] (mantido — regra narrativa própria, não normatizável)
+- Mechanical Bird: ['1', 'Especial'] (mantido — regra narrativa própria, não normatizável)
+
+## HP recalculado a partir da fórmula de dado (904)
+- Saleeth the Couatl: hp '97' -> 90 | dado '(11d10 + 30)' -> '(11d10 + 30)'
+- Burney the Barber: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Chukka: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Clonk: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Dryad Spirit: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Elliach: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Feonor: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Harkina Hunt: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Hellwasp Grub: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lulu: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Mad Maggie: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Necrotic Centipede: hp '10' -> 7 | dado '(2d4 + 2)' -> '(2d4 + 2)'
+- Peacock: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Princeps Kovik: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Raggadragga: hp '120' -> 78 | dado '(12d8 + 24)' -> '(12d8 + 24)'
+- Skeletal Rats: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Sylvira Savikas: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Undead Tree: hp '50' -> 38 | dado '(7d10)' -> '(7d10)'
+- Advanced Detention Drone: hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Helmed Horror Detention Drone: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Dragon Tortoise: hp '50' -> 44 | dado '(8d10)' -> '(8d10)'
+- Hag of the Fetid Gaze: hp '20' -> 22 | dado '(5d8)' -> '(5d8)'
+- Jade Tigress: hp '71' -> 70 | dado '(11d8 + 21)' -> '(11d8 + 21)'
+- Kharbek: hp '1' -> 16 | dado '(3d8 + 3)' -> '(3d8 + 3)'
+- Mimic Chair: hp '30' -> 58 | dado '(9d8 + 18)' -> '(9d8 + 18)'
+- Naiad: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ogruhl: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wood Elf Wizard: hp '10' -> 11 | dado '(2d10)' -> '(2d10)'
+- Zikran: hp '144' -> 99 | dado '(18d8 + 18)' -> '(18d8 + 18)'
+- Demon Ichor: hp '120' -> 85 | dado '(10d10 + 30)' -> '(10d10 + 30)'
+- Frozen Golem: hp '50' -> 47 | dado '(5d10 + 20)' -> '(5d10 + 20)'
+- Icy Simulacrum: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kuo-toa Heretic: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Amber Golem: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Anastrasya Karelova: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Animated Halberd: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Arabelle: hp '2' -> 4 | dado '(1d8)' -> '(1d8)'
+- Armored Saber-Toothed Tiger: hp '84' -> 52 | dado '(7d10 + 14)' -> '(7d10 + 14)'
+- Arrigal: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Baron Vargas Vallakovich: hp '40' -> 37 | dado '(5d8 + 15)' -> '(5d8 + 15)'
+- Barovian Commoner: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Barovian Scout: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Beucephalus: hp '104' -> 68 | dado '(8d10 + 24)' -> '(8d10 + 24)'
+- Bluto Krogarov: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Bray Martikov: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Brom Martikov: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Cat Skeleton: hp '10' -> 6 | dado '(1d6 + 3)' -> '(1d6 + 3)'
+- Clovin Belview: hp '20' -> 16 | dado '(3d8 + 3)' -> '(3d8 + 3)'
+- Cyrus Belview: hp '20' -> 16 | dado '(3d8 + 3)' -> '(3d8 + 3)'
+- Danika Dorakova: hp '30' -> 27 | dado '(5d8 + 5)' -> '(5d8 + 5)'
+- Davian Martikov: hp '30' -> 27 | dado '(5d8 + 5)' -> '(5d8 + 5)'
+- Distended Corpse: hp '20' -> 19 | dado '(2d8 + 10)' -> '(2d8 + 10)'
+- Donavich: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Doru: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Emil Toranescu: hp '72' -> 58 | dado '(9d8 + 18)' -> '(9d8 + 18)'
+- Escher: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Exethanter: hp '99' -> 135 | dado '(18d8 + 54)' -> '(18d8 + 54)'
+- Gadof Blinsky: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Gertruda: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Helga Ruvak: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Henrik van der Voort: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Ireena Kolyana: hp '14' -> 9 | dado '(2d8)' -> '(2d8)'
+- Ismark Kolyanovich: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Kasimir Velikov: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kiril Stoyanovich: hp '90' -> 58 | dado '(9d8 + 18)' -> '(9d8 + 18)'
+- Knight of the Order: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lady Fiona Wachter: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lady Lydia Petrovna: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lief Lipsiege: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Ludmilla Vilisevic: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Luvash: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Mad Mary: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Majesto: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Marzena Belview: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Milivoj: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Mishka Belview: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Morgantha: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nikolai Wachter: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Otto Belview: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Parriwimple: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Patrina Velikovna: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sangzor: hp '33' -> 19 | dado '(3d10 + 3)' -> '(3d10 + 3)'
+- Savid: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sir Godfrey Gwilym: hp '60' -> 55 | dado '(10d10)' -> '(10d10)'
+- Snow Maiden: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Stanimir: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Stella Wachter: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Szoldar Szoldarovich: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- The Abbot: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- The Mad Mage of Mount Baratok: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Urwin Martikov: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Vasilka: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Victor Vallakovich: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Vilnius: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Vistana Assassin: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Vistana Bandit: hp '12' -> 11 | dado '(2d8 + 2)' -> '(2d8 + 2)'
+- Vistana Bandit Captain: hp '20' -> 17 | dado '(3d8 + 4)' -> '(3d8 + 4)'
+- Vistana Spy: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Vladimir Horngaard: hp '192' -> 136 | dado '(16d8 + 64)' -> '(16d8 + 64)'
+- Volenta Popofsky: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Walking Corpse: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Yevgeni Krushkin: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Zuleika Toranescu: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Zygfrek Belview: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Aradrine the Owl: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ashann: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Celeste: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Fiendish Orc: hp '50' -> 45 | dado '(10d8)' -> '(10d8)'
+- James Cryon: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Jamil A'alithiya: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Koris: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Marisa: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Meri: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Moonshark: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Perigee: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Prolix Yusaf: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Xot: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ebondeath: hp '225' -> 45 | dado '(10d8)' -> '(10d8)'
+- Myla: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Runara: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sinensa: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Bakaris the Younger: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Bakaris Uth Estide: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Clystran: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Cudgel Ironsmile: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Dalamar: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Darrett Highwater: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Demelin: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Dracophage Subject: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Durstan Rial: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Duskwalker: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Hulking Shadow: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ignia: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Incomplete Dragon Skeleton: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ishvern: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Jeyev Veldrews: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Karavarix: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Lorry Wanwillow: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Raven Uth Vogler: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Sarlamir: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Undead Soldier: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Virruza: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wyhan: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Damaged Flesh Golem: hp '5' -> 93 | dado '(11d8 + 44)' -> '(11d8 + 44)'
+- Oracs the Enduring: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Parson Pellinost: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Raegrin Mau: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sharkbody Abomination: hp '40' -> 36 | dado '(8d8)' -> '(8d8)'
+- Skr'a S'orsk: hp '40' -> 36 | dado '(8d8)' -> '(8d8)'
+- Swarm of Undead Snakes: hp '30' -> 27 | dado '(6d8)' -> '(6d8)'
+- Barnacle Bess: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Captain Xendros: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Fish: hp '1' -> 2 | dado '(1d4)' -> '(1d4)'
+- Master Refrum: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Merfolk Scout: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Othokent: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Ivlis: hp '49' -> 55 | dado '(10d8 + 10)' -> '(10d8 + 10)'
+- Raggnar Redtooth: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Sandesyl Morgia: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Battlehammer Dwarf: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Chimeric Baboon: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Chimeric Cat: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Chimeric Fox: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Chimeric Hare: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Chimeric Rat: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Chimeric Weasel: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Chwinga: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Dzaan's Simulacrum: hp '24' -> 49 | dado '(9d8 + 9)' -> '(9d8 + 9)'
+- F'yorl: hp '9' -> 71 | dado '(13d8 + 13)' -> '(13d8 + 13)'
+- Headless Iron Golem: hp '150' -> 105 | dado '(10d10 + 50)' -> '(10d10 + 50)'
+- Hengar Aesnvaard: hp '50' -> 47 | dado '(5d10 + 20)' -> '(5d10 + 20)'
+- Ice Piercer: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Mjenir: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Reghed Chieftain: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Reghed Great Warrior: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Reghed Shaman: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Reghed Warrior: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Reindeer: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Snowy Owlbear: hp '50' -> 52 | dado '(7d10 + 14)' -> '(7d10 + 14)'
+- Andras: hp '10' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Banrion: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Brain in Iron: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Dwarven Worker: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Enhanced Medusa: hp '60' -> 45 | dado '(10d8)' -> '(10d8)'
+- Skeletal Giant Owl: hp '70' -> 55 | dado '(10d10)' -> '(10d10)'
+- Skeletal Owlbear: hp '70' -> 55 | dado '(10d10)' -> '(10d10)'
+- Skeletal Polar Bear: hp '70' -> 55 | dado '(10d10)' -> '(10d10)'
+- Skeletal Two-Headed Owlbear: hp '70' -> 55 | dado '(10d10)' -> '(10d10)'
+- Tiefling Muralist: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Afsoun Ghorbani: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Amanisha Manivarshi: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ameyali: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ashen Heir Anarchist: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ashen Heir Assassin: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ashen Heir Mage: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ashen Heir Veteran: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Atash: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Atiba-Pa: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Aunt Dellie: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Awa: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Azra Nir: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Brother Broumane: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Dinosaur Skeleton: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Diva: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Diva Luma: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Djeneba: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Dragon Hunter: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Dukha Bhatiyali: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Farmer: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Gammon Xungoon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Jade Statue: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Jijibisha Manivarshi: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kala Mabarin: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kasem Aroon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kedjou Kamal: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kianna: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Koi Prawn: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kun Ahn-Jun: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kusa Xungoon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lady Dre: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Laleh Ghorbani: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lamai Tyenmo: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lu Zhong Yin: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lungtian: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Madam Kulp: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Myx Nargis Ruba: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Navid: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nene: hp '8' -> 4 | dado '(1d8)' -> '(1d8)'
+- Nightsea Chil-liren: hp '12' -> 6 | dado '(1d12)' -> '(1d12)'
+- Nimuel: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ollin: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Paloma: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Paolo Maykapal: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Prince Kirina: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Prince Simbon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Rooster: hp '1' -> 2 | dado '(1d4)' -> '(1d4)'
+- Samira Arah: hp '1' -> 2 | dado '(1d4)' -> '(1d4)'
+- Serapio: hp '1' -> 2 | dado '(1d4)' -> '(1d4)'
+- Sholeh: hp '1' -> 2 | dado '(1d4)' -> '(1d4)'
+- Tonalli: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Tungsten Ward: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Uzoma Baten: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Vi Aroon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wei Feng Ying: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- White Jade Emperor: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Xocopol: hp '10' -> 9 | dado '(2d6 + 2)' -> '(2d6 + 2)'
+- Yarana: hp '10' -> 9 | dado '(2d6 + 2)' -> '(2d6 + 2)'
+- Young-Gi: hp '10' -> 9 | dado '(2d6 + 2)' -> '(2d6 + 2)'
+- Zisatta: hp '10' -> 9 | dado '(2d6 + 2)' -> '(2d6 + 2)'
+- Animatronic Allosaurus: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Arlo Kettletoe (Levels 1-4): hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Arlo Kettletoe (Levels 5-8): hp '20' -> 11 | dado '(2d10)' -> '(2d10)'
+- Arlo Kettletoe (Levels 9-11): hp '30' -> 16 | dado '(3d10)' -> '(3d10)'
+- Ashen Animated Armor: hp '15' -> 9 | dado '(2d8)' -> '(2d8)'
+- Ashen Flying Sword: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ashen Knight: hp '35' -> 32 | dado '(5d8 + 10)' -> '(5d8 + 10)'
+- Ashen Veteran: hp '50' -> 48 | dado '(8d8 + 12)' -> '(8d8 + 12)'
+- Ashen Warhorse: hp '60' -> 56 | dado '(8d10 + 12)' -> '(8d10 + 12)'
+- Conservatory Student: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Crimson Helmed Horror: hp '50' -> 45 | dado '(7d8 + 14)' -> '(7d8 + 14)'
+- Dr. Cassee Dannell: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Eliphas Adulare: hp '30' -> 22 | dado '(5d8)' -> '(5d8)'
+- Enna Galakiir (Levels 1-4): hp '20' -> 13 | dado '(3d8)' -> '(3d8)'
+- Enna Galakiir (Levels 5-8): hp '35' -> 22 | dado '(5d8)' -> '(5d8)'
+- Enna Galakiir (Levels 9-11): hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Frody Dartwild: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Gregir Fendelsohn (Levels 1-4): hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Gregir Fendelsohn (Levels 5-8): hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Gregir Fendelsohn (Levels 9-11): hp '90' -> 95 | dado '(10d10 + 40)' -> '(10d10 + 40)'
+- Ignatius Inkblot: hp '50' -> 52 | dado '(8d8 + 16)' -> '(8d8 + 16)'
+- Jalynvyr Nir'Thinn: hp '70' -> 65 | dado '(10d8 + 20)' -> '(10d8 + 20)'
+- Jarazoun: hp '40' -> 45 | dado '(6d10 + 12)' -> '(6d10 + 12)'
+- Joster Mareet: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Juvenile Eldritch Horror: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Kavoda: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- King Jhaeros: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Meera Raheer: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Naevys Tharesso: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Nixylanna Vidorant: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Rilago: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Sabrina Kilgore (Levels 1-4): hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Sabrina Kilgore (Levels 5-8): hp '40' -> 32 | dado '(5d8 + 10)' -> '(5d8 + 10)'
+- Sabrina Kilgore (Levels 9-11): hp '80' -> 65 | dado '(10d8 + 20)' -> '(10d8 + 20)'
+- The Stranger: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Tiefling Acrobat: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Tixie's Shield Guardian: hp '50' -> 54 | dado '(8d10 + 10)' -> '(8d10 + 10)'
+- Torgja Stonecrusher (Levels 1-4): hp '30' -> 26 | dado '(4d8 + 8)' -> '(4d8 + 8)'
+- Torgja Stonecrusher (Levels 5-8): hp '50' -> 48 | dado '(8d8 + 12)' -> '(8d8 + 12)'
+- Torgja Stonecrusher: hp '70' -> 75 | dado '(10d10 + 20)' -> '(10d10 + 20)'
+- Tosh Starling (Levels 1-4): hp '30' -> 26 | dado '(4d8 + 8)' -> '(4d8 + 8)'
+- Tosh Starling (Levels 5-8): hp '50' -> 44 | dado '(8d8 + 8)' -> '(8d8 + 8)'
+- Tosh Starling (Levels 9-11): hp '70' -> 65 | dado '(10d8 + 20)' -> '(10d8 + 20)'
+- Zala Morphus: hp '40' -> 39 | dado '(6d8 + 12)' -> '(6d8 + 12)'
+- Zorhanna Adulare: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zorhanna's Simulacrum: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ctenmiir the Vampire: hp '50' -> 55 | dado '(10d8 + 10)' -> '(10d8 + 10)'
+- East Wind: hp '40' -> 36 | dado '(8d8)' -> '(8d8)'
+- Gearbox: hp '20' -> 18 | dado '(4d8)' -> '(4d8)'
+- West Wind: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Gundren Rockseeker: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nundro Rockseeker: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Venomfang: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Aarakocra Spelljammer: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Agony: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Big Momma: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Commodore Krux: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Elaina Sartell: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Fel Ardra: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Flapjack: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Grimzod Gargenhale: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Hastain: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Prince Xeleth: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Princess Xedalli: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Topolah: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Vocath: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Warwyck Blastimoff: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Fhenimore: hp '10' -> 4 | dado '(1d8 + 0)' -> '(1d8)'
+- Whymsee: hp '10' -> 4 | dado '(1d8 + 0)' -> '(1d8)'
+- Duergar: hp '26' -> 22 | dado '(4d8 + 4)' -> '(4d8 + 4)'
+- Vine Blight: hp '26' -> 22 | dado '(4d8 + 4)' -> '(4d8 + 4)'
+- Ulitharid: hp '127' -> 107 | dado '(17d10 + 14)' -> '(17d10 + 14)'
+- Mercykiller Bloodhound: hp '104' -> 120 | dado '(16d8 + 48)' -> '(16d8 + 48)'
+- Broken King Antigonos: hp '38' -> 76 | dado '(9d10 + 27)' -> '(9d10 + 27)'
+- Stone Cursed: hp '19' -> 17 | dado '(3d8 + 4)' -> '(3d8 + 4)'
+- Szikzith: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Emo: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Maude: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Aljanor Keenblade: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Amarith Coppervein: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Animated Drow Statue: hp '50' -> 47 | dado '(5d10 + 20)' -> '(5d10 + 20)'
+- Asha Vandree: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Blurg: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Buppido: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Cave Badger: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Drow Assassin: hp '40' -> 37 | dado '(5d8 + 15)' -> '(5d8 + 15)'
+- Drow Commoner: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Drow Noble: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Drow Scout: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Drow Spy: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Duergar Alchemist: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Duergar Darkhaft: hp '26' -> 22 | dado '(4d8 + 4)' -> '(4d8 + 4)'
+- Duergar Keeper of the Flame: hp '26' -> 22 | dado '(4d8 + 4)' -> '(4d8 + 4)'
+- Fiendish Giant Spider: hp '26' -> 22 | dado '(3d10 + 6)' -> '(3d10 + 6)'
+- Four-Armed Statue: hp '40' -> 27 | dado '(5d10)' -> '(5d10)'
+- Gash: hp '11' -> 22 | dado '(5d8)' -> '(5d8)'
+- Ghazrim DuLoc: hp '20' -> 19 | dado '(3d8 + 6)' -> '(3d8 + 6)'
+- Giant Rocktopus: hp '10' -> 11 | dado '(2d10)' -> '(2d10)'
+- Glabbagool: hp '10' -> 11 | dado '(2d10)' -> '(2d10)'
+- Glyphic Shroomlight: hp '10' -> 11 | dado '(2d10)' -> '(2d10)'
+- Grazilaxx: hp '10' -> 11 | dado '(2d10)' -> '(2d10)'
+- Hanne Hallen: hp '10' -> 11 | dado '(2d4 + 6)' -> '(2d4 + 6)'
+- Hook Horror Spore Servant: hp '75' -> 65 | dado '(10d10 + 10)' -> '(10d10 + 10)'
+- Ilvara Mizzrym: hp '10' -> 11 | dado '(2d4 + 6)' -> '(2d4 + 6)'
+- Jade Giant Spider: hp '250' -> 178 | dado '(17d10 + 85)' -> '(17d10 + 85)'
+- Jimjar: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Ougalop: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Peebles: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Prince Derendil: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Princess Ebonmire: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Regenerating Black Pudding: hp '70' -> 75 | dado '(10d10 + 20)' -> '(10d10 + 20)'
+- Ront: hp '50' -> 56 | dado '(8d10 + 12)' -> '(8d10 + 12)'
+- Rumpadump: hp '40' -> 45 | dado '(6d10 + 12)' -> '(6d10 + 12)'
+- Rystia Zav: hp '36' -> 33 | dado '(6d8 + 6)' -> '(6d8 + 6)'
+- Sarith Kzekarit: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Shedrak of the Eyes: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Shuushar the Awakened: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Skriss: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sladis Vadir: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sloopidoop: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sovereign Basidia: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Spider King: hp '44' -> 26 | dado '(4d10 + 4)' -> '(4d10 + 4)'
+- Spiderbait: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Stool: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Svirfneblin Wererat: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Themberchaud: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Topsy: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Turvy: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Two-Headed Troll: hp '84' -> 90 | dado '(12d10 + 24)' -> '(12d10 + 24)'
+- Veldyskar: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Zilchyn Q'Leptin: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Clockwork Behir: hp '70' -> 75 | dado '(10d10 + 20)' -> '(10d10 + 20)'
+- Devil Dog: hp '50' -> 52 | dado '(8d8 + 16)' -> '(8d8 + 16)'
+- Tentáculo Enorme: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Gildha Duhn: hp '80' -> 44 | dado '(8d10)' -> '(8d10)'
+- Grunka: hp '75' -> 38 | dado '(7d10)' -> '(7d10)'
+- Jelayne: hp '90' -> 49 | dado '(9d10)' -> '(9d10)'
+- Mechachimera: hp '120' -> 66 | dado '(12d10)' -> '(12d10)'
+- Onyx: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Replica Duodrone: hp '50' -> 27 | dado '(5d10)' -> '(5d10)'
+- Replica Monodrone: hp '40' -> 22 | dado '(4d10)' -> '(4d10)'
+- Replica Pentadrone: hp '60' -> 33 | dado '(6d10)' -> '(6d10)'
+- Replica Quadrone: hp '55' -> 27 | dado '(5d10)' -> '(5d10)'
+- Aberrant Zealot (Tentacled): hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ash Zombie: hp '20' -> 19 | dado '(3d8 + 6)' -> '(3d8 + 6)'
+- Chishinix: hp '40' -> 27 | dado '(5d10)' -> '(5d10)'
+- Chishinix' Head: hp '15' -> 13 | dado '(2d8 + 4)' -> '(2d8 + 4)'
+- Goblin Boss Archer: hp '30' -> 26 | dado '(4d6 + 12)' -> '(4d6 + 12)'
+- Grandlejaw: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Gundren Rockseeker: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Gwyn Oresong: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Hashutu: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Infected Townsperson: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Kellikilli: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Malinia: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Mind Flayer Nothic: hp '80' -> 78 | dado '(12d8 + 24)' -> '(12d8 + 24)'
+- Varakkta: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Voalsh: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Yanthdel Henlifel: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Zeond: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Adult Amonkhet Dragon: hp '100' -> 95 | dado '(10d10 + 40)' -> '(10d10 + 40)'
+- Ammit: hp '80' -> 75 | dado '(10d8 + 30)' -> '(10d8 + 30)'
+- Amonkhet Dragon Wyrmling: hp '50' -> 47 | dado '(5d10 + 20)' -> '(5d10 + 20)'
+- Amonkhet Hydra: hp '120' -> 126 | dado '(12d12 + 48)' -> '(12d12 + 48)'
+- Amonkhet Mummy Lord: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Amonkhet Sphinx: hp '120' -> 66 | dado '(12d10)' -> '(12d10)'
+- Ancient Amonkhet Dragon: hp '300' -> 130 | dado '(20d12)' -> '(20d12)'
+- Angel of Amonkhet: hp '150' -> 82 | dado '(15d10)' -> '(15d10)'
+- Anointed: hp '80' -> 44 | dado '(8d10)' -> '(8d10)'
+- Archfiend of Ifnir: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Cerodon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Eternal: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Giant River Serpent: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- River Serpent: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Sandwurm: hp '50' -> 44 | dado '(8d8 + 8)' -> '(8d8 + 8)'
+- Small Drake: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Soulstinger Demon: hp '30' -> 27 | dado '(5d8 + 5)' -> '(5d8 + 5)'
+- Young Amonkhet Dragon: hp '30' -> 27 | dado '(5d8 + 5)' -> '(5d8 + 5)'
+- Lyra: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Serra Angel: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Shalai: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Flight Alabaster Angel: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Flight Goldnight Angel: hp '85' -> 55 | dado '(10d10)' -> '(10d10)'
+- Flight of Moonsilver Angel: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Gisela: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Host of Herons Angel: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Keeper of the Feather: hp '30' -> 22 | dado '(5d8)' -> '(5d8)'
+- Necro-Alchemist: hp '20' -> 13 | dado '(3d8)' -> '(3d8)'
+- Sigarda: hp '40' -> 33 | dado '(6d10)' -> '(6d10)'
+- Skaab: hp '25' -> 18 | dado '(4d8)' -> '(4d8)'
+- Strefan Maurer: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zombie Cat: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zombie Rat: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zombie Snake: hp '20' -> 19 | dado '(3d8 + 6)' -> '(3d8 + 6)'
+- Angel: hp '40' -> 36 | dado '(8d8)' -> '(8d8)'
+- Construct (Animated Armor): hp '30' -> 27 | dado '(5d10)' -> '(5d10)'
+- Construct (Helmed Horror): hp '40' -> 44 | dado '(8d10)' -> '(8d10)'
+- Construct (Modron): hp '25' -> 22 | dado '(5d8)' -> '(5d8)'
+- Construct (Shield Guardian): hp '100' -> 95 | dado '(10d10 + 40)' -> '(10d10 + 40)'
+- Dragon: hp '200' -> 184 | dado '(16d12 + 80)' -> '(16d12 + 80)'
+- Lifecraft Elephant: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Sky Whale: hp '200' -> 110 | dado '(20d10)' -> '(20d10)'
+- Thopter (Bat): hp '50' -> 27 | dado '(5d10)' -> '(5d10)'
+- Thopter (Blood Hawk): hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Thopter (Eagle): hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Thopter (Hawk): hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Thopter (Owl): hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Thopter (Pseudodragon): hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Thopter (Raven): hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Thopter (Vulture): hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wurm: hp '15' -> 11 | dado '(2d10)' -> '(2d10)'
+- Aegisaur: hp '20' -> 16 | dado '(3d10)' -> '(3d10)'
+- Aerosaur (Large): hp '30' -> 22 | dado '(4d10)' -> '(4d10)'
+- Aerosaur: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Air Totem Elemental: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Altisaur: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Armasaur: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Awakened Shrub Totem Elemental: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Demon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Dryad: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Earth Totem Elemental: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Elder Dinosaur (Etali, Primal Storm): hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Elder Dinosaur (Ghalta, Primal Hunger): hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Elder Dinosaur (Nezahal, Primal Tide): hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Elder Dinosaur (Tetzimoc, Primal Death): hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Elder Dinosaur (Zacama, Primal Calamity): hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Elder Dinosaur (Zetalpa, Primal Dawn): hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Ferocidon: hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Fire Guardian: hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Griffin: hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Hadrosaur: hp '30' -> 26 | dado '(3d10 + 10)' -> '(3d10 + 10)'
+- Hammerskull: hp '25' -> 19 | dado '(3d8 + 6)' -> '(3d8 + 6)'
+- Harpy: hp '38' -> 32 | dado '(5d8 + 10)' -> '(5d8 + 10)'
+- Horned Frog: hp '20' -> 16 | dado '(2d10 + 5)' -> '(2d10 + 5)'
+- Macaw: hp '15' -> 12 | dado '(2d6 + 5)' -> '(2d6 + 5)'
+- Papagaio: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Piranha: hp '8' -> 6 | dado '(1d8 + 2)' -> '(1d8 + 2)'
+- Sailback: hp '15' -> 9 | dado '(2d8)' -> '(2d8)'
+- Totem Elemental do Manto Andante: hp '40' -> 27 | dado '(5d10)' -> '(5d10)'
+- Guardião de Pedra (Armadura Animada): hp '30' -> 22 | dado '(4d10)' -> '(4d10)'
+- Treant Totem Elemental: hp '30' -> 32 | dado '(5d10 + 5)' -> '(5d10 + 5)'
+- Trilobite: hp '10' -> 11 | dado '(3d6 + 1)' -> '(3d6 + 1)'
+- Trilobite (Giant): hp '30' -> 32 | dado '(5d10 + 5)' -> '(5d10 + 5)'
+- Tyrant: hp '50' -> 56 | dado '(8d10 + 12)' -> '(8d10 + 12)'
+- Water Totem Elemental: hp '30' -> 32 | dado '(5d10 + 5)' -> '(5d10 + 5)'
+- Angel: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Baloth: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Boulderfoot Giant: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Caustic Crawler: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Gomazoa: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Great Cat: hp '12' -> 7 | dado '(2d6)' -> '(2d6)'
+- Griffin (Type 1): hp '45' -> 33 | dado '(6d10)' -> '(6d10)'
+- Griffin (Type 2): hp '50' -> 38 | dado '(7d10)' -> '(7d10)'
+- Heartstabber Mosquito: hp '5' -> 2 | dado '(1d4)' -> '(1d4)'
+- Hellion: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Hurda: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Iona: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kozilek: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Linvala: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ogre Channeler: hp '15' -> 11 | dado '(2d10)' -> '(2d10)'
+- Oxen: hp '20' -> 16 | dado '(3d10)' -> '(3d10)'
+- Pestilence Demon: hp '30' -> 22 | dado '(4d10)' -> '(4d10)'
+- Shade: hp '25' -> 21 | dado '(3d10 + 5)' -> '(3d10 + 5)'
+- Shatterskull Giant: hp '100' -> 105 | dado '(10d12 + 40)' -> '(10d12 + 40)'
+- Sphinx (Type 1): hp '120' -> 114 | dado '(12d10 + 48)' -> '(12d10 + 48)'
+- Sphinx (Type 2): hp '130' -> 123 | dado '(13d10 + 52)' -> '(13d10 + 52)'
+- Spirit: hp '50' -> 52 | dado '(8d8 + 16)' -> '(8d8 + 16)'
+- Surrakar: hp '30' -> 26 | dado '(3d10 + 10)' -> '(3d10 + 10)'
+- Terastodon: hp '50' -> 42 | dado '(5d10 + 15)' -> '(5d10 + 15)'
+- Terra Stomper: hp '60' -> 53 | dado '(6d10 + 20)' -> '(6d10 + 20)'
+- Timbermaw: hp '40' -> 34 | dado '(4d10 + 12)' -> '(4d10 + 12)'
+- Trench Giant: hp '70' -> 63 | dado '(7d10 + 25)' -> '(7d10 + 25)'
+- Turntimber Giant: hp '100' -> 95 | dado '(10d12 + 30)' -> '(10d12 + 30)'
+- Ulamog: hp '500' -> 460 | dado '(40d12 + 200)' -> '(40d12 + 200)'
+- Vampire Null: hp '120' -> 127 | dado '(15d10 + 45)' -> '(15d10 + 45)'
+- Woodcrasher Baloth: hp '150' -> 142 | dado '(15d12 + 45)' -> '(15d12 + 45)'
+- Wurm: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zendikar Dragon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zendikar Golem: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Animated Object (Huge): hp '80' -> 55 | dado '(10d10)' -> '(10d10)'
+- Animated Object (Large): hp '50' -> 27 | dado '(5d10)' -> '(5d10)'
+- Animated Object (Medium): hp '40' -> 22 | dado '(5d8)' -> '(5d8)'
+- Animated Object (Small): hp '25' -> 13 | dado '(3d8)' -> '(3d8)'
+- Animated Object (Tiny): hp '20' -> 9 | dado '(2d8)' -> '(2d8)'
+- Aquatic Ghoul: hp '30' -> 18 | dado '(4d8)' -> '(4d8)'
+- Braelen Hatherhand: hp '2' -> 4 | dado '(1d8)' -> '(1d8)'
+- Bronzefume: hp '220' -> 341 | dado '(22d20 + 110)' -> '(22d20 + 110)'
+- Cavil Zaltobar: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Darathra Shendrel: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Deseyna Majarra: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Emberhorn Minotaur: hp '50' -> 52 | dado '(8d10 + 8)' -> '(8d10 + 8)'
+- Fennor: hp '10' -> 4 | dado '(1d8 + 0)' -> '(1d8)'
+- Gar Shatterkeel: hp '97' -> 112 | dado '(15d8 + 45)' -> '(15d8 + 45)'
+- Maegla Tarnlar: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Molten Magma Roper: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nurvureem, The Dark Lady: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Padraich: hp '10' -> 11 | dado '(2d8 + 2)' -> '(2d8 + 2)'
+- Razerblast: hp '112' -> 142 | dado '(15d8 + 75)' -> '(15d8 + 75)'
+- Stone Warrior: hp '102' -> 178 | dado '(17d10 + 85)' -> '(17d10 + 85)'
+- Thurl Merosska: hp '71' -> 70 | dado '(11d8 + 21)' -> '(11d8 + 21)'
+- Tornscale: hp '36' -> 22 | dado '(4d8 + 4)' -> '(4d8 + 4)'
+- Young Purple Worm: hp '184' -> 247 | dado '(15d20 + 90)' -> '(15d20 + 90)'
+- Zegdar: hp '117' -> 76 | dado '(9d10 + 27)' -> '(9d10 + 27)'
+- Grisdelfawr: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Iaseda: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Isabela Folcarae: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Juliana: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Orlando: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Piyarz: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Porro: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Queen Zanobis: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Shalfey: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Silverlily: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Spirit of Hunger: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Stargleam: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Vuuthramis: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Billy Beaver: hp '34' -> 59 | dado '(7d10 + 21)' -> '(7d10 + 21)'
+- Large Mimic: hp '75' -> 58 | dado '(9d8 + 18)' -> '(9d8 + 18)'
+- Lycanthropickle: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Tommy Two-Butts: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Aquatic Troll: hp '84' -> 90 | dado '(12d10 + 24)' -> '(12d10 + 24)'
+- Carnivorous Flower: hp '30' -> 27 | dado '(5d10)' -> '(5d10)'
+- Diderius: hp '70' -> 65 | dado '(10d8 + 20)' -> '(10d8 + 20)'
+- Galvan: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Half-Blue Dragon Gladiator: hp '80' -> 85 | dado '(10d10 + 30)' -> '(10d10 + 30)'
+- Half-Green Dragon Assassin: hp '70' -> 68 | dado '(8d10 + 24)' -> '(8d10 + 24)'
+- Half-Red Dragon Gladiator: hp '90' -> 85 | dado '(10d10 + 30)' -> '(10d10 + 30)'
+- Ice Troll: hp '84' -> 90 | dado '(12d10 + 24)' -> '(12d10 + 24)'
+- Iskander: hp '40' -> 37 | dado '(5d8 + 15)' -> '(5d8 + 15)'
+- Maccath the Crimson: hp '70' -> 65 | dado '(10d8 + 20)' -> '(10d8 + 20)'
+- Mend-nets: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Paper Whirlwind: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Red Wizard: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sled Dog: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Snake Horror: hp '20' -> 18 | dado '(4d8)' -> '(4d8)'
+- Varram: hp '50' -> 45 | dado '(10d8)' -> '(10d8)'
+- Adult Sapphire Dragon: hp '207' -> 177 | dado '(18d12 + 60)' -> '(18d12 + 60)'
+- Aarakocra Simulacrum: hp '6' -> 7 | dado '(3d4)' -> '(3d4)'
+- Alastrah: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Braxow: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Chief Guh: hp '160' -> 105 | dado '(10d12 + 40)' -> '(10d12 + 40)'
+- Chief Kartha-Kaya: hp '70' -> 60 | dado '(8d10 + 16)' -> '(8d10 + 16)'
+- Cinderhild: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Duke Zalto: hp '221' -> 162 | dado '(13d12 + 78)' -> '(13d12 + 78)'
+- Great Chief Halric Bonesnapper: hp '99' -> 67 | dado '(9d8 + 27)' -> '(9d8 + 27)'
+- Harshnag: hp '204' -> 138 | dado '(12d12 + 60)' -> '(12d12 + 60)'
+- Hellenhild: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Hydia Moonmusk: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ice Spider: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ice Spider Queen: hp '44' -> 26 | dado '(4d10 + 4)' -> '(4d10 + 4)'
+- Imperator Uthor: hp '272' -> 230 | dado '(20d12 + 100)' -> '(20d12 + 100)'
+- Isendraug: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Jarl Storvald: hp '189' -> 138 | dado '(12d12 + 60)' -> '(12d12 + 60)'
+- King Hekaton: hp '330' -> 230 | dado '(20d12 + 100)' -> '(20d12 + 100)'
+- Mirran: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Morak Ur'gray: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Narbeck Horn: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nimir: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Noori: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nym: hp '10' -> 9 | dado '(2d6 + 2)' -> '(2d6 + 2)'
+- Ogre Goblin Hucker: hp '10' -> 9 | dado '(2d6 + 2)' -> '(2d6 + 2)'
+- Orlekto: hp '10' -> 9 | dado '(2d6 + 2)' -> '(2d6 + 2)'
+- Orok: hp '10' -> 9 | dado '(2d6 + 2)' -> '(2d6 + 2)'
+- Princess Serissa: hp '200' -> 230 | dado '(20d12 + 100)' -> '(20d12 + 100)'
+- Rool: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sea Elf: hp '20' -> 13 | dado '(3d8)' -> '(3d8)'
+- Shaldoor: hp '40' -> 36 | dado '(8d8)' -> '(8d8)'
+- Sharda: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Shield Dwarf Guard: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Shield Dwarf Noble: hp '12' -> 13 | dado '(3d8)' -> '(3d8)'
+- The Weevil: hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Tholtz Daggerdark: hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Tug: hp '10' -> 5 | dado '(1d10 + 0)' -> '(1d10)'
+- Turlang: hp '200' -> 138 | dado '(12d12 + 60)' -> '(12d12 + 60)'
+- Uthgardt Barbarian Leader: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Vaal: hp '10' -> 11 | dado '(2d4 + 6)' -> '(2d4 + 6)'
+- Vaasha: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wiri Fleagol: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wood Elf: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Xolkin Alassandar: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Yak: hp '15' -> 11 | dado '(2d10)' -> '(2d10)'
+- Skull Flier: hp '24' -> 13 | dado '(3d8)' -> '(3d8)'
+- Dracolich Vermelho Adulto: hp '200' -> 184 | dado '(16d12 + 80)' -> '(16d12 + 80)'
+- Giant Slug: hp '66' -> 51 | dado '(6d10 + 18)' -> '(6d10 + 18)'
+- Two-Headed Plesiosaurus: hp '100' -> 68 | dado '(8d10 + 24)' -> '(8d10 + 24)'
+- Amphisbaena: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Ashdra: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Bandagh: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Bugbear Gardener: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Bugbear Lieutenant: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Chief Nosnra: hp '50' -> 52 | dado '(7d10 + 14)' -> '(7d10 + 14)'
+- Cloud Giant Noble: hp '200' -> 184 | dado '(16d12 + 80)' -> '(16d12 + 80)'
+- Curran Corvalin: hp '50' -> 52 | dado '(7d10 + 14)' -> '(7d10 + 14)'
+- Dragonpriest: hp '30' -> 84 | dado '(8d10 + 40)' -> '(8d10 + 40)'
+- Drow Commander: hp '110' -> 71 | dado '(11d8 + 22)' -> '(11d8 + 22)'
+- Durnn: hp '18' -> 11 | dado '(2d8 + 2)' -> '(2d8 + 2)'
+- Eira: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Elder Black Pudding: hp '130' -> 95 | dado '(10d12 + 30)' -> '(10d12 + 30)'
+- Elder Giant Lizard: hp '70' -> 68 | dado '(8d10 + 24)' -> '(8d10 + 24)'
+- Estia: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Fire Giant Royal Headsman: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Fire Giant Servant: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Flying Shield: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Four-Armed Gargoyle: hp '63' -> 52 | dado '(7d8 + 21)' -> '(7d8 + 21)'
+- Frost Giant Servant: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Gorvan Ironheart: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Great Ulfe: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Guthash: hp '16' -> 7 | dado '(2d6)' -> '(2d6)'
+- Hill Giant Sergeant: hp '115' -> 105 | dado '(10d12 + 40)' -> '(10d12 + 40)'
+- Hill Giant Servant: hp '80' -> 85 | dado '(10d10 + 30)' -> '(10d10 + 30)'
+- Hill Giant Subchief: hp '100' -> 95 | dado '(10d10 + 40)' -> '(10d10 + 40)'
+- Urso Polar Gigante: hp '65' -> 47 | dado '(5d12 + 15)' -> '(5d12 + 15)'
+- Kelson Darktreader: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kieren: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kobold Elite: hp '7' -> 5 | dado '(2d6 - 2)' -> '(2d6 - 2)'
+- Lacedon: hp '11' -> 9 | dado '(2d8)' -> '(2d8)'
+- Lahnis: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Lesser Mummy Lord: hp '136' -> 152 | dado '(16d12 + 48)' -> '(16d12 + 48)'
+- Orc Commoner: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Oussa: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Phaia: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Reduced-Threat Black Pudding: hp '70' -> 75 | dado '(10d10 + 20)' -> '(10d10 + 20)'
+- Reduced-Threat Carrion Crawler: hp '34' -> 32 | dado '(5d10 + 5)' -> '(5d10 + 5)'
+- Reduced-Threat Dragon Turtle: hp '200' -> 184 | dado '(16d12 + 80)' -> '(16d12 + 80)'
+- Reduced-Threat Glabrezu: hp '50' -> 47 | dado '(5d10 + 20)' -> '(5d10 + 20)'
+- Reduced-Threat Gray Ooze: hp '40' -> 36 | dado '(8d8)' -> '(8d8)'
+- Reduced-Threat Helmed Horror: hp '60' -> 55 | dado '(10d10)' -> '(10d10)'
+- Reduced-Threat Hezrou: hp '70' -> 85 | dado '(10d12 + 20)' -> '(10d12 + 20)'
+- Reduced-Threat Remorhaz: hp '85' -> 95 | dado '(10d12 + 30)' -> '(10d12 + 30)'
+- Snow Leopard: hp '20' -> 19 | dado '(3d8 + 6)' -> '(3d8 + 6)'
+- The Keeper: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Therzt: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Torlin Silvershield: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Werejaguar: hp '30' -> 26 | dado '(4d8 + 8)' -> '(4d8 + 8)'
+- Xilonen: hp '10' -> 11 | dado '(2d4 + 6)' -> '(2d4 + 6)'
+- Yeti Leader: hp '84' -> 90 | dado '(12d10 + 24)' -> '(12d10 + 24)'
+- Young Fire Giant: hp '112' -> 127 | dado '(15d12 + 30)' -> '(15d12 + 30)'
+- Young Frost Giant: hp '70' -> 66 | dado '(7d12 + 21)' -> '(7d12 + 21)'
+- Young Troglodyte: hp '30' -> 26 | dado '(4d8 + 8)' -> '(4d8 + 8)'
+- Azaka Stormfang: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Bosco Daggerhand: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ekene-Afa: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Eku: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Elok Jaharwon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Faroul: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Fenthaza: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kupalué: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kwayothé: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Laskilar: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nepartak: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Niles Breakbone: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ortimay Swift and Dark: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Orvex Ocrammas: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Qawasha: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- River Mist: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Salida: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sekelok: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Shago: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Skeleton Key: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Syndra Silvane: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Terracotta Warrior: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wakanga O'tamu: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Wild Dog: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Wine Weird: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Aza Dowling: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ebonclaw: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Eyestalk of Gzemnid: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Farrow: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Gertrube: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Giant Whirlwyrm: hp '100' -> 95 | dado '(10d10 + 40)' -> '(10d10 + 40)'
+- Josbert Plum: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kal the Crisp: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kopoha: hp '20' -> 11 | dado '(2d10)' -> '(2d10)'
+- Modron Planar Incarnate: hp '80' -> 74 | dado '(8d10 + 30)' -> '(8d10 + 30)'
+- Ophelia: hp '10' -> 11 | dado '(2d4 + 6)' -> '(2d4 + 6)'
+- Parvaz: hp '10' -> 11 | dado '(2d4 + 6)' -> '(2d4 + 6)'
+- R04M: hp '10' -> 11 | dado '(2d4 + 6)' -> '(2d4 + 6)'
+- Shariel: hp '10' -> 11 | dado '(2d4 + 6)' -> '(2d4 + 6)'
+- Vecna Impersonator: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Whirlwyrm: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- X01: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zaythir: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Citadel Spider: hp '310' -> 360 | dado '(20d20 + 150)' -> '(20d20 + 150)'
+- Crunch: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Eldon Keyward: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Grottenelle Stonecutter: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Inda Malayuri: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Indrina Lamsensettle: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Jerot Galgin: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kaylan Renaudon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ker-arach: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kevetta Dolindar: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Khai Kiroth: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Laysa Matulin: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Lysan: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Malaina van Talstiv: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Naxa: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Nyssa Otellion: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Orinix: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Rack: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Redbud: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Rerak: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Rezran "Snake Eyes" Agrodro: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Riffel: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sangora: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sarcelle Malinosh: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sarusanda Allester: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Shanzezim: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Teremini Nightsedge: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Umberto Noblin: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Uvashar: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Vaeve: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Valendar: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Master Thief: hp '83' -> 84 | dado '(13d8 + 26)' -> '(13d8 + 26)'
+- Hound of Ill Omen: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Detached Shadow: hp '10' -> 7 | dado '(2d6)' -> '(2d6)'
+- Will-o'-Wells: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Aurinax: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Avi: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Blinded Troll: hp '60' -> 55 | dado '(10d10)' -> '(10d10)'
+- Elzerina Cassalanter: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Embric: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Emmek Frewn: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Fala Lefaliir: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Falcon: hp '5' -> 3 | dado '(1d4 + 1)' -> '(1d4 + 1)'
+- Fel'rekt Lafeen: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Floon Blagmaar: hp '9' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Grinda Garloth: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Hester Barch: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Jenks: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Kaevja Cynavern: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Krebbyg Masq'il'yr: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Nar'l Xibrindas: hp '10' -> 5 | dado '(2d4 + 0)' -> '(2d4)'
+- Nat: hp '10' -> 5 | dado '(2d4 + 0)' -> '(2d4)'
+- Nihiloor: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Obaya Uday: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Orond Gralhund: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Osvaldo Cassalanter: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Renaer Neverember: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Saeth Cromley: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Samara Strongbones: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sergeant: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Urstul Floxin: hp '10' -> 4 | dado '(1d8)' -> '(1d8)'
+- Vincent Trench: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Willifort Crowelle: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Al'chaia: hp '140' -> 91 | dado '(14d8 + 28)' -> '(14d8 + 28)'
+- Animated Wand: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Arcturia: hp '60' -> 55 | dado '(10d10)' -> '(10d10)'
+- Ashtyrranthor: hp '40' -> 36 | dado '(8d8)' -> '(8d8)'
+- Alce Desperto: hp '20' -> 22 | dado '(3d10 + 6)' -> '(3d10 + 6)'
+- Vespa Gigante Desperta: hp '15' -> 13 | dado '(3d6 + 3)' -> '(3d6 + 3)'
+- Azal: hp '40' -> 44 | dado '(8d8 + 8)' -> '(8d8 + 8)'
+- Berlain Shadowdusk: hp '70' -> 71 | dado '(13d8 + 13)' -> '(13d8 + 13)'
+- Blacktongue Bullywug: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Captain N'ghathrod: hp '111' -> 71 | dado '(13d8 + 13)' -> '(13d8 + 13)'
+- Carrion Ogre: hp '50' -> 47 | dado '(5d10 + 20)' -> '(5d10 + 20)'
+- Crystal Helm Nothic: hp '20' -> 17 | dado '(2d8 + 8)' -> '(2d8 + 8)'
+- Deformed Duergar: hp '40' -> 22 | dado '(4d8 + 4)' -> '(4d8 + 4)'
+- Dezmyr Shadowdusk: hp '120' -> 114 | dado '(12d8 + 60)' -> '(12d8 + 60)'
+- Drivvin Freth: hp '80' -> 76 | dado '(8d8 + 40)' -> '(8d8 + 40)'
+- Emberosa: hp '221' -> 162 | dado '(13d12 + 78)' -> '(13d12 + 78)'
+- Fidelio: hp '80' -> 45 | dado '(10d8)' -> '(10d8)'
+- Flying Wand: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Giant Flying Spider: hp '38' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Glyster: hp '20' -> 19 | dado '(3d8 + 6)' -> '(3d8 + 6)'
+- Gorka Tharn: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Gorzil's Gang Troglodyte: hp '22' -> 19 | dado '(3d8 + 6)' -> '(3d8 + 6)'
+- Hrossk: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Intelligent Black Pudding: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Iron Spider: hp '80' -> 55 | dado '(10d10)' -> '(10d10)'
+- Junior Drow Priestess of Lolth: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Kavil Mereshanter: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Keresta Delvingstone: hp '45' -> 40 | dado '(9d8)' -> '(9d8)'
+- Kol'daan: hp '20' -> 13 | dado '(2d8 + 4)' -> '(2d8 + 4)'
+- Melissara Shadowdusk: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Metal Wasp: hp '24' -> 13 | dado '(3d8)' -> '(3d8)'
+- Mobar: hp '42' -> 24 | dado '(7d6)' -> '(7d6)'
+- Mutated Drow: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nerozar the Defeated: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Nester: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Play-by-Play Generator: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Shunn Shurreth: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Sing-Along: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Space Hamster: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Stalagma Steelshadow: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Estátua de Vergadain: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Stonecloak: hp '80' -> 44 | dado '(8d10)' -> '(8d10)'
+- Sundeth: hp '150' -> 82 | dado '(15d10)' -> '(15d10)'
+- Thwad Underbrew: hp '90' -> 49 | dado '(9d10)' -> '(9d10)'
+- Torbit: hp '80' -> 44 | dado '(8d10)' -> '(8d10)'
+- Undead Bulette: hp '125' -> 94 | dado '(9d10 + 45)' -> '(9d10 + 45)'
+- Valtagar Steelshadow: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Vertrand Shadowdusk: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Vond: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wooden Donkey: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Wyllow: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Xarann A'Daragon: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Xorta: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Yrlakka: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zalthar Shadowdusk: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zox Clammersham: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zress Orlezziir: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ankheg: hp '30' -> 22 | dado '(4d10)' -> '(4d10)'
+- Barbed Devil: hp '66' -> 71 | dado '(11d10 + 11)' -> '(11d10 + 11)'
+- Dretch: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Giant Corrupted Rat: hp '18' -> 14 | dado '(4d6)' -> '(4d6)'
+- Giant Spider: hp '26' -> 22 | dado '(4d10)' -> '(4d10)'
+- Goblin Warrior: hp '21' -> 17 | dado '(5d6)' -> '(5d6)'
+- Guard: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Imp Trickster: hp '21' -> 15 | dado '(6d4)' -> '(6d4)'
+- Korex: hp '52' -> 36 | dado '(8d8)' -> '(8d8)'
+- Medusa: hp '67' -> 40 | dado '(9d8)' -> '(9d8)'
+- Myconid Adult: hp '20' -> 22 | dado '(5d8)' -> '(5d8)'
+- Rilly June: hp '13' -> 10 | dado '(3d6)' -> '(3d6)'
+- Vine Blight Tangler: hp '19' -> 13 | dado '(3d8)' -> '(3d8)'
+- Animated Furniture: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Phantom Warrior (Archer): hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Piccolo: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Tatina Rookledust: hp '10' -> 11 | dado '(2d6 + 4)' -> '(2d6 + 4)'
+- Sauriv: hp '20' -> 18 | dado '(4d8)' -> '(4d8)'
+- Eldeth Feldrun: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Enormous Tentacle: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Nellik: hp '10' -> 5 | dado '(1d8 + 1)' -> '(1d8 + 1)'
+- Nythalyn Henlifel: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Ontharyx: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Zombie Horse: hp '45' -> 33 | dado '(6d10)' -> '(6d10)'
+- Demonlord of Ashmouth: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Giant: hp '100' -> 95 | dado '(10d12 + 30)' -> '(10d12 + 30)'
+- Hellion (Huge): hp '150' -> 142 | dado '(15d12 + 45)' -> '(15d12 + 45)'
+- Hellion (Large): hp '120' -> 114 | dado '(12d12 + 36)' -> '(12d12 + 36)'
+- Parrot: hp '20' -> 19 | dado '(3d8 + 6)' -> '(3d8 + 6)'
+- Tartha: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Tau: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Thane Kayalithica: hp '170' -> 126 | dado '(11d12 + 55)' -> '(11d12 + 55)'
+- Young Cloud Giant: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Grutha: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Hedrun Arnsfirth: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Huge Polar Bear: hp '65' -> 47 | dado '(5d12 + 15)' -> '(5d12 + 15)'
+- Sentient Gray Ooze: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Drufi: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Jessamine: hp '58' -> 78 | dado '(12d8 + 24)' -> '(12d8 + 24)'
+- Jobal: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- King of Feathers: hp '200' -> 175 | dado '(19d12 + 52)' -> '(19d12 + 52)'
+- The Bagman: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Awakened Brown Bear: hp '34' -> 32 | dado '(4d10 + 10)' -> '(4d10 + 10)'
+- Awakened Elk: hp '40' -> 37 | dado '(5d10 + 10)' -> '(5d10 + 10)'
+- Quadrone Detention Drone: hp '10' -> 5 | dado '(1d10)' -> '(1d10)'
+- Leosin Erlanthar: hp '10' -> 9 | dado '(2d8)' -> '(2d8)'
+- Linan Swift: hp '8' -> 4 | dado '(1d8)' -> '(1d8)'
+- Ontharr Frume: hp '10' -> 4 | dado '(1d8)' -> '(1d8)'
+- Aruk Thundercaller Thuunlakalaga: hp '10' -> 4 | dado '(1d8)' -> '(1d8)'
+- Arveiaturace: hp '10' -> 4 | dado '(1d8)' -> '(1d8)'
+- Ishel: hp '24' -> 13 | dado '(3d8)' -> '(3d8)'
+- Karkethzerethzerus, the Sable Despoiler: hp '100' -> 55 | dado '(10d10)' -> '(10d10)'
+- Eo Ashmajiir: hp '126' -> 126 | dado '(28d8 + 0)' -> '(28d8)'
+
+## Marcados como "Desconhecido" por falta de fórmula/valor aproveitável (223)
+- Big Water Slurpent: original=['58', 'N/A'] -> ['58', 'Desconhecido']
+- Birdsquirrel: original=['10', 'N/A'] -> ['10', 'Desconhecido']
+- Boontu Monkey: original=['3', 'N/A'] -> ['3', 'Desconhecido']
+- Crystal Cave Merfolk: original=['11', 'N/A'] -> ['11', 'Desconhecido']
+- Dankwood Hag: original=['82', None] -> ['82', 'Desconhecido']
+- Dum-Dum Goblin: original=['7', None] -> ['7', 'Desconhecido']
+- Dwarf: original=['30', None] -> ['30', 'Desconhecido']
+- Great Kroom, Purple Worm: original=['247', None] -> ['247', 'Desconhecido']
+- Hangry Otyugh: original=['114', None] -> ['114', 'Desconhecido']
+- Archduke Zariel of Avernus: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Bitter Breath: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Traxigor: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Tressym: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Animated Armor Detention Drone: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Grotesque Tentacle: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Regular Orthoclath: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Agathe Silverspoon: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Aloysia Telfan: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Gryz Alakritos: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Scribble: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Skeletal Bloodfin: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Skeletal Riding Horse: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Avatar of Death: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Becklin Uth Viharin: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Belephaion: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Captain Hask: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Homunculus Servant: original=['5 + 5 per spell level', None] -> ['Desconhecido', 'Desconhecido']
+- Allowak Abominable Yeti: original=['?', None] -> ['Desconhecido', 'Desconhecido']
+- Allowak Yeti: original=['?', None] -> ['Desconhecido', 'Desconhecido']
+- Animated Tree: original=['?', None] -> ['Desconhecido', 'Desconhecido']
+- Ferol Sal: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Hulil Lutan: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Mossback Steward: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Ogre Lord Buhfal II: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Old Croaker: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Three Earrings: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Garra: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Simic Merfolk: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Krell Grohlg: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Yalaga Maladwyn: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Acidic Mist Apparition: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Four-Armed Troll: original=['?', None] -> ['Desconhecido', 'Desconhecido']
+- Golden Stag: original=['?', None] -> ['Desconhecido', 'Desconhecido']
+- Kadroth: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Knight of the Black Sword: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Grandfather Oak: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Seodra: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Stolos: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Tarnhem: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Thessalar's Homunculus: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Gloine Nathair-Nathair: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Monastery of the Distressed Body Grand Master: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Monastery of the Distressed Body Monk: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Medusa: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Mr. Honeycutt: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Khalessa Draga: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Kinyel Druu'giir: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Kurr: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Lorthuun: original=['Desconhecido', 'Desconhecido'] -> ['Desconhecido', 'Desconhecido']
+- Mev Flintknapper: original=['Desconhecido', 'Desconhecido'] -> ['Desconhecido', 'Desconhecido']
+- Viln Tirin: original=['Desconhecido', None] -> ['Desconhecido', 'Desconhecido']
+- Vizeran DeVir: original=['Desconhecido', None] -> ['Desconhecido', 'Desconhecido']
+- Xazax the Eyemonger: original=['Desconhecido', None] -> ['Desconhecido', 'Desconhecido']
+- Y: original=['Desconhecido', None] -> ['Desconhecido', 'Desconhecido']
+- Yantha Coaxrock: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Yuk Yuk: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Replica Tridrone: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Stomping Foot: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Two Dry Cloaks: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Undead Cockatrice: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Hjoldak Hollowhelm: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Honna: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Psionic Shambling Mound: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Rivibiddel: original=['Desconhecido', 'Desconhecido'] -> ['Desconhecido', 'Desconhecido']
+- Shalfi Lewin: original=['Desconhecido', 'Desconhecido'] -> ['Desconhecido', 'Desconhecido']
+- Cavalo Zumbi: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Avacyn: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Bruna: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Senhor Demônio de Ashmouth: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Gigante: original=['(10d12 + 30)', None] -> ['Desconhecido', 'Desconhecido']
+- Hellion (Enorme): original=['(20d10 + 60)', None] -> ['Desconhecido', 'Desconhecido']
+- Hellion (Grande): original=['(15d10 + 45)', None] -> ['Desconhecido', 'Desconhecido']
+- Hidra: original=['(12d12 + 48)', None] -> ['Desconhecido', 'Desconhecido']
+- Blight Totem Elemental: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Brontodon: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Ceratops: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Coatl: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Stone Guardian (Helmed Horror): original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Stone Guardian (Shield Guardian): original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Stone Guardian (Stone Golem): original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Swarm of Piranhas: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Drake (Large): original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Drake (Small): original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Emrakul: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Gnarlid: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Grumink the Renegade: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Lyzandra "Lyzzie" Calderos: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Renwick: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Rhundorth: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Amun Sa: original=['Desconhecido', 'Desconhecido'] -> ['Desconhecido', 'Desconhecido']
+- Cipolla: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Claugiyliamatar: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Clockwork Mule: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Cog: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Count Thullen: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Countess Sansuri: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Cressaro: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Cryovain: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Deadstone Cleft Stone Giant: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Duchess Brimskarda: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Elister: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Felbarren Dwarf: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Felgolos: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Giant Raven: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Jasper Dimmerchasm: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Kaaltar: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Kella Darkhope: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Khaspere Drylund: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Knight of the Mithral Shield: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Pow Ming: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Espírito Aberrante: original=['40 + 10 para cada nível de feitiço acima do 4º', None] -> ['Desconhecido', 'Desconhecido']
+- Beast of the Land: original=['5 + cinco vezes seu nível de ranger (a besta tem um número de Dados de Vida [d8s] igual ao seu nível de ranger)', None] -> ['Desconhecido', 'Desconhecido']
+- Beast of the Sea: original=['5 + cinco vezes seu nível de ranger (a besta tem um número de Dados de Vida [d8s] igual ao seu nível de ranger)', None] -> ['Desconhecido', 'Desconhecido']
+- Beast of the Sky: original=['4 + quatro vezes seu nível de ranger (a besta tem um número de Dados de Vida [d6s] igual ao seu nível de ranger)', None] -> ['Desconhecido', 'Desconhecido']
+- Bestial Spirit: original=['20 (Apenas Ar) ou 30 (Terra e Água apenas) + 5 para cada nível de feitiço acima do 2º', None] -> ['Desconhecido', 'Desconhecido']
+- Celestial Spirit: original=['40 + 10 para cada nível de feitiço acima do 5º', None] -> ['Desconhecido', 'Desconhecido']
+- Construct Spirit: original=['40 + 15 for each spell level above 4th', None] -> ['Desconhecido', 'Desconhecido']
+- Dancing Item: original=['10 + five times your bard level', None] -> ['Desconhecido', 'Desconhecido']
+- Elemental Spirit: original=['50 + 10 for each spell level above 4th', None] -> ['Desconhecido', 'Desconhecido']
+- Fey Spirit: original=['30 + 10 for each spell level above 3rd', None] -> ['Desconhecido', 'Desconhecido']
+- Fiendish Spirit: original=['50 (Demon only) or 40 (Devil only) or 60 (Yugoloth only) + 15 for each spell level above 6th', None] -> ['Desconhecido', 'Desconhecido']
+- Undead Spirit: original=['30 (Fantasmagórico e Putrificado apenas) ou 20 (Esquelético apenas) + 10 para cada nível de feitiço acima do 3º', None] -> ['Desconhecido', 'Desconhecido']
+- Wildfire Spirit: original=['5 + cinco vezes seu nível de druida', None] -> ['Desconhecido', 'Desconhecido']
+- Decapus: original=['75 (média)', None] -> ['Desconhecido', 'Desconhecido']
+- Geonid: original=['26 (média)', None] -> ['Desconhecido', 'Desconhecido']
+- Drevin: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Irisoth: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Jarl Grugnur: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Jot: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Obmi: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Ogre Skeleton: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Stone Dragon Statue: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Flask of Wine: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Mister Threadneedle: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Musharib: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Nanny Pu'pu: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Zaroum Al-Saryak: original=['', ''] -> ['Desconhecido', 'Desconhecido']
+- Zebra: original=['', ''] -> ['Desconhecido', 'Desconhecido']
+- Zhanthi: original=['', ''] -> ['Desconhecido', 'Desconhecido']
+- Argentia Skywright: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- O Homem da Bolsa: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Bonnie: original=['', ''] -> ['Desconhecido', 'Desconhecido']
+- Diatryma: original=['', ''] -> ['Desconhecido', 'Desconhecido']
+- Mattrim "Threestrings" Mereg: original=['Desconhecido', 'Desconhecido'] -> ['Desconhecido', 'Desconhecido']
+- Squiddly: original=['N/A', 'N/A'] -> ['Desconhecido', 'Desconhecido']
+- Terenzio Cassalanter: original=['Desconhecido', '(Desconhecido)'] -> ['Desconhecido', 'Desconhecido']
+- Xanathar: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Yalah Gralhund: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Animated Staff: original=['40', '(Especial)'] -> ['40', 'Desconhecido']
+- Cassiok Shadowdusk: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Copper Stormforge: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Crow: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Crystal Battleaxe: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Crystal Golem: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Ezzat: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Fazrian: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Five-Armed Troll: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Flying Trident: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Halaster Horror: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Halaster Puppet: original=['8', '-'] -> ['8', 'Desconhecido']
+- Horned Sister: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Marta Moonshadow: original=['N/A', None] -> ['Desconhecido', 'Desconhecido']
+- Poison Weird: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Portia Dzuth: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Preeta Kreepa: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Rabbithead: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Rishindar: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Runed Behir: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Shapechanged Roper: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Trenzia: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Trobriand: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Umbraxakar: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Undead Shambling Mound: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Bearded Devil: original=['?', '?'] -> ['Desconhecido', 'Desconhecido']
+- Shrieker Fungus: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Violet Fungus: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Avatar of Death: original=['-', 'Half the HP maximum of its summoner'] -> ['Desconhecido', 'Desconhecido']
+- Animated Object: original=['10', '(Medium or smaller), 20 (Large), 40 (Huge)'] -> ['10', 'Desconhecido']
+- Beast of the Land: original=['5', '(5 vezes o nível do Ranger)'] -> ['5', 'Desconhecido']
+- Beast of the Sea: original=['5', '(5 vezes o nível do Ranger)'] -> ['5', 'Desconhecido']
+- Beast of the Sky: original=['4', '(4 vezes o nível do Ranger)'] -> ['4', 'Desconhecido']
+- Bestial Spirit: original=['20', '(Apenas Ar) ou 30 (Apenas Terra e Água)'] -> ['20', 'Desconhecido']
+- Celestial Spirit: original=['40 + 10 para cada nível de feitiço acima de 5', None] -> ['Desconhecido', 'Desconhecido']
+- Construct Spirit: original=['40 + 15 para cada nível de feitiço acima de 4', None] -> ['Desconhecido', 'Desconhecido']
+- Draconic Spirit: original=['50 + 10 para cada nível de feitiço acima de 5', None] -> ['Desconhecido', 'Desconhecido']
+- Elemental Spirit: original=['50 + 10 para cada nível de feitiço acima de 4', None] -> ['Desconhecido', 'Desconhecido']
+- Fey Spirit: original=['30 + 10 para cada nível de feitiço acima de 3', None] -> ['Desconhecido', 'Desconhecido']
+- Fiendish Spirit: original=['50', '(Demon only) ou 40 (Devil only) ou 60 (Yugoloth only) + 15 por cada nível de feitiço acima de 6'] -> ['50', 'Desconhecido']
+- Giant Insect: original=['30', '(+10 por cada nível de feitiço acima de 4)'] -> ['30', 'Desconhecido']
+- Otherworldly Steed: original=['5', '(+10 por nível de feitiço)'] -> ['5', 'Desconhecido']
+- Undead Spirit: original=['30', '(Ghostly e Putrid only) ou 20 (Skeletal only) + 10 por cada nível de feitiço acima de 3'] -> ['30', 'Desconhecido']
+- Deck Defender: original=['5 + cinco vezes seu nível', ''] -> ['Desconhecido', 'Desconhecido']
+- Drake Companion: original=['5 + cinco vezes seu nível de ranger', '(5 + 5 * ranger level)'] -> ['Desconhecido', 'Desconhecido']
+- Sphinx of Judgment: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Telepathic Pentacle: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Tribal Warrior Spore Servant: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Torgja Stonecrusher (Levels 9-11): original=['Média desconhecida', 'Fórmula desconhecida'] -> ['Desconhecido', 'Desconhecido']
+- Shambling Mound Totem Elemental: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Stone Guardian (Animated Armor): original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Uma: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Aberrant Spirit: original=['40 + 10 para cada nível de feitiço acima do 4º', ''] -> ['Desconhecido', 'Desconhecido']
+- Adult Red Dracolich: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Reflection: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Shadow Spirit: original=['35 + 15 para cada nível de feitiço acima do 3º', '-'] -> ['Desconhecido', 'Desconhecido']
+- Sentient Ochre Jelly: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Shalendra Floshin: original=['-', None] -> ['Desconhecido', 'Desconhecido']
+- Fernitha: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Figaro: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Zastra: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Awakened Giant Wasp: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Statue of Vergadain: original=['-', '-'] -> ['Desconhecido', 'Desconhecido']
+- Aberrant Spirit: original=['40 + 10 para cada nível de feitiço acima de 4', None] -> ['Desconhecido', 'Desconhecido']
+- Reaper Spirit: original=['40 + 10 por cada nível de feitiço acima do 4º', None] -> ['Desconhecido', 'Desconhecido']

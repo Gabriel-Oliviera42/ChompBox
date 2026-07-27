@@ -1,0 +1,24 @@
+# Resolução dos type_base ambíguos (Insetoide / Reptiliano)
+
+Decisão editorial documentada aqui — verificável contra stat block
+oficial depois, se quiser confirmar caso a caso.
+
+- Necrotic Centipede: 'Insetoide' -> 'Besta'
+- Elder Dinosaur (Ghalta, Primal Hunger): 'Reptiliano' -> 'Monstruosidade'
+- Elder Dinosaur (Nezahal, Primal Tide): 'Reptiliano' -> 'Monstruosidade'
+- Elder Dinosaur (Tetzimoc, Primal Death): 'Reptiliano' -> 'Monstruosidade'
+- Elder Dinosaur (Zacama, Primal Calamity): 'Reptiliano' -> 'Monstruosidade'
+- Elder Dinosaur (Zetalpa, Primal Dawn): 'Reptiliano' -> 'Monstruosidade'
+- Hadrosaur: 'Reptiliano' -> 'Besta'
+- Swarm of Piranhas: 'Insetoide' -> 'Besta'
+- Trilobite: 'Insetoide' -> 'Besta'
+- Trilobite (Giant): 'Insetoide' -> 'Besta'
+- Heartstabber Mosquito: 'Insetoide' -> 'Besta'
+- Shoal Serpent: 'Reptiliano' -> 'Besta'
+- Swarm of Gibberlings: 'Insetoide' -> 'Besta'
+- Ice Spider: 'Insetoide' -> 'Besta'
+- Ice Spider Queen: 'Insetoide' -> 'Besta'
+- The Weevil: 'Insetoide' -> 'Besta'
+- Vespa Gigante Desperta: 'Insetoide' -> 'Besta'
+- Swarm of Wasps: 'Insetoide' -> 'Besta'
+- Awakened Giant Wasp: 'Insetoide' -> 'Besta'

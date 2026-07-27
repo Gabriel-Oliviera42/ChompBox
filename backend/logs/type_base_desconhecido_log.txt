@@ -1,0 +1,4 @@
+Lorthuun: {'type_base': ['Desconhecido'], 'sapience': ['Desconhecido'], 'niche_and_community': ['Desconhecido']} -> {'type_base': ['Humanoide'], 'sapience': ['Senciente'], 'niche_and_community': ['Solitário']}
+Mev Flintknapper: {'type_base': ['Desconhecido'], 'sapience': ['Desconhecido'], 'niche_and_community': ['Desconhecido']} -> {'type_base': ['Humanoide'], 'sapience': ['Senciente'], 'niche_and_community': ['Urbano/Doméstico']}
+Rivibiddel: {'type_base': ['Desconhecido']} -> {'type_base': ['Besta']}
+Shalfi Lewin: {'type_base': ['Desconhecido']} -> {'type_base': ['Besta']}
