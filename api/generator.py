@@ -130,17 +130,10 @@ def _affinity_score(boss: dict, candidate: dict) -> int:
     return score
 
 
-def _prefer_fitting(candidatos: list[dict], remaining_budget: float) -> list[dict]:
-    # sem isso o trivial às vezes saía com um CR6 sozinho -- via fix
-    teto = remaining_budget * 1.15
-    cabe = [m for m in candidatos if m["_xp"] <= teto]
-    return cabe if cabe else candidatos
-
-
-def _fill_by_budget(candidatos: list[dict], target_xp: float, min_n: int, max_n: int,
-                     escolhidos: list[dict] | None = None, xp_acumulado: float = 0) -> list[dict]:
-    escolhidos = list(escolhidos or [])
-    for m in candidatos:
+def _fill_once(pool: list[dict], target_xp: float, min_n: int, max_n: int,
+                escolhidos: list[dict], xp_acumulado: float) -> tuple[list[dict], float]:
+    escolhidos = list(escolhidos)
+    for m in pool:
         if len(escolhidos) >= max_n:
             break
         if xp_acumulado + m["_xp"] > target_xp * 1.15 and len(escolhidos) >= min_n:
@@ -149,7 +142,51 @@ def _fill_by_budget(candidatos: list[dict], target_xp: float, min_n: int, max_n:
         xp_acumulado += m["_xp"]
         if xp_acumulado >= target_xp and len(escolhidos) >= min_n:
             break
-    return escolhidos
+    return escolhidos, xp_acumulado
+
+
+def _best_of(pool_factory, target_xp: float, min_n: int, max_n: int,
+             escolhidos: list[dict] | None = None, xp_acumulado: float = 0,
+             tentativas: int = 40) -> list[dict]:
+    """Roda várias tentativas (`pool_factory()` embaralha de novo a cada
+    uma) e escolhe entre as melhores -- em vez de ficar sempre com "a
+    tentativa mais parecida com o alvo" (o que convergia sempre pra
+    mesma criatura/combinação E, pior, "parecida" inclui parecida por
+    BAIXO, e como a dificuldade é um corte de limiar (`< threshold`),
+    ficar 1 XP abaixo do alvo já derruba pra dificuldade de menos --
+    "moderada" saía "trivial" com frequência).
+
+    Por isso: quem bateu o mínimo de criaturas E chegou a pelo menos o
+    alvo de XP sempre vence quem ficou abaixo, não importa a distância --
+    sorteia entre a metade mais próxima desses pra variar sem exagerar no
+    excesso. Só aceita ficar abaixo do alvo se em `tentativas` tentativas
+    NENHUMA conseguiu chegar lá (banco/filtro fraco demais pro orçamento
+    pedido) -- nesse caso fica com o mais próximo por baixo mesmo, e quem
+    chama decide se avisa o usuário comparando a dificuldade batida com a
+    pedida."""
+    base_escolhidos = list(escolhidos or [])
+    bateu_alvo = []      # min_n ok e xp >= target
+    abaixo_do_alvo = []  # min_n ok mas xp < target
+    abaixo_do_minimo = []  # nem o min_n bateu
+
+    for _ in range(tentativas):
+        tentativa, xp_tentativa = _fill_once(pool_factory(), target_xp, min_n, max_n, base_escolhidos, xp_acumulado)
+        if len(tentativa) < min_n:
+            abaixo_do_minimo.append((tentativa, xp_tentativa))
+        elif xp_tentativa >= target_xp:
+            bateu_alvo.append((tentativa, xp_tentativa))
+        else:
+            abaixo_do_alvo.append((tentativa, xp_tentativa))
+
+    if bateu_alvo:
+        bateu_alvo.sort(key=lambda t: t[1])
+        metade_mais_perto = bateu_alvo[: max(1, len(bateu_alvo) // 2)]
+        return random.choice(metade_mais_perto)[0]
+    if abaixo_do_alvo:
+        return max(abaixo_do_alvo, key=lambda t: t[1])[0]
+    if abaixo_do_minimo:
+        return max(abaixo_do_minimo, key=lambda t: len(t[0]))[0]
+    return base_escolhidos
 
 
 def _pick_boss_with_minions(filtros: dict, target_xp: float) -> list[dict]:
@@ -162,8 +199,10 @@ def _pick_boss_with_minions(filtros: dict, target_xp: float) -> list[dict]:
     if not boss_candidates:
         return []
 
-    # chefe ocupa ~60% do orçamento, sobra espaço de verdade pros lacaios
-    boss = min(boss_candidates, key=lambda m: abs(m["_xp"] - target_xp * 0.6))
+    # chefe ocupa ~60% do orçamento -- sorteia entre os candidatos mais
+    # próximos disso (não sempre o mais próximo) pra variar entre gerações
+    proximos = sorted(boss_candidates, key=lambda m: abs(m["_xp"] - target_xp * 0.6))[:5]
+    boss = random.choice(proximos)
 
     minion_filtros = dict(filtros)
     minion_filtros["identity"] = ["Lacaio", "Enxame", "Subchefe"]
@@ -171,17 +210,18 @@ def _pick_boss_with_minions(filtros: dict, target_xp: float) -> list[dict]:
 
     min_n, max_n = TEMPLATE_COUNTS["boss_with_minions"]
     if minion_candidates:
-        minion_candidates = _prefer_fitting(minion_candidates, target_xp - boss["_xp"])
         scored = [(m, _affinity_score(boss, m)) for m in minion_candidates]
         related = [m for m, s in scored if s > 0]
         unrelated = [m for m, s in scored if s == 0]
-        random.shuffle(related)
-        random.shuffle(unrelated)
-        pool = related + unrelated  # relacionados sempre primeiro
-    else:
-        pool = []
 
-    return _fill_by_budget(pool, target_xp, min_n, max_n, escolhidos=[boss], xp_acumulado=boss["_xp"])
+        def pool_factory():
+            # relacionados sempre embaralhados na frente dos não-relacionados
+            return random.sample(related, len(related)) + random.sample(unrelated, len(unrelated))
+    else:
+        def pool_factory():
+            return []
+
+    return _best_of(pool_factory, target_xp, min_n, max_n, escolhidos=[boss], xp_acumulado=boss["_xp"])
 
 
 def _pick_generic(filtros: dict, target_xp: float, template: str) -> list[dict]:
@@ -206,9 +246,7 @@ def _pick_generic(filtros: dict, target_xp: float, template: str) -> list[dict]:
     if not candidatos:
         return []
 
-    pool = _prefer_fitting(candidatos, target_xp * xp_mult)
-    random.shuffle(pool)
-    escolhidos = _fill_by_budget(pool, target_xp * xp_mult, min_n, max_n)
+    escolhidos = _best_of(lambda: random.sample(candidatos, len(candidatos)), target_xp * xp_mult, min_n, max_n)
     if not escolhidos:
         escolhidos = [min(candidatos, key=lambda m: m["_xp"])]
     return escolhidos
@@ -218,14 +256,23 @@ def generate_encounter(
     target_xp: int,
     template: str = "random",
     filtros: dict | None = None,
-) -> list[dict]:
+) -> dict:
+    """Devolve não só as criaturas, mas também qual template acabou
+    sendo usado (importante quando o pedido foi "random") e qual foi o
+    alvo de XP DE VERDADE perseguido -- atrito/fuga mexem no alvo de
+    propósito (`TEMPLATE_XP_MULT`), então quem chama não pode comparar o
+    resultado contra a dificuldade pedida crua, senão "fuga" sempre
+    parece ter "falhado" em bater "moderada" quando na verdade nem
+    tentou isso, mirou 60% por design."""
     filtros = dict(filtros or {})
     if template == "random":
         template = random.choice(list(TEMPLATE_TIERS))
 
     if template == "boss_with_minions":
         escolhidos = _pick_boss_with_minions(filtros, target_xp)
+        alvo_efetivo = target_xp
     else:
         escolhidos = _pick_generic(filtros, target_xp, template)
+        alvo_efetivo = target_xp * TEMPLATE_XP_MULT.get(template, 1.0)
 
-    return escolhidos
+    return {"monsters": escolhidos, "template": template, "target_xp": alvo_efetivo}

@@ -1,7 +1,8 @@
-import { useState } from "react";
-import { Dices, Filter as FilterIcon } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Dices, Filter as FilterIcon, AlertTriangle } from "lucide-react";
 import useStore from "../../store/useStore";
-import { generateEncounter } from "../../api/client";
+import { generateEncounter, fetchBudget } from "../../api/client";
+import { DIFFICULTY_LABEL } from "../../utils/difficulty";
 
 const TEMPLATES = [
   { value: "random", label: "Aleatório" },
@@ -14,6 +15,8 @@ const TEMPLATES = [
   { value: "flee", label: "Fuga" },
 ];
 
+const TIER_RANK = { trivial: 0, low: 1, moderate: 2, high: 3 };
+
 export default function GeneratorPanel() {
   const partyLevelsFlat = useStore((s) => s.partyLevelsFlat);
   const setEncounter = useStore((s) => s.setEncounter);
@@ -24,9 +27,18 @@ export default function GeneratorPanel() {
   const [template, setTemplate] = useState("random");
   const [loading, setLoading] = useState(false);
   const [useFilters, setUseFilters] = useState(true);
+  const [budget, setBudget] = useState(null);
+  const [warning, setWarning] = useState(null);
+
+  useEffect(() => {
+    const levels = partyLevelsFlat();
+    fetchBudget(levels.length ? levels : [1], itemQuality).then(setBudget);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [partyGroups, itemQuality]);
 
   async function handleGenerate() {
     setLoading(true);
+    setWarning(null);
     try {
       const levels = partyLevelsFlat();
       const data = await generateEncounter({
@@ -37,6 +49,22 @@ export default function GeneratorPanel() {
         itemQuality,
       });
       setEncounter(data.monsters.map((m) => ({ monster: m, quantity: 1 })));
+
+      if (data.monsters.length === 0) {
+        setWarning(
+          useFilters
+            ? "Nenhuma criatura encontrada com os filtros atuais da busca pra esse template. Tente ampliar os filtros ou desligar \"Usar os filtros atuais\"."
+            : "Nenhuma criatura no banco serve pra esse template."
+        );
+      } else if (TIER_RANK[data.difficulty_achieved] < TIER_RANK[data.difficulty_target]) {
+        // compara com difficulty_target (o alvo de verdade, já ajustado pelo
+        // template -- atrito/fuga miram um XP diferente do pedido de propósito),
+        // não com `difficulty` cru, senão fuga sempre "parecia" ter falhado
+        const dica = useFilters ? " Se tiver filtro de busca ativo, tente ampliar." : "";
+        setWarning(
+          `Não deu pra bater "${DIFFICULTY_LABEL[data.difficulty_target]}" -- o banco não tem criaturas fortes o bastante pra esse nível/template (saiu "${DIFFICULTY_LABEL[data.difficulty_achieved]}").${dica}`
+        );
+      }
     } finally {
       setLoading(false);
     }
@@ -44,6 +72,11 @@ export default function GeneratorPanel() {
 
   return (
     <div className="space-y-2">
+      {budget && (
+        <div className="text-[11px] text-slate-500 px-0.5">
+          Trivial &lt;{budget.trivial} · Baixa &lt;{budget.low} · Moderada &lt;{budget.moderate} · Alta ≥{budget.high}
+        </div>
+      )}
       <div className="flex gap-2">
         <select
           value={difficulty}
@@ -83,6 +116,12 @@ export default function GeneratorPanel() {
       >
         <Dices size={16} /> {loading ? "Gerando..." : "Gerar encontro"}
       </button>
+      {warning && (
+        <div className="flex items-start gap-1.5 text-xs text-amber-600 dark:text-amber-400">
+          <AlertTriangle size={13} className="shrink-0 mt-0.5" />
+          <span>{warning}</span>
+        </div>
+      )}
     </div>
   );
 }

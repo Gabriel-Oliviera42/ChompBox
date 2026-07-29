@@ -104,12 +104,17 @@ def post_generate(payload: dict):
     budget = scale_budget(party_budget(levels), item_quality)
     target_xp = budget.get(difficulty, budget["moderate"])
 
-    escolhidos = generate_encounter(target_xp, template, filtros)
+    resultado = generate_encounter(target_xp, template, filtros)
+    escolhidos = resultado["monsters"]
     total_xp = sum(m["_xp"] for m in escolhidos)
     return {
         "monsters": [_public(m) for m in escolhidos],
         "total_xp": total_xp,
         "budget": budget,
         "difficulty_achieved": difficulty_for_xp(total_xp, budget),
+        # dificuldade que o gerador realmente mirou -- atrito/fuga ajustam
+        # o alvo de propósito, então pode diferir da `difficulty` pedida
+        "difficulty_target": difficulty_for_xp(resultado["target_xp"], budget),
+        "template_used": resultado["template"],
         "templates_available": list(TEMPLATE_TIERS.keys()) + ["random"],
     }
