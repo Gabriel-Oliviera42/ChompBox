@@ -6,6 +6,7 @@ CRs cabem.
 de verdade via `relations` (ex.: Dragão Vermelho puxa Kobolds) -- sem
 relação documentada, cai pro sorteio normal."""
 from __future__ import annotations
+import math
 import random
 import re
 
@@ -130,47 +131,95 @@ def _affinity_score(boss: dict, candidate: dict) -> int:
     return score
 
 
-def _fill_once(pool: list[dict], target_xp: float, min_n: int, max_n: int,
-                escolhidos: list[dict], xp_acumulado: float) -> tuple[list[dict], float]:
-    escolhidos = list(escolhidos)
+_PESO_NITIDEZ = 3.0  # quanto maior, mais forte penaliza distância da média
+
+
+def _weighted_pick(pool: list[dict], media_alvo: float) -> dict:
+    """Sorteia UM item do pool com peso maior pra quem tem XP mais perto
+    de `media_alvo` -- não é sempre o mais próximo (mantém variedade),
+    mas favorece muito quem serve. Peso cai exponencialmente com a
+    distância em log (2x mais caro ou 2x mais barato pesa igual).
+
+    `_PESO_NITIDEZ` precisou subir na prática -- com peso mais "suave"
+    (nitidez 1), pra alvos altos (nível 15+) o sorteio ainda diluía
+    peso demais em criaturas medianas, e Dupla/Trio (só 2-3 vagas, sem
+    margem pra corrigir depois) erravam o alvo por pouco com frequência
+    real (ficava ~30000 quando precisava de 31000, por exemplo)."""
+    if media_alvo <= 0:
+        return random.choice(pool)
+    pesos = []
     for m in pool:
-        if len(escolhidos) >= max_n:
+        xp = m["_xp"] or 1
+        distancia = abs(math.log(xp / media_alvo))
+        pesos.append(math.exp(-_PESO_NITIDEZ * distancia))
+    return random.choices(pool, weights=pesos, k=1)[0]
+
+
+def _fill_once(pool_groups: list[list[dict]], target_xp: float, min_n: int, max_n: int,
+                escolhidos: list[dict], xp_acumulado: float) -> tuple[list[dict], float]:
+    """Monta uma tentativa item por item: depois de CADA escolha,
+    recalcula quanto XP ainda falta e quantas vagas obrigatórias restam,
+    e sorteia a próxima criatura com peso pra quem fecha essa conta
+    específica -- não a mesma média usada pra escolha anterior.
+
+    Isso importa demais pra templates com poucas vagas (Dupla, Trio,
+    onde mínimo = máximo): sortear as duas criaturas independentemente
+    mirando a mesma média (alvo/2) raramente soma certo, porque XP de
+    monstro é bem discreto (CRs pulam de 18000 pra 20000, não tem meio
+    termo) -- a segunda escolha precisa saber quanto a primeira já
+    cobriu."""
+    escolhidos = list(escolhidos)
+    disponiveis = [list(g) for g in pool_groups]
+
+    while len(escolhidos) < max_n:
+        restante = target_xp - xp_acumulado
+        if restante <= 0 and len(escolhidos) >= min_n:
             break
-        if xp_acumulado + m["_xp"] > target_xp * 1.15 and len(escolhidos) >= min_n:
+        vagas_obrigatorias = max(1, min_n - len(escolhidos))
+        media = max(restante, 1) / vagas_obrigatorias
+
+        grupo_ativo = next((g for g in disponiveis if g), None)
+        if grupo_ativo is None:
+            break
+        escolhido = _weighted_pick(grupo_ativo, media)
+
+        if xp_acumulado + escolhido["_xp"] > target_xp * 1.15 and len(escolhidos) >= min_n:
+            grupo_ativo.remove(escolhido)
             continue
-        escolhidos.append(m)
-        xp_acumulado += m["_xp"]
+
+        escolhidos.append(escolhido)
+        xp_acumulado += escolhido["_xp"]
+        grupo_ativo.remove(escolhido)
+
         if xp_acumulado >= target_xp and len(escolhidos) >= min_n:
             break
+
     return escolhidos, xp_acumulado
 
 
-def _best_of(pool_factory, target_xp: float, min_n: int, max_n: int,
+def _best_of(pool_groups: list[list[dict]], target_xp: float, min_n: int, max_n: int,
              escolhidos: list[dict] | None = None, xp_acumulado: float = 0,
-             tentativas: int = 40) -> list[dict]:
-    """Roda várias tentativas (`pool_factory()` embaralha de novo a cada
-    uma) e escolhe entre as melhores -- em vez de ficar sempre com "a
-    tentativa mais parecida com o alvo" (o que convergia sempre pra
-    mesma criatura/combinação E, pior, "parecida" inclui parecida por
-    BAIXO, e como a dificuldade é um corte de limiar (`< threshold`),
-    ficar 1 XP abaixo do alvo já derruba pra dificuldade de menos --
-    "moderada" saía "trivial" com frequência).
+             tentativas: int = 60) -> list[dict]:
+    """Roda várias tentativas (cada uma monta a combinação do zero via
+    `_fill_once`, que já mira o alvo -- ver lá) e escolhe entre as
+    melhores. Os grupos em `pool_groups` mantêm prioridade entre si (ex.:
+    relacionados antes de não-relacionados em "chefe com lacaios").
 
-    Por isso: quem bateu o mínimo de criaturas E chegou a pelo menos o
-    alvo de XP sempre vence quem ficou abaixo, não importa a distância --
-    sorteia entre a metade mais próxima desses pra variar sem exagerar no
+    Entre as tentativas que bateram o mínimo de criaturas E o alvo de XP
+    (ficar abaixo não é "quase igual" -- a dificuldade é um corte de
+    limiar, 1 XP abaixo já derruba pra dificuldade de menos), sorteia
+    entre a metade mais próxima do alvo pra variar sem exagerar no
     excesso. Só aceita ficar abaixo do alvo se em `tentativas` tentativas
-    NENHUMA conseguiu chegar lá (banco/filtro fraco demais pro orçamento
-    pedido) -- nesse caso fica com o mais próximo por baixo mesmo, e quem
-    chama decide se avisa o usuário comparando a dificuldade batida com a
-    pedida."""
+    NENHUMA conseguiu chegar lá -- nesse caso fica com o mais próximo por
+    baixo mesmo, e quem chama decide se avisa o usuário comparando a
+    dificuldade batida com a pedida."""
     base_escolhidos = list(escolhidos or [])
     bateu_alvo = []      # min_n ok e xp >= target
     abaixo_do_alvo = []  # min_n ok mas xp < target
     abaixo_do_minimo = []  # nem o min_n bateu
 
     for _ in range(tentativas):
-        tentativa, xp_tentativa = _fill_once(pool_factory(), target_xp, min_n, max_n, base_escolhidos, xp_acumulado)
+        tentativa, xp_tentativa = _fill_once(pool_groups, target_xp, min_n, max_n, base_escolhidos, xp_acumulado)
         if len(tentativa) < min_n:
             abaixo_do_minimo.append((tentativa, xp_tentativa))
         elif xp_tentativa >= target_xp:
@@ -213,15 +262,11 @@ def _pick_boss_with_minions(filtros: dict, target_xp: float) -> list[dict]:
         scored = [(m, _affinity_score(boss, m)) for m in minion_candidates]
         related = [m for m, s in scored if s > 0]
         unrelated = [m for m, s in scored if s == 0]
-
-        def pool_factory():
-            # relacionados sempre embaralhados na frente dos não-relacionados
-            return random.sample(related, len(related)) + random.sample(unrelated, len(unrelated))
+        pool_groups = [related, unrelated]  # relacionados sempre priorizados
     else:
-        def pool_factory():
-            return []
+        pool_groups = []
 
-    return _best_of(pool_factory, target_xp, min_n, max_n, escolhidos=[boss], xp_acumulado=boss["_xp"])
+    return _best_of(pool_groups, target_xp, min_n, max_n, escolhidos=[boss], xp_acumulado=boss["_xp"])
 
 
 def _pick_generic(filtros: dict, target_xp: float, template: str) -> list[dict]:
@@ -246,7 +291,7 @@ def _pick_generic(filtros: dict, target_xp: float, template: str) -> list[dict]:
     if not candidatos:
         return []
 
-    escolhidos = _best_of(lambda: random.sample(candidatos, len(candidatos)), target_xp * xp_mult, min_n, max_n)
+    escolhidos = _best_of([candidatos], target_xp * xp_mult, min_n, max_n)
     if not escolhidos:
         escolhidos = [min(candidatos, key=lambda m: m["_xp"])]
     return escolhidos
